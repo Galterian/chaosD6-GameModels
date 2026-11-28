@@ -170,6 +170,56 @@
           "path": "assets/Sprites/Units/Barbarians/Thrall/Thrall - walk [ABBXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/Thrall/Thrall - Deathblow - I... I... I hit him!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "I... I... I hit him!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/Thrall/Thrall - Order 1 - As you wish.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "As you wish."
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Thrall/Thrall - Order 2 - Yes Master.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Yes Master."
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Thrall/Thrall - Order 3 - I'm so tired.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I'm so tired."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/Thrall/Thrall - Ready - I serve only you, Master.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "I serve only you, Master."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/Thrall/Thrall - Select 1 - Ma... Master.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Ma... Master."
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Thrall/Thrall - Select 2 - Don't... Don't hurt me.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Don't... Don't hurt me."
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Thrall/Thrall - Select 3 - No, Master, no!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "No, Master, no!"
+          }
+        ]
       }
     }
   }

@@ -87,6 +87,48 @@
           "path": "assets/Sprites/Units/Fey/Oakman/Oakman - walk [AFBXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Fey/Oakman/Oakman - Deathblow.wav",
+            "usage": "play when the entity kills a target"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Fey/Oakman/Oakman - Order 1.wav",
+            "usage": "play when an action is queued / a target is set"
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Oakman/Oakman - Order 2.wav",
+            "usage": "play when an action is queued / a target is set"
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Oakman/Oakman - Order 3.wav",
+            "usage": "play when an action is queued / a target is set"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Fey/Oakman/Oakman - Ready.wav",
+            "usage": "play when the entity spawns / is recruited"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Fey/Oakman/Oakman - Select 1.wav",
+            "usage": "play on click-select, pick randomly"
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Oakman/Oakman - Select 2.wav",
+            "usage": "play on click-select, pick randomly"
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Oakman/Oakman - Select 3.wav",
+            "usage": "play on click-select, pick randomly"
+          }
+        ]
       }
     }
   }

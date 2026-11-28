@@ -108,6 +108,59 @@
           "path": "assets/Sprites/Units/Empire/Red Mage/Red Mage - walk [AHGRw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Empire/Red Mage/Red Mage - Order 1 - Yes.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Yes."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Red Mage/Red Mage - Order 2 - In good time!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "In good time!"
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Red Mage/Red Mage - Order 3 - Yes, yes, yes.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Yes, yes, yes."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Red Mage/Red Mage - Order 4 - You know not what you ask.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "You know not what you ask."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Empire/Red Mage/Red Mage - Ready - The red mages knew you would require help.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "The red mages knew you would require help."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Empire/Red Mage/Red Mage - Select 1 - Sire.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Sire."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Red Mage/Red Mage - Select 2 - Great One.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Great One."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Red Mage/Red Mage - Select 3 - Your command.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Your command."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Red Mage/Red Mage - Select 4 - Heh! If only you knew.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Heh! If only you knew."
+          }
+        ]
       }
     }
   }

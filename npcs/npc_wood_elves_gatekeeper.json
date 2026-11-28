@@ -87,6 +87,56 @@
           "path": "assets/Sprites/Units/Wood Elves/Forestguard/Forestguard - walk [AWIXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Forestguard/Forestguard - Deathblow - Leave this place!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Leave this place!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Forestguard/Forestguard - Order 1 - Yes Lord.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Yes Lord."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Forestguard/Forestguard - Order 2 - As you request.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "As you request."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Forestguard/Forestguard - Order 3 - The forest waits.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "The forest waits."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Forestguard/Forestguard - Ready - The forest guides my spear.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "The forest guides my spear."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Forestguard/Forestguard - Select 1 - Friend or foe.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Friend or foe."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Forestguard/Forestguard - Select 2 - My life for this land.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "My life for this land."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Forestguard/Forestguard - Select 3 - I must protect the land.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I must protect the land."
+          }
+        ]
       }
     }
   }

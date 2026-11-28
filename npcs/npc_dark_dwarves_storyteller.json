@@ -91,6 +91,50 @@
           "path": "assets/Sprites/Units/Dark Dwarves/Dark Dwarf Hero/Dark Dwarf Hero - walk [AAHXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Heroes/Dark Dwarves/Dark Dwarf Hero/Dark Dwarf Hero - Deathblow.wav",
+            "usage": "play when the entity kills a target"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Heroes/Dark Dwarves/Dark Dwarf Hero/Dark Dwarf Hero - Order 1.wav",
+            "usage": "play when an action is queued / a target is set"
+          },
+          {
+            "path": "assets/Sounds/Heroes/Dark Dwarves/Dark Dwarf Hero/Dark Dwarf Hero - Order 2.wav",
+            "usage": "play when an action is queued / a target is set"
+          },
+          {
+            "path": "assets/Sounds/Heroes/Dark Dwarves/Dark Dwarf Hero/Dark Dwarf Hero - Order 3.wav",
+            "usage": "play when an action is queued / a target is set"
+          },
+          {
+            "path": "assets/Sounds/Heroes/Dark Dwarves/Dark Dwarf Hero/Dark Dwarf Hero - Order 4.wav",
+            "usage": "play when an action is queued / a target is set"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Heroes/Dark Dwarves/Dark Dwarf Hero/Dark Dwarf Hero - Select 1.wav",
+            "usage": "play on click-select, pick randomly"
+          },
+          {
+            "path": "assets/Sounds/Heroes/Dark Dwarves/Dark Dwarf Hero/Dark Dwarf Hero - Select 2.wav",
+            "usage": "play on click-select, pick randomly"
+          },
+          {
+            "path": "assets/Sounds/Heroes/Dark Dwarves/Dark Dwarf Hero/Dark Dwarf Hero - Select 3.wav",
+            "usage": "play on click-select, pick randomly"
+          },
+          {
+            "path": "assets/Sounds/Heroes/Dark Dwarves/Dark Dwarf Hero/Dark Dwarf Hero - Select 4.wav",
+            "usage": "play on click-select, pick randomly"
+          }
+        ]
       }
     }
   }

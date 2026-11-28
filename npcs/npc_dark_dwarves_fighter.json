@@ -76,6 +76,53 @@
           "path": "assets/Sprites/Units/Dark Dwarves/Stone Golem/Stone Golem - walk [AAIXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Stone Golem/Stone Golem - Deathblow - Bane!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Bane!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Stone Golem/Stone Golem - Order 1.wav",
+            "usage": "play when an action is queued / a target is set"
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Stone Golem/Stone Golem - Order 2.wav",
+            "usage": "play when an action is queued / a target is set"
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Stone Golem/Stone Golem - Order 3.wav",
+            "usage": "play when an action is queued / a target is set"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Stone Golem/Stone Golem - Ready - Move!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Move!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Stone Golem/Stone Golem - Select 1 - Wait.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Wait."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Stone Golem/Stone Golem - Select 2 - Stop.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Stop."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Stone Golem/Stone Golem - Select 3 - Break.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Break."
+          }
+        ]
       }
     }
   }

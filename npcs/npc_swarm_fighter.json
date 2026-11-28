@@ -76,6 +76,66 @@
           "path": "assets/Sprites/Units/Swarm/Scorpionman/Scorpionman - walk [ARCXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Swarm/Scorpionman/Scorpionman - Deathblow - Feel my sting!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Feel my sting!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Swarm/Scorpionman/Scorpionman - Order 1 - Rend them!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Rend them!"
+          },
+          {
+            "path": "assets/Sounds/Units/Swarm/Scorpionman/Scorpionman - Order 2 - Devour the weak.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Devour the weak."
+          },
+          {
+            "path": "assets/Sounds/Units/Swarm/Scorpionman/Scorpionman - Order 3 - Strip their flesh.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Strip their flesh."
+          },
+          {
+            "path": "assets/Sounds/Units/Swarm/Scorpionman/Scorpionman - Order 4 - Tear the strong limb from limb!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Tear the strong limb from limb!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Swarm/Scorpionman/Scorpionman - Ready - The hive calls us.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "The hive calls us."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Swarm/Scorpionman/Scorpionman - Select 1 - Lead us.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Lead us."
+          },
+          {
+            "path": "assets/Sounds/Units/Swarm/Scorpionman/Scorpionman - Select 2 - Show us the way.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Show us the way."
+          },
+          {
+            "path": "assets/Sounds/Units/Swarm/Scorpionman/Scorpionman - Select 3 - We await.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "We await."
+          },
+          {
+            "path": "assets/Sounds/Units/Swarm/Scorpionman/Scorpionman - Select 4 - We are hungry.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "We are hungry."
+          }
+        ]
       }
     }
   }

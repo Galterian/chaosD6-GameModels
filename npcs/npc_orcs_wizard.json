@@ -94,6 +94,59 @@
           "path": "assets/Sprites/Units/Orcs/Goblin Shaman/Goblin Shaman - walk [AONXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Goblin Shaman/Goblin Shaman - Order 1 - Pay homage.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Pay homage."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Goblin Shaman/Goblin Shaman - Order 2 - Fall to the ground.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Fall to the ground."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Goblin Shaman/Goblin Shaman - Order 3 - Don't displease me!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Don't displease me!"
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Goblin Shaman/Goblin Shaman - Order 4 - I'm no ordinary goblin!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I'm no ordinary goblin!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Goblin Shaman/Goblin Shaman - Ready - Avert your eyes, the shaman is here!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Avert your eyes, the shaman is here!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Goblin Shaman/Goblin Shaman - Select 1 - On your knees!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "On your knees!"
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Goblin Shaman/Goblin Shaman - Select 2 - Bow down! He, he, he!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Bow down! He, he, he!"
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Goblin Shaman/Goblin Shaman - Select 3 - I am your master!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I am your master!"
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Goblin Shaman/Goblin Shaman - Select 4 - Face my wrath.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Face my wrath."
+          }
+        ]
       }
     }
   }

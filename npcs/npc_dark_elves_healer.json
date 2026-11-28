@@ -73,6 +73,59 @@
           "path": "assets/Sprites/Units/Dark Elves/Spider Priestess/Spider Priestess - walk [AKOXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Spider Priestess/Spider Priestess - Order 1 - Indeed.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Indeed."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Spider Priestess/Spider Priestess - Order 2 - Feel my bite.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Feel my bite."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Spider Priestess/Spider Priestess - Order 3 - Praise Aranea!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Praise Aranea!"
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Spider Priestess/Spider Priestess - Order 4 - Touch the web of magic.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Touch the web of magic."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Spider Priestess/Spider Priestess - Ready - Aranea's eyes are upon you.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Aranea's eyes are upon you."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Spider Priestess/Spider Priestess - Select 1 - Doom is near!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Doom is near!"
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Spider Priestess/Spider Priestess - Select 2 - I see destruction.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I see destruction."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Spider Priestess/Spider Priestess - Select 3 - There will be much death!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "There will be much death!"
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Spider Priestess/Spider Priestess - Select 4 - The Mistress speaks through me.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "The Mistress speaks through me."
+          }
+        ]
       }
     }
   }

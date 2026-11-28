@@ -76,6 +76,46 @@
           "path": "assets/Sprites/Units/Knights/Swordsman/Swordsman - walk [AHKXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Knights/Swordsman/Swordsman - Deathblow - Eyes open and ears to the ground!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Eyes open and ears to the ground!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Knights/Swordsman/Swordsman - Order 1 - Off we go!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Off we go!"
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Swordsman/Swordsman - Order 2 - I'll not fail you.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I'll not fail you."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Knights/Swordsman/Swordsman - Ready - Reporting in!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Reporting in!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Knights/Swordsman/Swordsman - Select 1 - Keep an eye out.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Keep an eye out."
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Swordsman/Swordsman - Select 2 - On watch.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "On watch."
+          }
+        ]
       }
     }
   }

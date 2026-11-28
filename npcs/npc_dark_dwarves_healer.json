@@ -73,6 +73,56 @@
           "path": "assets/Sprites/Units/Dark Dwarves/Engineer/Engineer - walk [AABXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Engineer/Engineer - Deathblow - Hammer them down!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Hammer them down!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Engineer/Engineer - Order 1 - To the mines!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "To the mines!"
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Engineer/Engineer - Order 2 - Clear the way.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Clear the way."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Engineer/Engineer - Order 3 - In the name of progress!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "In the name of progress!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Engineer/Engineer - Ready - Pillage, burn, mine and dig!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Pillage, burn, mine and dig!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Engineer/Engineer - Select 1 - Burn the forests.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Burn the forests."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Engineer/Engineer - Select 2 - Strip the land.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Strip the land."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Engineer/Engineer - Select 3 - Excavate or perish!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Excavate or perish!"
+          }
+        ]
       }
     }
   }

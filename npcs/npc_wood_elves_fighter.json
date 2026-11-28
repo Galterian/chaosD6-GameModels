@@ -76,6 +76,42 @@
           "path": "assets/Sprites/Units/Wood Elves/Elven Hunter/Elven Hunter - walk [AEEXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Elven Hunter/Elven Hunter - Order 1.wav",
+            "usage": "play when an action is queued / a target is set"
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Elven Hunter/Elven Hunter - Order 2.wav",
+            "usage": "play when an action is queued / a target is set"
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Elven Hunter/Elven Hunter - Order 3.wav",
+            "usage": "play when an action is queued / a target is set"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Elven Hunter/Elven Hunter - Ready.wav",
+            "usage": "play when the entity spawns / is recruited"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Elven Hunter/Elven Hunter - Select 1.wav",
+            "usage": "play on click-select, pick randomly"
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Elven Hunter/Elven Hunter - Select 2.wav",
+            "usage": "play on click-select, pick randomly"
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Elven Hunter/Elven Hunter - Select 3.wav",
+            "usage": "play on click-select, pick randomly"
+          }
+        ]
       }
     }
   }

@@ -77,6 +77,49 @@
           "path": "assets/Sprites/Units/High Elves/Longbow/Longbow - walk [AEMXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/High Elves/Longbow/Longbow - Order 1 - Very well.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Very well."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Longbow/Longbow - Order 2 - In due course.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "In due course."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Longbow/Longbow - Order 3 - Fire away!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Fire away!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/High Elves/Longbow/Longbow - Ready - My arrows fly at your command.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "My arrows fly at your command."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/High Elves/Longbow/Longbow - Select 1 - Our arrows nocked.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Our arrows nocked."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Longbow/Longbow - Select 2 - Our bows strung.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Our bows strung."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Longbow/Longbow - Select 3 - Let lesser races beware!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Let lesser races beware!"
+          }
+        ]
       }
     }
   }

@@ -94,6 +94,40 @@
           "path": "assets/Sprites/Units/Plaguelords/Eye of Flame/Eye of Flame - walk [AGFLw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Eye of Flame/Eye of Flame - Deathblow.wav",
+            "usage": "play when the entity kills a target"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Eye of Flame/Eye of Flame - Order 1.wav",
+            "usage": "play when an action is queued / a target is set"
+          },
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Eye of Flame/Eye of Flame - Order 2.wav",
+            "usage": "play when an action is queued / a target is set"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Eye of Flame/Eye of Flame - Ready.wav",
+            "usage": "play when the entity spawns / is recruited"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Eye of Flame/Eye of Flame - Select 1.wav",
+            "usage": "play on click-select, pick randomly"
+          },
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Eye of Flame/Eye of Flame - Select 2.wav",
+            "usage": "play on click-select, pick randomly"
+          }
+        ]
       }
     }
   }

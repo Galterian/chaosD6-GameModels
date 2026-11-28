@@ -76,6 +76,56 @@
           "path": "assets/Sprites/Units/Minotaurs/Minotaur/Minotaur - walk [AMIXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Minotaur/Minotaur - Deathblow - Feast tonight! Ha ha ha ha!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Feast tonight! Ha ha ha ha!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Minotaur/Minotaur - Order 1 - Growl.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Growl."
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Minotaur/Minotaur - Order 2 - Kill!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Kill!"
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Minotaur/Minotaur - Order 3 - Eat!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Eat!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Minotaur/Minotaur - Ready - We come for battle!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "We come for battle!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Minotaur/Minotaur - Select 1 - Growl.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Growl."
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Minotaur/Minotaur - Select 2 - What.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "What."
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Minotaur/Minotaur - Select 3 - I smell blood.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I smell blood."
+          }
+        ]
       }
     }
   }

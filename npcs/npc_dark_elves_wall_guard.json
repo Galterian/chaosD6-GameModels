@@ -76,6 +76,39 @@
           "path": "assets/Sprites/Units/Dark Elves/Dark Archer/Dark Archer - walk [AKMXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Dark Archer/Dark Archer - Order 1 - My pleasure.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "My pleasure."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Dark Archer/Dark Archer - Order 2 - As you wish, Master.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "As you wish, Master."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Dark Archer/Dark Archer - Ready - My life is yours to do with as you will.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "My life is yours to do with as you will."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Dark Archer/Dark Archer - Select 1 - I live to serve.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I live to serve."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Dark Archer/Dark Archer - Select 2 - Name your desire.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Name your desire."
+          }
+        ]
       }
     }
   }

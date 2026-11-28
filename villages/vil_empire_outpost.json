@@ -1,30 +1,30 @@
 {
   "schema": "chaosd6.village/1",
-  "id": "vil_dark_elves_hamlet",
-  "version": "1.0.0",
-  "race": "race_dark_elves",
-  "size": "hamlet",
-  "team": "{name} Hamlet",
+  "id": "vil_empire_outpost",
+  "version": "1.1.0",
+  "race": "race_empire",
+  "size": "outpost",
+  "team": "{name} Outpost",
   "radius": 3,
   "clear_radius": 5,
   "cap": 6,
   "layout": [
     {
-      "building": "bld_dark_elves_centre",
+      "building": "bld_empire_archway",
       "at": [
         0,
         0
       ]
     },
     {
-      "building": "bld_dark_elves_shop",
+      "building": "bld_empire_granary",
       "at": [
         2,
         -2
       ]
     },
     {
-      "building": "bld_dark_elves_lore",
+      "building": "bld_empire_barn",
       "at": [
         -2,
         2
@@ -33,35 +33,35 @@
   ],
   "residents": [
     {
-      "npc": "npc_dark_elves_quest_giver",
+      "npc": "npc_empire_reeve",
       "at": [
         1,
         1
       ]
     },
     {
-      "npc": "npc_dark_elves_storyteller",
+      "npc": "npc_empire_chronicler",
       "at": [
         -1,
         -1
       ]
     },
     {
-      "npc": "npc_dark_elves_builder",
+      "npc": "npc_empire_builder",
       "at": [
         -1,
         0
       ]
     },
     {
-      "npc": "npc_dark_elves_fighter",
+      "npc": "npc_empire_archer",
       "at": [
         1,
         0
       ]
     },
     {
-      "npc": "npc_dark_elves_trader",
+      "npc": "npc_empire_trader",
       "at": [
         0,
         -2
@@ -88,7 +88,7 @@
     "threat_radius": 9
   },
   "quests": [
-    "quest_dark_elves_teach",
-    "quest_dark_elves_elders"
+    "quest_empire_barricade",
+    "quest_empire_healing"
   ]
 }

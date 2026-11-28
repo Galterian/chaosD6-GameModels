@@ -102,6 +102,56 @@
           "path": "assets/Sprites/Units/High Elves/Iceguard/Iceguard - walk [AEIXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/High Elves/Iceguard/Iceguard - Deathblow - My spear seeks your soul!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "My spear seeks your soul!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/High Elves/Iceguard/Iceguard - Order 1 - Indeed.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Indeed."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Iceguard/Iceguard - Order 2 - For Ehlanna!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "For Ehlanna!"
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Iceguard/Iceguard - Order 3 - In the Queen's name.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "In the Queen's name."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/High Elves/Iceguard/Iceguard - Ready - The Ice Guard never rest.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "The Ice Guard never rest."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/High Elves/Iceguard/Iceguard - Select 1 - Prepare.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Prepare."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Iceguard/Iceguard - Select 2 - I am ready.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I am ready."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Iceguard/Iceguard - Select 3 - Her will be done.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Her will be done."
+          }
+        ]
       }
     }
   }

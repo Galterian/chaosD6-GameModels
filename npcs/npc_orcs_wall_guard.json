@@ -76,6 +76,49 @@
           "path": "assets/Sprites/Units/Orcs/Kobold Sniper/Kobold Sniper - walk [AOOXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Kobold Sniper/Kobold Sniper - Order 1 - Ready.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Ready."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Kobold Sniper/Kobold Sniper - Order 2 - Aim.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Aim."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Kobold Sniper/Kobold Sniper - Order 3 - Fire!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Fire!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Kobold Sniper/Kobold Sniper - Ready - Just need one clear shot.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Just need one clear shot."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Kobold Sniper/Kobold Sniper - Select 1 - Yeah.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Yeah."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Kobold Sniper/Kobold Sniper - Select 2 - Way to go!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Way to go!"
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Kobold Sniper/Kobold Sniper - Select 3 - Don't mess with me.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Don't mess with me."
+          }
+        ]
       }
     }
   }

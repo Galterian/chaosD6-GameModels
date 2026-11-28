@@ -77,6 +77,49 @@
           "path": "assets/Sprites/Units/Wood Elves/Druid/Druid - walk [AWNXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Druid/Druid - Order 1 - Okay.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Okay."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Druid/Druid - Order 2 - Is that wise.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Is that wise."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Druid/Druid - Order 3 - Are you sure.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Are you sure."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Druid/Druid - Ready - The Council of Runes sends greetings, Lord.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "The Council of Runes sends greetings, Lord."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Druid/Druid - Select 1 - Lord.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Lord."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Druid/Druid - Select 2 - Be careful.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Be careful."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Druid/Druid - Select 3 - I sense danger.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I sense danger."
+          }
+        ]
       }
     }
   }

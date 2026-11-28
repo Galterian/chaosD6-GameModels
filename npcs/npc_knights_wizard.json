@@ -90,6 +90,66 @@
           "path": "assets/Sprites/Units/Knights/Sirian/Sirian - walk [ATHXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Knights/Sirian/Sirian - Deathblow - Feel the pain!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Feel the pain!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Knights/Sirian/Sirian - Order 1 - Onwards!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Onwards!"
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Sirian/Sirian - Order 2 - Towards absolution.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Towards absolution."
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Sirian/Sirian - Order 3 - Feel my wrath.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Feel my wrath."
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Sirian/Sirian - Order 4 - Slay the unholy ones.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Slay the unholy ones."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Knights/Sirian/Sirian - Ready - Behold the bright blade of Justice!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Behold the bright blade of Justice!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Knights/Sirian/Sirian - Select 1 - Behold!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Behold!"
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Sirian/Sirian - Select 2 - Judgment hath come!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Judgment hath come!"
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Sirian/Sirian - Select 3 - The light shall rise.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "The light shall rise."
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Sirian/Sirian - Select 4 - The dark shall fall.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "The dark shall fall."
+          }
+        ]
       }
     }
   }

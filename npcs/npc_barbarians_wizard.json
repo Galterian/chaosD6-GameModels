@@ -90,6 +90,58 @@
           "path": "assets/Sprites/Units/Barbarians/Tempest/Tempest - walk [ATBXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/Tempest/Tempest - Order 1 - Behold!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Behold!"
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Tempest/Tempest - Order 2 - Fear my fury!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Fear my fury!"
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Tempest/Tempest - Order 3 - Bow before your god!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Bow before your god!"
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Tempest/Tempest - Order 4 - Bring on the storm!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Bring on the storm!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/Tempest/Tempest - Ready - I am Tempest!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "I am Tempest!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/Tempest/Tempest - Select 1 - I rule the sky!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I rule the sky!"
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Tempest/Tempest - Select 2 - The anger of thunder.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "The anger of thunder."
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Tempest/Tempest - Select 3 - The speed of lightning.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "The speed of lightning."
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Tempest/Tempest - Select 4.wav",
+            "usage": "play on click-select, pick randomly"
+          }
+        ]
       }
     }
   }

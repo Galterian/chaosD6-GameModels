@@ -77,6 +77,56 @@
           "path": "assets/Sprites/Units/Barbarians/Rider/Rider - walk [ABCXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/Rider/Rider - Deathblow - Ride them down!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Ride them down!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/Rider/Rider - Order 1 - Lead on!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Lead on!"
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Rider/Rider - Order 2 - We ride.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "We ride."
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Rider/Rider - Order 3 - Like the wind!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Like the wind!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/Rider/Rider - Ready - Ready to ride!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Ready to ride!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/Rider/Rider - Select 1 - Lord.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Lord."
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Rider/Rider - Select 2 - Master.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Master."
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Rider/Rider - Select 3 - Where do we ride.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Where do we ride."
+          }
+        ]
       }
     }
   }

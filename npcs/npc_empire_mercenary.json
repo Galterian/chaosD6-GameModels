@@ -140,6 +140,66 @@
           "path": "assets/Sprites/Units/Empire/Mercenary/Mercenary - walk [Ahcxw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Empire/Mercenary/Mercenary - Deathblow - Cut the dogs down!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Cut the dogs down!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Empire/Mercenary/Mercenary - Order 1 - Done.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Done."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Mercenary/Mercenary - Order 2 - I fight, you pay.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I fight, you pay."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Mercenary/Mercenary - Order 3 - It's your coin.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "It's your coin."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Mercenary/Mercenary - Order 4 - This will cost.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "This will cost."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Empire/Mercenary/Mercenary - Ready - Sword for hire!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Sword for hire!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Empire/Mercenary/Mercenary - Select 1 - Yes.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Yes."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Mercenary/Mercenary - Select 2 - Point the way.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Point the way."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Mercenary/Mercenary - Select 3 - You pay, I fight.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "You pay, I fight."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Mercenary/Mercenary - Select 4 - I serve the highest bidder.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I serve the highest bidder."
+          }
+        ]
       }
     }
   }

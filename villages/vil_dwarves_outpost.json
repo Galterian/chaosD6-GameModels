@@ -1,30 +1,30 @@
 {
   "schema": "chaosd6.village/1",
-  "id": "vil_dark_dwarves_hamlet",
+  "id": "vil_dwarves_outpost",
   "version": "1.0.0",
-  "race": "race_dark_dwarves",
-  "size": "hamlet",
-  "team": "{name} Hamlet",
+  "race": "race_dwarves",
+  "size": "outpost",
+  "team": "{name} Outpost",
   "radius": 3,
   "clear_radius": 5,
   "cap": 6,
   "layout": [
     {
-      "building": "bld_dark_dwarves_centre",
+      "building": "bld_dwarves_centre",
       "at": [
         0,
         0
       ]
     },
     {
-      "building": "bld_dark_dwarves_shop",
+      "building": "bld_dwarves_shop",
       "at": [
         2,
         -2
       ]
     },
     {
-      "building": "bld_dark_dwarves_lore",
+      "building": "bld_dwarves_lore",
       "at": [
         -2,
         2
@@ -33,35 +33,35 @@
   ],
   "residents": [
     {
-      "npc": "npc_dark_dwarves_quest_giver",
+      "npc": "npc_dwarves_quest_giver",
       "at": [
         1,
         1
       ]
     },
     {
-      "npc": "npc_dark_dwarves_storyteller",
+      "npc": "npc_dwarves_storyteller",
       "at": [
         -1,
         -1
       ]
     },
     {
-      "npc": "npc_dark_dwarves_builder",
+      "npc": "npc_dwarves_builder",
       "at": [
         -1,
         0
       ]
     },
     {
-      "npc": "npc_dark_dwarves_fighter",
+      "npc": "npc_dwarves_fighter",
       "at": [
         1,
         0
       ]
     },
     {
-      "npc": "npc_dark_dwarves_trader",
+      "npc": "npc_dwarves_trader",
       "at": [
         0,
         -2
@@ -88,7 +88,7 @@
     "threat_radius": 9
   },
   "quests": [
-    "quest_dark_dwarves_teach",
-    "quest_dark_dwarves_elders"
+    "quest_dwarves_teach",
+    "quest_dwarves_elders"
   ]
 }

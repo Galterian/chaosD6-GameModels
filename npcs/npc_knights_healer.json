@@ -77,6 +77,59 @@
           "path": "assets/Sprites/Units/Knights/Inquisitor/Inquisitor - walk [AHGXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Knights/Inquisitor/Inquisitor - Order 1 - Submit!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Submit!"
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Inquisitor/Inquisitor - Order 2 - Answer this!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Answer this!"
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Inquisitor/Inquisitor - Order 3 - Evil is everywhere.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Evil is everywhere."
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Inquisitor/Inquisitor - Order 4 - Your thoughts betray you.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Your thoughts betray you."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Knights/Inquisitor/Inquisitor - Ready - I seek only the truth.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "I seek only the truth."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Knights/Inquisitor/Inquisitor - Select 1 - Tell the truth.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Tell the truth."
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Inquisitor/Inquisitor - Select 2 - Tell me now!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Tell me now!"
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Inquisitor/Inquisitor - Select 3 - The time for lies is past.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "The time for lies is past."
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Inquisitor/Inquisitor - Select 4 - Nobody expects the Etherian Inquisition!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Nobody expects the Etherian Inquisition!"
+          }
+        ]
       }
     }
   }

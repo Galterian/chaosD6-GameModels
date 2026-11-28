@@ -87,6 +87,59 @@
           "path": "assets/Sprites/Units/Minotaurs/Skull of Sartek/Skull of Sartek - walk [ATMXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Skull of Sartek/Skull of Sartek - Order 1 - Despair!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Despair!"
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Skull of Sartek/Skull of Sartek - Order 2 - Sense the terror!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Sense the terror!"
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Skull of Sartek/Skull of Sartek - Order 3 - They tremble!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "They tremble!"
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Skull of Sartek/Skull of Sartek - Order 4 - None will survive!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "None will survive!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Skull of Sartek/Skull of Sartek - Ready - The eyes of Sartek are upon you.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "The eyes of Sartek are upon you."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Skull of Sartek/Skull of Sartek - Select 1 - Look into my eyes!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Look into my eyes!"
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Skull of Sartek/Skull of Sartek - Select 2 - I see weakness.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I see weakness."
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Skull of Sartek/Skull of Sartek - Select 3 - Abandon hope.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Abandon hope."
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Skull of Sartek/Skull of Sartek - Select 4 - Flee from the rage of Sartek.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Flee from the rage of Sartek."
+          }
+        ]
       }
     }
   }

@@ -76,6 +76,59 @@
           "path": "assets/Sprites/Units/Daemons/Daemon/Daemon - walk [AADEw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Daemons/Daemon/Daemon - Deathblow - Feel my lash!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Feel my lash!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Daemons/Daemon/Daemon - Order 1 - Doom.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Doom."
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Daemon/Daemon - Order 2 - Slaughter.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Slaughter."
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Daemon/Daemon - Order 3 - Torture.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Torture."
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Daemon/Daemon - Order 4 - All shall be corrupted.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "All shall be corrupted."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Daemons/Daemon/Daemon - Select 1 - I bring pain.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I bring pain."
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Daemon/Daemon - Select 2 - They shall suffer.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "They shall suffer."
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Daemon/Daemon - Select 3 - For all eternity.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "For all eternity."
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Daemon/Daemon - Select 4 - My wrath is an eternal flame.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "My wrath is an eternal flame."
+          }
+        ]
       }
     }
   }

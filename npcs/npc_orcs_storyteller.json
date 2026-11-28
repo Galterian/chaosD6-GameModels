@@ -87,6 +87,56 @@
           "path": "assets/Sprites/Units/Orcs/Goblin Chief/Goblin Chief - walk [AOKXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Goblin Chief/Goblin Chief - Deathblow - My club, your head, big smack!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "My club, your head, big smack!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Goblin Chief/Goblin Chief - Order 1 - Going.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Going."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Goblin Chief/Goblin Chief - Order 2 - Ya!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Ya!"
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Goblin Chief/Goblin Chief - Order 3 - Like crazy!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Like crazy!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Goblin Chief/Goblin Chief - Ready - Goblin here.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Goblin here."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Goblin Chief/Goblin Chief - Select 1 - You call me.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "You call me."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Goblin Chief/Goblin Chief - Select 2 - What you want.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "What you want."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Goblin Chief/Goblin Chief - Select 3 - Not make sense.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Not make sense."
+          }
+        ]
       }
     }
   }

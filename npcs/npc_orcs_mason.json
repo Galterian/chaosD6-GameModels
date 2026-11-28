@@ -87,6 +87,46 @@
           "path": "assets/Sprites/Units/Orcs/Goblin/Goblin - walk [AOSXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Goblin/Goblin - Deathblow - Gotcha!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Gotcha!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Goblin/Goblin - Order 1 - Go!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Go!"
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Goblin/Goblin - Order 2 - On my way.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "On my way."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Goblin/Goblin - Ready - Ready.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Ready."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Goblin/Goblin - Select 1 - Hee hee hee hee hee hee!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Hee hee hee hee hee hee!"
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Goblin/Goblin - Select 2 - Yes.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Yes."
+          }
+        ]
       }
     }
   }

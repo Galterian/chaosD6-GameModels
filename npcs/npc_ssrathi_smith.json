@@ -93,6 +93,56 @@
           "path": "assets/Sprites/Units/Ssrathi/Snakeman/Snakeman - walk [ALIXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Snakeman/Snakeman - Deathblow - The venom flows!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "The venom flows!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Snakeman/Snakeman - Order 1 - Yes.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Yes."
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Snakeman/Snakeman - Order 2 - We obey!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "We obey!"
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Snakeman/Snakeman - Order 3 - Be warned!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Be warned!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Snakeman/Snakeman - Ready - Allies for the Ssrathi.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Allies for the Ssrathi."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Snakeman/Snakeman - Select 1 - Blood is cold.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Blood is cold."
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Snakeman/Snakeman - Select 2 - Anger is hot.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Anger is hot."
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Snakeman/Snakeman - Select 3 - Vengeance is like fire!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Vengeance is like fire!"
+          }
+        ]
       }
     }
   }

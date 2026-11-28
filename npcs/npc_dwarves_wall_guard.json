@@ -76,6 +76,49 @@
           "path": "assets/Sprites/Units/Dwarves/Dwarf Crossbow/Dwarf Crossbow - walk [ADMXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Crossbow/Dwarf Crossbow - Order 1 - Okay.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Okay."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Crossbow/Dwarf Crossbow - Order 2 - Oh, that'll help.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Oh, that'll help."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Crossbow/Dwarf Crossbow - Order 3 - That's it, then!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "That's it, then!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Crossbow/Dwarf Crossbow - Ready - Nice day for a bit of target practice.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Nice day for a bit of target practice."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Crossbow/Dwarf Crossbow - Select 1 - Again.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Again."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Crossbow/Dwarf Crossbow - Select 2 - Can I help ye.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Can I help ye."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Crossbow/Dwarf Crossbow - Select 3 - No. You point - I shoot.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "No. You point - I shoot."
+          }
+        ]
       }
     }
   }

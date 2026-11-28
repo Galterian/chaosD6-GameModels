@@ -77,6 +77,26 @@
           "path": "assets/Sprites/Units/Minotaurs/Basilisk/Basilisk - walk [AOXXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Basilisk/Basilisk - Order 1.wav",
+            "usage": "play when an action is queued / a target is set"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Basilisk/Basilisk - Ready.wav",
+            "usage": "play when the entity spawns / is recruited"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Basilisk/Basilisk - Select 1.wav",
+            "usage": "play on click-select, pick randomly"
+          }
+        ]
       }
     }
   }

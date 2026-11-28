@@ -79,6 +79,66 @@
           "path": "assets/Sprites/Units/Ssrathi/Iriki/Iriki - walk [ATLXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Iriki/Iriki - Deathblow - ... at the mighty Iriki.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "... at the mighty Iriki."
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Iriki/Iriki - Order 1 - Oh yes!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Oh yes!"
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Iriki/Iriki - Order 2 - A sacrifice.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "A sacrifice."
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Iriki/Iriki - Order 3 - Our time approaches.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Our time approaches."
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Iriki/Iriki - Order 4 - The Sun God speaks to me.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "The Sun God speaks to me."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Iriki/Iriki - Ready - Tremble unbelievers, Iriki is here.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Tremble unbelievers, Iriki is here."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Iriki/Iriki - Select 1 - Unbelievers!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Unbelievers!"
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Iriki/Iriki - Select 2 - ...take this land.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "...take this land."
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Iriki/Iriki - Select 3 - Cold bloods shall rule.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Cold bloods shall rule."
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Iriki/Iriki - Select 4 - Warm bloods must die.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Warm bloods must die."
+          }
+        ]
       }
     }
   }

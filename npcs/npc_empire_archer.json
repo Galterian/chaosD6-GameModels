@@ -76,6 +76,49 @@
           "path": "assets/Sprites/Units/Empire/Archer/Archer - walk [APMXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Empire/Archer/Archer - Order 1 - Careful.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Careful."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Archer/Archer - Order 2 - Take aim.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Take aim."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Archer/Archer - Order 3 - Fire!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Fire!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Empire/Archer/Archer - Ready - Imperial archer reporting for duty.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Imperial archer reporting for duty."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Empire/Archer/Archer - Select 1 - Ready.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Ready."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Archer/Archer - Select 2 - Cycling targets.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Cycling targets."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Archer/Archer - Select 3 - Quivers are full.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Quivers are full."
+          }
+        ]
       }
     }
   }

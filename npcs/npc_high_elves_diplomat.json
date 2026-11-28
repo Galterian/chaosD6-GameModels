@@ -136,6 +136,66 @@
           "path": "assets/Sprites/Units/High Elves/King Lunarion/King Lunarion - walk [ATEXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/High Elves/King Lunarion/King Lunarion - Deathblow - Off with his head!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Off with his head!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/High Elves/King Lunarion/King Lunarion - Order 1 - Duty leads us.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Duty leads us."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/King Lunarion/King Lunarion - Order 2 - Honor guides us.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Honor guides us."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/King Lunarion/King Lunarion - Order 3 - Courage strengthens us.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Courage strengthens us."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/King Lunarion/King Lunarion - Order 4 - Such is the will of the King.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Such is the will of the King."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/High Elves/King Lunarion/King Lunarion - Ready - Make way for the Moon King!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Make way for the Moon King!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/High Elves/King Lunarion/King Lunarion - Select 1 - To arms!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "To arms!"
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/King Lunarion/King Lunarion - Select 2 - Take off your weapons.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Take off your weapons."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/King Lunarion/King Lunarion - Select 3 - Swear fealty to me.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Swear fealty to me."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/King Lunarion/King Lunarion - Select 4 - Submit to my power.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Submit to my power."
+          }
+        ]
       }
     }
   }

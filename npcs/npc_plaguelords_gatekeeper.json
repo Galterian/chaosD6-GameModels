@@ -87,6 +87,49 @@
           "path": "assets/Sprites/Units/Plaguelords/Ghoul/Ghoul - walk [AGPCw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Ghoul/Ghoul - Order 1 - As you will.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "As you will."
+          },
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Ghoul/Ghoul - Order 2 - The hunger.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "The hunger."
+          },
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Ghoul/Ghoul - Order 3 - Warm flesh.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Warm flesh."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Ghoul/Ghoul - Ready - The Plague Lord calls.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "The Plague Lord calls."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Ghoul/Ghoul - Select 1 - I smell blood.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I smell blood."
+          },
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Ghoul/Ghoul - Select 2 - Feel my pain.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Feel my pain."
+          },
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Ghoul/Ghoul - Select 3 - Taste my flesh.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Taste my flesh."
+          }
+        ]
       }
     }
   }

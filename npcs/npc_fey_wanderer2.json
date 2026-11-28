@@ -77,6 +77,49 @@
           "path": "assets/Sprites/Units/Fey/Pixie/Pixie - walk [AEXXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Fey/Pixie/Pixie - Order 1 - Okay.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Okay."
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Pixie/Pixie - Order 2 - Say please.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Say please."
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Pixie/Pixie - Order 3 - First, tell me I'm pretty!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "First, tell me I'm pretty!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Fey/Pixie/Pixie - Ready - Who shall dance with the pixie.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Who shall dance with the pixie."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Fey/Pixie/Pixie - Select 1 - Hee hee-hee-hee heeaaah!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Hee hee-hee-hee heeaaah!"
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Pixie/Pixie - Select 2 - Look at me!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Look at me!"
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Pixie/Pixie - Select 3 - Dance with me!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Dance with me!"
+          }
+        ]
       }
     }
   }

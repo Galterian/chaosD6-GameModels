@@ -98,6 +98,59 @@
           "path": "assets/Sprites/Units/Daemons/Summoner/Summoner - walk [AVGXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Daemons/Summoner/Summoner - Order 1 - It shall be so.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "It shall be so."
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Summoner/Summoner - Order 2 - To chaos and death!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "To chaos and death!"
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Summoner/Summoner - Order 3 - Open wide the gate.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Open wide the gate."
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Summoner/Summoner - Order 4 - Power fills my soul.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Power fills my soul."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Daemons/Summoner/Summoner - Ready - At my word, let the portals swing wide!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "At my word, let the portals swing wide!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Daemons/Summoner/Summoner - Select 1 - I call upon the dark powers.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I call upon the dark powers."
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Summoner/Summoner - Select 2 - Let loose the dogs of war.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Let loose the dogs of war."
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Summoner/Summoner - Select 3 - Yes.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Yes."
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Summoner/Summoner - Select 4 - I am my own master!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I am my own master!"
+          }
+        ]
       }
     }
   }

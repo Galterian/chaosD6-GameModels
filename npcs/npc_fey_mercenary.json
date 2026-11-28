@@ -132,6 +132,66 @@
           "path": "assets/Sprites/Units/Fey/Banshee/Banshee - walk [AFGXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Fey/Banshee/Banshee - Deathblow - Shriek.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Shriek."
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Fey/Banshee/Banshee - Order 1 - As you will.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "As you will."
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Banshee/Banshee - Order 2 - I go, hence.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I go, hence."
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Banshee/Banshee - Order 3 - In Her light.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "In Her light."
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Banshee/Banshee - Order 4 - Trifle not with us!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Trifle not with us!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Fey/Banshee/Banshee - Ready - The Moon is my mistress!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "The Moon is my mistress!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Fey/Banshee/Banshee - Select 1 - Yes!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Yes!"
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Banshee/Banshee - Select 2 - Banish the light.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Banish the light."
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Banshee/Banshee - Select 3 - Gaze upon Her beauty!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Gaze upon Her beauty!"
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Banshee/Banshee - Select 4 - Bathe in Her glory.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Bathe in Her glory."
+          }
+        ]
       }
     }
   }

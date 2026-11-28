@@ -140,6 +140,49 @@
           "path": "assets/Sprites/Units/Wood Elves/Gladewarden/Gladewarden - walk [AWMXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Gladewarden/Gladewarden - Order 1 - Quickly.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Quickly."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Gladewarden/Gladewarden - Order 2 - Quietly.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Quietly."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Gladewarden/Gladewarden - Order 3 - Be silent.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Be silent."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Gladewarden/Gladewarden - Ready - Tread softly, danger is near.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Tread softly, danger is near."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Gladewarden/Gladewarden - Select 1 - Hark!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Hark!"
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Gladewarden/Gladewarden - Select 2 - Be still.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Be still."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Gladewarden/Gladewarden - Select 3 - Set the ambush.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Set the ambush."
+          }
+        ]
       }
     }
   }

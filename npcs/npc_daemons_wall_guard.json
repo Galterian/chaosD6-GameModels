@@ -76,6 +76,56 @@
           "path": "assets/Sprites/Units/Daemons/Salamander/Salamander - walk [AVDXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Daemons/Salamander/Salamander - Deathblow - Violent whooshing.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Violent whooshing."
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Daemons/Salamander/Salamander - Order 1 - Loud roar.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Loud roar."
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Salamander/Salamander - Order 2 - High roar.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "High roar."
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Salamander/Salamander - Order 3 - Short roar.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Short roar."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Daemons/Salamander/Salamander - Ready - Long roar.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Long roar."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Daemons/Salamander/Salamander - Select 1 - Short hiss.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Short hiss."
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Salamander/Salamander - Select 2 - Low hiss.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Low hiss."
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Salamander/Salamander - Select 3 - Long hiss.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Long hiss."
+          }
+        ]
       }
     }
   }

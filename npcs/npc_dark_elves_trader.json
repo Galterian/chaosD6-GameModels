@@ -148,6 +148,46 @@
           "path": "assets/Sprites/Units/Dark Elves/Dark Infantry/Dark Infantry - walk [AKIXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Dark Infantry/Dark Infantry - Deathblow - Ready the rack!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Ready the rack!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Dark Infantry/Dark Infantry - Order 1 - Gladly!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Gladly!"
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Dark Infantry/Dark Infantry - Order 2 - Blood.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Blood."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Dark Infantry/Dark Infantry - Ready - Your pain is my pleasure.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Your pain is my pleasure."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Dark Infantry/Dark Infantry - Select 1 - Pain!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Pain!"
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Dark Infantry/Dark Infantry - Select 2 - Death.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Death."
+          }
+        ]
       }
     }
   }

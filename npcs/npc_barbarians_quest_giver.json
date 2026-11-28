@@ -97,6 +97,66 @@
           "path": "assets/Sprites/Units/Barbarians/Warlord/Warlord - walk [ABEXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/Warlord/Warlord - Deathblow - Die, you filthy pig!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Die, you filthy pig!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/Warlord/Warlord - Order 1 - To war!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "To war!"
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Warlord/Warlord - Order 2 - March on!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "March on!"
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Warlord/Warlord - Order 3 - Victory is ours!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Victory is ours!"
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Warlord/Warlord - Order 4 - We march to glory!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "We march to glory!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/Warlord/Warlord - Ready - Gather the tribes!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Gather the tribes!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/Warlord/Warlord - Select 1 - It begins!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "It begins!"
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Warlord/Warlord - Select 2 - Sharpen the axes!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Sharpen the axes!"
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Warlord/Warlord - Select 3 - Bring your spears!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Bring your spears!"
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Warlord/Warlord - Select 4 - Strap on your swords!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Strap on your swords!"
+          }
+        ]
       }
     }
   }

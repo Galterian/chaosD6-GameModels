@@ -80,6 +80,66 @@
           "path": "assets/Sprites/Units/Dark Dwarves/Bronze Golem/Bronze Golem - walk [AAGXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Bronze Golem/Bronze Golem - Deathblow - I squash!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "I squash!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Bronze Golem/Bronze Golem - Order 1 - I go.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I go."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Bronze Golem/Bronze Golem - Order 2 - I do that.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I do that."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Bronze Golem/Bronze Golem - Order 3 - I go now.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I go now."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Bronze Golem/Bronze Golem - Order 4 - I follow order.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I follow order."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Bronze Golem/Bronze Golem - Ready - Golem. Bronze! Ready.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Golem. Bronze! Ready."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Bronze Golem/Bronze Golem - Select 1 - I wait.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I wait."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Bronze Golem/Bronze Golem - Select 2 - Command me.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Command me."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Bronze Golem/Bronze Golem - Select 3 - Give direction.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Give direction."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Bronze Golem/Bronze Golem - Select 4 - Need input.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Need input."
+          }
+        ]
       }
     }
   }

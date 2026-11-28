@@ -148,6 +148,56 @@
           "path": "assets/Sprites/Units/Ssrathi/Chameleon/Chameleon - walk [ALBXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Chameleon/Chameleon - Deathblow - Surprise!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Surprise!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Chameleon/Chameleon - Order 1 - Yes, yes!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Yes, yes!"
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Chameleon/Chameleon - Order 2 - Run, run!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Run, run!"
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Chameleon/Chameleon - Order 3 - As master wishes.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "As master wishes."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Chameleon/Chameleon - Ready - Now, quick, must build!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Now, quick, must build!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Chameleon/Chameleon - Select 1 - Now you see me.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Now you see me."
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Chameleon/Chameleon - Select 2 - Now you don't!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Now you don't!"
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Chameleon/Chameleon - Select 3 - You too slow.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "You too slow."
+          }
+        ]
       }
     }
   }

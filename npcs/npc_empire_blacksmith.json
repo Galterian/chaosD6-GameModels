@@ -104,6 +104,46 @@
           "path": "assets/Sprites/Units/Empire/Pikeman/Pikeman - walk [Ahixw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Empire/Pikeman/Pikeman - Deathblow - Disembowel him, Sir!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Disembowel him, Sir!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Empire/Pikeman/Pikeman - Order 1 - Quick march!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Quick march!"
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Pikeman/Pikeman - Order 2 - Yes Sir!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Yes Sir!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Empire/Pikeman/Pikeman - Ready - Reporting for duty, Sir!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Reporting for duty, Sir!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Empire/Pikeman/Pikeman - Select 1 - Sir.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Sir."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Pikeman/Pikeman - Select 2 - Attention!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Attention!"
+          }
+        ]
       }
     }
   }

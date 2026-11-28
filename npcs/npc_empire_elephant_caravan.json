@@ -78,6 +78,66 @@
           "path": "assets/Sprites/Units/Empire/Elephant/Elephant - walk [APDXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Empire/Elephant/Elephant - Deathblow - Roadkill!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Roadkill!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Empire/Elephant/Elephant - Order 1 - Marching.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Marching."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Elephant/Elephant - Order 2 - Coming through!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Coming through!"
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Elephant/Elephant - Order 3 - Trample them!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Trample them!"
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Elephant/Elephant - Order 4 - Mind those tusks, they're sharp.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Mind those tusks, they're sharp."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Empire/Elephant/Elephant - Ready - Elephant ready!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Elephant ready!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Empire/Elephant/Elephant - Select 1 - All set.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "All set."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Elephant/Elephant - Select 2 - I'm warning you.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I'm warning you."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Elephant/Elephant - Select 3 - Don't stand behind me!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Don't stand behind me!"
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Elephant/Elephant - Select 4 - People down there look like ants.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "People down there look like ants."
+          }
+        ]
       }
     }
   }

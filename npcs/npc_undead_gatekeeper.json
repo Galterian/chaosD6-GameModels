@@ -87,6 +87,66 @@
           "path": "assets/Sprites/Units/Undead/Doom Knight/Doom Knight - walk [AUAXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Undead/Doom Knight/Doom Knight - Deathblow - Doom is at hand!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Doom is at hand!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Undead/Doom Knight/Doom Knight - Order 1 - That is so.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "That is so."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Doom Knight/Doom Knight - Order 2 - Judge not!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Judge not!"
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Doom Knight/Doom Knight - Order 3 - We are damned!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "We are damned!"
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Doom Knight/Doom Knight - Order 4 - We seek oblivion.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "We seek oblivion."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Undead/Doom Knight/Doom Knight - Ready - I am invincible!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "I am invincible!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Undead/Doom Knight/Doom Knight - Select 1 - No salvation.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "No salvation."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Doom Knight/Doom Knight - Select 2 - Your fate is foretold.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Your fate is foretold."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Doom Knight/Doom Knight - Select 3 - This world is lost!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "This world is lost!"
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Doom Knight/Doom Knight - Select 4 - I decide if you live or die.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I decide if you live or die."
+          }
+        ]
       }
     }
   }

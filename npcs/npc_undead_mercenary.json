@@ -132,6 +132,56 @@
           "path": "assets/Sprites/Units/Undead/Slayer Knight/Slayer Knight - walk [AULXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Undead/Slayer Knight/Slayer Knight - Deathblow - Pathetic creature!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Pathetic creature!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Undead/Slayer Knight/Slayer Knight - Order 1 - Crush them.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Crush them."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Slayer Knight/Slayer Knight - Order 2 - Smash them.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Smash them."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Slayer Knight/Slayer Knight - Order 3 - Kill them all!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Kill them all!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Undead/Slayer Knight/Slayer Knight - Ready - I feel much stronger.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "I feel much stronger."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Undead/Slayer Knight/Slayer Knight - Select 1 - Behold!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Behold!"
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Slayer Knight/Slayer Knight - Select 2 - Destruction.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Destruction."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Slayer Knight/Slayer Knight - Select 3 - I am the slayer.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I am the slayer."
+          }
+        ]
       }
     }
   }

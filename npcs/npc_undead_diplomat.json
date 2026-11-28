@@ -140,6 +140,56 @@
           "path": "assets/Sprites/Units/Undead/Wraith/Wraith - walk [AUKXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Undead/Wraith/Wraith - Deathblow - Come to me!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Come to me!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Undead/Wraith/Wraith - Order 1 - With ease.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "With ease."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Wraith/Wraith - Order 2 - For You, my Lord.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "For You, my Lord."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Wraith/Wraith - Order 3 - My touch is death.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "My touch is death."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Undead/Wraith/Wraith - Ready - Free, at last!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Free, at last!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Undead/Wraith/Wraith - Select 1 - Yes, Lord.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Yes, Lord."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Wraith/Wraith - Select 2 - What now.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "What now."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Wraith/Wraith - Select 3 - Feel my power.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Feel my power."
+          }
+        ]
       }
     }
   }

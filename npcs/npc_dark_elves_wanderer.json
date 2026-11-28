@@ -77,6 +77,66 @@
           "path": "assets/Sprites/Units/Dark Elves/Dark Rider/Dark Rider - walk [AKCXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Dark Rider/Dark Rider - Deathblow - Taste my dark blade!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Taste my dark blade!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Dark Rider/Dark Rider - Order 1 - All shall perish.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "All shall perish."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Dark Rider/Dark Rider - Order 2 - There is no escape.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "There is no escape."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Dark Rider/Dark Rider - Order 3 - And there is no justice.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "And there is no justice."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Dark Rider/Dark Rider - Order 4 - All shall perish.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "All shall perish."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Dark Rider/Dark Rider - Ready - Darkness rides the land.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Darkness rides the land."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Dark Rider/Dark Rider - Select 1 - Chaos reigns.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Chaos reigns."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Dark Rider/Dark Rider - Select 2 - The end is nigh.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "The end is nigh."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Dark Rider/Dark Rider - Select 3 - Dark Lords are rising.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Dark Lords are rising."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Dark Rider/Dark Rider - Select 4 - The reign of heroes is ended.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "The reign of heroes is ended."
+          }
+        ]
       }
     }
   }

@@ -87,6 +87,66 @@
           "path": "assets/Sprites/Units/Fey/The Forestmaster/The Forestmaster - walk [ATFXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Fey/The Forestmaster/The Forestmaster - Deathblow - Growl. You were warned!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Growl. You were warned!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Fey/The Forestmaster/The Forestmaster - Order 1 - Run!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Run!"
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/The Forestmaster/The Forestmaster - Order 2 - Flee!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Flee!"
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/The Forestmaster/The Forestmaster - Order 3 - Feel my wrath!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Feel my wrath!"
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/The Forestmaster/The Forestmaster - Order 4 - Leave this place or die!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Leave this place or die!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Fey/The Forestmaster/The Forestmaster - Ready - Beware mortals, the Forestmaster approaches….wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Beware mortals, the Forestmaster approaches…."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Fey/The Forestmaster/The Forestmaster - Select 1 - Heed my warnings!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Heed my warnings!"
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/The Forestmaster/The Forestmaster - Select 2 - Leave this place or die!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Leave this place or die!"
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/The Forestmaster/The Forestmaster - Select 3 - Death to all mortals.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Death to all mortals."
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/The Forestmaster/The Forestmaster - Select 4 - Ancient power protects me.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Ancient power protects me."
+          }
+        ]
       }
     }
   }

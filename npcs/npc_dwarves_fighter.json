@@ -76,6 +76,46 @@
           "path": "assets/Sprites/Units/Dwarves/Dwarf Infantry/Dwarf Infantry - walk [ADIXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Infantry/Dwarf Infantry - Deathblow - I need a good drink.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "I need a good drink."
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Infantry/Dwarf Infantry - Order 1 - As you wish.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "As you wish."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Infantry/Dwarf Infantry - Order 2 - Off we go then.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Off we go then."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Infantry/Dwarf Infantry - Ready - For a mug of ale, I'll do anything you want.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "For a mug of ale, I'll do anything you want."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Infantry/Dwarf Infantry - Select 1 - Cheers!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Cheers!"
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Infantry/Dwarf Infantry - Select 2 - I'm thirsty.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I'm thirsty."
+          }
+        ]
       }
     }
   }

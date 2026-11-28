@@ -94,6 +94,49 @@
           "path": "assets/Sprites/Units/Undead/Liche/Liche - walk [AUMXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Undead/Liche/Liche - Order 1 - For the harvest!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "For the harvest!"
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Liche/Liche - Order 2 - So much death!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "So much death!"
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Liche/Liche - Order 3 - So little time.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "So little time."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Undead/Liche/Liche - Ready - The time for the harvest is at hand.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "The time for the harvest is at hand."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Undead/Liche/Liche - Select 1 - Where now.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Where now."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Liche/Liche - Select 2 - Death.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Death."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Liche/Liche - Select 3 - Watch my staff!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Watch my staff!"
+          }
+        ]
       }
     }
   }

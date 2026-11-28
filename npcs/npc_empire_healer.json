@@ -77,6 +77,59 @@
           "path": "assets/Sprites/Units/Empire/White Mage/White Mage - walk [AHGWw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Empire/White Mage/White Mage - Order 1 - Of course.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Of course."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/White Mage/White Mage - Order 2 - With pleasure.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "With pleasure."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/White Mage/White Mage - Order 3 - Simply put.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Simply put."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/White Mage/White Mage - Order 4 - I would counsel a course of peace.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I would counsel a course of peace."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Empire/White Mage/White Mage - Ready - The White Council wishes to help thee.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "The White Council wishes to help thee."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Empire/White Mage/White Mage - Select 1 - Sire.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Sire."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/White Mage/White Mage - Select 2 - How may I help thee.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "How may I help thee."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/White Mage/White Mage - Select 3 - What is it you ask.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "What is it you ask."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/White Mage/White Mage - Select 4 - I sense much suffering.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I sense much suffering."
+          }
+        ]
       }
     }
   }

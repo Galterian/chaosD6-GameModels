@@ -93,6 +93,66 @@
           "path": "assets/Sprites/Units/Orcs/Ogre/Ogre - walk [AOJXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Ogre/Ogre - Deathblow - Hur hur hur hur! Did that hurt!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Hur hur hur hur! Did that hurt!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Ogre/Ogre - Order 1 - This way!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "This way!"
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Ogre/Ogre - Order 2 - No, not that way.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "No, not that way."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Ogre/Ogre - Order 3 - I forget.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I forget."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Ogre/Ogre - Order 4 - Now I remember!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Now I remember!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Ogre/Ogre - Ready - What am I doing here.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "What am I doing here."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Ogre/Ogre - Select 1 - Duh... Which way.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Duh... Which way."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Ogre/Ogre - Select 2 - Aaaaahh!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Aaaaahh!"
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Ogre/Ogre - Select 3 - Who are you again.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Who are you again."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Ogre/Ogre - Select 4 - What you want with me.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "What you want with me."
+          }
+        ]
       }
     }
   }

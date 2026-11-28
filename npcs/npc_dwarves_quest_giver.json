@@ -101,6 +101,66 @@
           "path": "assets/Sprites/Units/Dwarves/Dwarf Lord/Dwarf Lord - walk [ADGXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Lord/Dwarf Lord - Deathblow - Now you're going to get it!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Now you're going to get it!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Lord/Dwarf Lord - Order 1 - Alright.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Alright."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Lord/Dwarf Lord - Order 2 - Very cunning.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Very cunning."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Lord/Dwarf Lord - Order 3 - Here we go, then.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Here we go, then."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Lord/Dwarf Lord - Order 4 - Heh! I've really got short legs you know.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Heh! I've really got short legs you know."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Lord/Dwarf Lord - Ready - ''You looked like you could use a hand.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "''You looked like you could use a hand."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Lord/Dwarf Lord - Select 1 - Aye lad.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Aye lad."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Lord/Dwarf Lord - Select 2 - Gather the boys.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Gather the boys."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Lord/Dwarf Lord - Select 3 - We need a plan.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "We need a plan."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Lord/Dwarf Lord - Select 4 - Hey! I'm not as young as I used to be.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Hey! I'm not as young as I used to be."
+          }
+        ]
       }
     }
   }

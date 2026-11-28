@@ -90,6 +90,56 @@
           "path": "assets/Sprites/Units/Fey/Sylph/Sylph - walk [AFJXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Fey/Sylph/Sylph - Deathblow - You're no fun!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "You're no fun!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Fey/Sylph/Sylph - Order 1 - Pretty!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Pretty!"
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Sylph/Sylph - Order 2 - Lavender and Lilac!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Lavender and Lilac!"
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Sylph/Sylph - Order 3 - Dewdrops and Cowslips.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Dewdrops and Cowslips."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Fey/Sylph/Sylph - Ready - Spring is in the air!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Spring is in the air!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Fey/Sylph/Sylph - Select 1 - Flowers!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Flowers!"
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Sylph/Sylph - Select 2 - Buttercups and rainbows.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Buttercups and rainbows."
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Sylph/Sylph - Select 3 - You smell like a violet!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "You smell like a violet!"
+          }
+        ]
       }
     }
   }

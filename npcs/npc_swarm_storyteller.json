@@ -87,6 +87,56 @@
           "path": "assets/Sprites/Units/Swarm/Husk/Husk - walk [ARJXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Swarm/Husk/Husk - Deathblow - You will be consumed!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "You will be consumed!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Swarm/Husk/Husk - Order 1 - To dust.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "To dust."
+          },
+          {
+            "path": "assets/Sounds/Units/Swarm/Husk/Husk - Order 2 - Drained away!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Drained away!"
+          },
+          {
+            "path": "assets/Sounds/Units/Swarm/Husk/Husk - Order 3 - No memories.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "No memories."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Swarm/Husk/Husk - Ready - We serve you, Master!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "We serve you, Master!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Swarm/Husk/Husk - Select 1 - Dry bones.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Dry bones."
+          },
+          {
+            "path": "assets/Sounds/Units/Swarm/Husk/Husk - Select 2 - Parched.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Parched."
+          },
+          {
+            "path": "assets/Sounds/Units/Swarm/Husk/Husk - Select 3 - Sand.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Sand."
+          }
+        ]
       }
     }
   }

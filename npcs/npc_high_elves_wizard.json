@@ -104,6 +104,49 @@
           "path": "assets/Sprites/Units/High Elves/Mystic/Mystic - walk [AENXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/High Elves/Mystic/Mystic - Order 1 - My pleasure.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "My pleasure."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Mystic/Mystic - Order 2 - I'll be right there.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I'll be right there."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Mystic/Mystic - Order 3 - Right behind you.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Right behind you."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/High Elves/Mystic/Mystic - Ready - So you need some Magic.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "So you need some Magic."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/High Elves/Mystic/Mystic - Select 1 - Behold.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Behold."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Mystic/Mystic - Select 2 - Beware.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Beware."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Mystic/Mystic - Select 3 - My magic is strong.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "My magic is strong."
+          }
+        ]
       }
     }
   }

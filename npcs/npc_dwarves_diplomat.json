@@ -136,6 +136,59 @@
           "path": "assets/Sprites/Units/Dwarves/King Khalid/King Khalid - walk [ATDXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/King Khalid/King Khalid - Order 1 - Faster!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Faster!"
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/King Khalid/King Khalid - Order 2 - Come on lads!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Come on lads!"
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/King Khalid/King Khalid - Order 3 - I'm not that heavy, am I.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I'm not that heavy, am I."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/King Khalid/King Khalid - Order 4 - Me granny could run faster than you lot.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Me granny could run faster than you lot."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/King Khalid/King Khalid - Ready - Show some respect, the King is here!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Show some respect, the King is here!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/King Khalid/King Khalid - Select 1 - Lift me up!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Lift me up!"
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/King Khalid/King Khalid - Select 2 - By the hammer of Meranon.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "By the hammer of Meranon."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/King Khalid/King Khalid - Select 3 - Make way for the King.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Make way for the King."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/King Khalid/King Khalid - Select 4 - You've got nothing to fear from these bunch o….wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "You've got nothing to fear from these bunch o…."
+          }
+        ]
       }
     }
   }

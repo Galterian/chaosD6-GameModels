@@ -77,6 +77,46 @@
           "path": "assets/Sprites/Units/Barbarians/War Dog/War Dog - walk [ABDXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/War Dog/War Dog - Deathblow - Vicious growl.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Vicious growl."
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/War Dog/War Dog - Order 1 - Short growl.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Short growl."
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/War Dog/War Dog - Order 2 - Affirmative growl.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Affirmative growl."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/War Dog/War Dog - Ready - Howl.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Howl."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/War Dog/War Dog - Select 1 - Barking.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Barking."
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/War Dog/War Dog - Select 2 - Low growl.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Low growl."
+          }
+        ]
       }
     }
   }

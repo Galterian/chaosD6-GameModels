@@ -87,6 +87,66 @@
           "path": "assets/Sprites/Units/Wood Elves/Ancient Treant/Ancient Treant - walk [AWKXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Ancient Treant/Ancient Treant - Deathblow - Return to the earth.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Return to the earth."
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Ancient Treant/Ancient Treant - Order 1 - Mmm.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Mmm."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Ancient Treant/Ancient Treant - Order 2 - Always hasty.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Always hasty."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Ancient Treant/Ancient Treant - Order 3 - I remember.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I remember."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Ancient Treant/Ancient Treant - Order 4 - Time has not been kind.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Time has not been kind."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Ancient Treant/Ancient Treant - Ready - Oooh... How the years have passed.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Oooh... How the years have passed."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Ancient Treant/Ancient Treant - Select 1 - Oooh.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Oooh."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Ancient Treant/Ancient Treant - Select 2 - The forest speaks.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "The forest speaks."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Ancient Treant/Ancient Treant - Select 3 - The things I have seen.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "The things I have seen."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Ancient Treant/Ancient Treant - Select 4 - So much has changed.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "So much has changed."
+          }
+        ]
       }
     }
   }

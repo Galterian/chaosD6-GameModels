@@ -71,6 +71,27 @@
           "path": "assets/Sprites/Units/Siege/Battering Ram/Battering Ram - walk [ASBAw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Siege/Battering Ram/Battering Ram - Order 1.wav",
+            "usage": "play when an action is queued / a target is set"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Siege/Battering Ram/Battering Ram - Ready - Battering Ram! Rolling out!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Battering Ram! Rolling out!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Siege/Battering Ram/Battering Ram - Select 1.wav",
+            "usage": "play on click-select, pick randomly"
+          }
+        ]
       }
     }
   }

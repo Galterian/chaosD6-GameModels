@@ -81,6 +81,66 @@
           "path": "assets/Sprites/Units/Orcs/Giant/Giant - walk [AOGXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Giant/Giant - Deathblow - You look tasty.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "You look tasty."
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Giant/Giant - Order 1 - Duh okay!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Duh okay!"
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Giant/Giant - Order 2 - Need to eat.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Need to eat."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Giant/Giant - Order 3 - Must eat now!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Must eat now!"
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Giant/Giant - Order 4 - Might eat you!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Might eat you!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Giant/Giant - Ready - Who's for dinner.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Who's for dinner."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Giant/Giant - Select 1 - Yeah.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Yeah."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Giant/Giant - Select 2 - When's dinner!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "When's dinner!"
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Giant/Giant - Select 3 - Who bring the food.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Who bring the food."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Giant/Giant - Select 4 - I could eat half a dragon.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I could eat half a dragon."
+          }
+        ]
       }
     }
   }

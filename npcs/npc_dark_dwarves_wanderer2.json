@@ -77,6 +77,66 @@
           "path": "assets/Sprites/Units/Dark Dwarves/Grond/Grond - walk [ATAXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Grond/Grond - Deathblow - Smash puny thing!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Smash puny thing!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Grond/Grond - Order 1 - Crush!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Crush!"
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Grond/Grond - Order 2 - Smash!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Smash!"
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Grond/Grond - Order 3 - Grond is destroyer.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Grond is destroyer."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Grond/Grond - Order 4 - Grond leave trails of.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Grond leave trails of."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Grond/Grond - Ready - Grond is here to shake the earth.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Grond is here to shake the earth."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Grond/Grond - Select 1 - I am Grond.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I am Grond."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Grond/Grond - Select 2 - Grond ready.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Grond ready."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Grond/Grond - Select 3 - Grond is big!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Grond is big!"
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Grond/Grond - Select 4 - Grond breaks worlds!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Grond breaks worlds!"
+          }
+        ]
       }
     }
   }

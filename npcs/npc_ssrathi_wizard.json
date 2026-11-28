@@ -94,6 +94,58 @@
           "path": "assets/Sprites/Units/Ssrathi/Snakepriest/Snakepriest - walk [ALMXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Snakepriest/Snakepriest - Order 1 - As He wills it.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "As He wills it."
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Snakepriest/Snakepriest - Order 2 - Feel His glow.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Feel His glow."
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Snakepriest/Snakepriest - Order 3 - Behold the Sun God!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Behold the Sun God!"
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Snakepriest/Snakepriest - Order 4 - Bask in His radiance.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Bask in His radiance."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Snakepriest/Snakepriest - Ready - The Sun God calls us.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "The Sun God calls us."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Snakepriest/Snakepriest - Select 1 - Bow fools!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Bow fools!"
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Snakepriest/Snakepriest - Select 2 - 'Tis a sad day.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "'Tis a sad day."
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Snakepriest/Snakepriest - Select 3 - Ho, worthless ones.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Ho, worthless ones."
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Snakepriest/Snakepriest - Select 4.wav",
+            "usage": "play on click-select, pick randomly"
+          }
+        ]
       }
     }
   }

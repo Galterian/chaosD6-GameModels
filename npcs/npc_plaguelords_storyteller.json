@@ -87,6 +87,26 @@
           "path": "assets/Sprites/Units/Plaguelords/Gazer/Gazer - walk [AGGZw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Gazer/Gazer - Order 1.wav",
+            "usage": "play when an action is queued / a target is set"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Gazer/Gazer - Ready.wav",
+            "usage": "play when the entity spawns / is recruited"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Gazer/Gazer - Select 1.wav",
+            "usage": "play on click-select, pick randomly"
+          }
+        ]
       }
     }
   }

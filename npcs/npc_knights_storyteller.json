@@ -87,6 +87,49 @@
           "path": "assets/Sprites/Units/Knights/Squire/Squire - walk [Ahmxw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Knights/Squire/Squire - Order 1 - As you wish.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "As you wish."
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Squire/Squire - Order 2 - With all due haste.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "With all due haste."
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Squire/Squire - Order 3 - As my Lord wills it.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "As my Lord wills it."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Knights/Squire/Squire - Ready - It is my honor to serve you.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "It is my honor to serve you."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Knights/Squire/Squire - Select 1 - My Lord.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "My Lord."
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Squire/Squire - Select 2 - Your command.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Your command."
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Squire/Squire - Select 3 - I humbly await your orders.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I humbly await your orders."
+          }
+        ]
       }
     }
   }

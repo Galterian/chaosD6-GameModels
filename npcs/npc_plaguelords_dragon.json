@@ -113,6 +113,34 @@
           "path": "assets/Sprites/Units/Dragons/Swamp Dragon/Swamp Dragon - walk [AADGw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Dragons/Swamp Dragon/Swamp Dragon - Order 1.wav",
+            "usage": "play when an action is queued / a target is set"
+          },
+          {
+            "path": "assets/Sounds/Units/Dragons/Swamp Dragon/Swamp Dragon - Order 2.wav",
+            "usage": "play when an action is queued / a target is set"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Dragons/Swamp Dragon/Swamp Dragon - Ready.wav",
+            "usage": "play when the entity spawns / is recruited"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Dragons/Swamp Dragon/Swamp Dragon - Select 1.wav",
+            "usage": "play on click-select, pick randomly"
+          },
+          {
+            "path": "assets/Sounds/Units/Dragons/Swamp Dragon/Swamp Dragon - Select 2.wav",
+            "usage": "play on click-select, pick randomly"
+          }
+        ]
       }
     }
   }

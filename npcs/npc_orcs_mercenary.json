@@ -132,6 +132,59 @@
           "path": "assets/Sprites/Units/Orcs/Troll/Troll - walk [AOMXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Troll/Troll - Order 1 - He he he he.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "He he he he."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Troll/Troll - Order 2 - Smell this! He he.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Smell this! He he."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Troll/Troll - Order 3 - Bye!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Bye!"
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Troll/Troll - Order 4 - Tired of sleeping under bridges.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Tired of sleeping under bridges."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Troll/Troll - Ready - You call troll!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "You call troll!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Troll/Troll - Select 1 - Troll here.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Troll here."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Troll/Troll - Select 2 - Gimme sheep.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Gimme sheep."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Troll/Troll - Select 3 - You wanna see my warts.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "You wanna see my warts."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Troll/Troll - Select 4 - Got warts for you.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Got warts for you."
+          }
+        ]
       }
     }
   }

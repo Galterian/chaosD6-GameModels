@@ -71,6 +71,27 @@
           "path": "assets/Sprites/Units/Siege/Catapult/Catapult - walk [ASCAw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Siege/Catapult/Catapult - Order 1.wav",
+            "usage": "play when an action is queued / a target is set"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Siege/Catapult/Catapult - Ready - Catapult! Fire away!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Catapult! Fire away!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Siege/Catapult/Catapult - Select 1.wav",
+            "usage": "play on click-select, pick randomly"
+          }
+        ]
       }
     }
   }

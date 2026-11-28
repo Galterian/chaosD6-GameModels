@@ -76,6 +76,56 @@
           "path": "assets/Sprites/Units/Barbarians/Barbarian/Barbarian - walk [ABIXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/Barbarian/Barbarian - Deathblow - Die, pig!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Die, pig!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/Barbarian/Barbarian - Order 1 - Mmm!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Mmm!"
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Barbarian/Barbarian - Order 2 - I go.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I go."
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Barbarian/Barbarian - Order 3 - Is good!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Is good!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/Barbarian/Barbarian - Ready - Got spear, go fight!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Got spear, go fight!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/Barbarian/Barbarian - Select 1 - Mmm.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Mmm."
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Barbarian/Barbarian - Select 2 - You want.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "You want."
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Barbarian/Barbarian - Select 3 - Who call me.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Who call me."
+          }
+        ]
       }
     }
   }

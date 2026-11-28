@@ -87,6 +87,56 @@
           "path": "assets/Sprites/Units/Dark Dwarves/Iron Golem/Iron Golem - walk [AAJXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Iron Golem/Iron Golem - Deathblow - Bind!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Bind!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Iron Golem/Iron Golem - Order 1 - Copper.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Copper."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Iron Golem/Iron Golem - Order 2 - Silver.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Silver."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Iron Golem/Iron Golem - Order 3 - Gold.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Gold."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Iron Golem/Iron Golem - Ready - Iron golem ready.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Iron golem ready."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Iron Golem/Iron Golem - Select 1 - Iron.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Iron."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Iron Golem/Iron Golem - Select 2 - Steel.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Steel."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Iron Golem/Iron Golem - Select 3 - Tin.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Tin."
+          }
+        ]
       }
     }
   }

@@ -113,6 +113,34 @@
           "path": "assets/Sprites/Units/Dragons/Dragonliche/Dragonliche - walk [AADUw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Dragons/Dragonliche/Dragonliche - Order 1.wav",
+            "usage": "play when an action is queued / a target is set"
+          },
+          {
+            "path": "assets/Sounds/Units/Dragons/Dragonliche/Dragonliche - Order 2.wav",
+            "usage": "play when an action is queued / a target is set"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Dragons/Dragonliche/Dragonliche - Ready.wav",
+            "usage": "play when the entity spawns / is recruited"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Dragons/Dragonliche/Dragonliche - Select 1.wav",
+            "usage": "play on click-select, pick randomly"
+          },
+          {
+            "path": "assets/Sounds/Units/Dragons/Dragonliche/Dragonliche - Select 2.wav",
+            "usage": "play on click-select, pick randomly"
+          }
+        ]
       }
     }
   }

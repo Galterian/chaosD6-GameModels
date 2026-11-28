@@ -94,6 +94,59 @@
           "path": "assets/Sprites/Units/Minotaurs/Minotaur Shaman/Minotaur Shaman - walk [AMMXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Minotaur Shaman/Minotaur Shaman - Order 1 - In Sartek's name.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "In Sartek's name."
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Minotaur Shaman/Minotaur Shaman - Order 2 - Burn them!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Burn them!"
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Minotaur Shaman/Minotaur Shaman - Order 3 - Raze them all.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Raze them all."
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Minotaur Shaman/Minotaur Shaman - Order 4 - Feed their souls to Sartek.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Feed their souls to Sartek."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Minotaur Shaman/Minotaur Shaman - Ready - I wield the secret flame!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "I wield the secret flame!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Minotaur Shaman/Minotaur Shaman - Select 1 - Show me, Lord.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Show me, Lord."
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Minotaur Shaman/Minotaur Shaman - Select 2 - Chaos and flame.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Chaos and flame."
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Minotaur Shaman/Minotaur Shaman - Select 3 - Fire and blood for our lord.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Fire and blood for our lord."
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Minotaur Shaman/Minotaur Shaman - Select 4 - Sartek is not pleased!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Sartek is not pleased!"
+          }
+        ]
       }
     }
   }

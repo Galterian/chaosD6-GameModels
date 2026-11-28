@@ -87,6 +87,56 @@
           "path": "assets/Sprites/Units/Orcs/Orc/Orc - walk [AOIXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Orc/Orc - Deathblow - Chop you up!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Chop you up!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Orc/Orc - Order 1 - Kill.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Kill."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Orc/Orc - Order 2 - Burn.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Burn."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Orc/Orc - Order 3 - I crush skulls.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I crush skulls."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Orc/Orc - Ready - Smash heads, break necks!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Smash heads, break necks!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Orc/Orc - Select 1 - Growl.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Growl."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Orc/Orc - Select 2 - I very strong!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I very strong!"
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Orc/Orc - Select 3 - Thy no mess with orc.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Thy no mess with orc."
+          }
+        ]
       }
     }
   }

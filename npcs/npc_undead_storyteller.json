@@ -87,6 +87,46 @@
           "path": "assets/Sprites/Units/Undead/Wight/Wight - walk [AUJXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Undead/Wight/Wight - Deathblow - Die!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Die!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Undead/Wight/Wight - Order 1 - Aaahhh.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Aaahhh."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Wight/Wight - Order 2 - Yes, Master!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Yes, Master!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Undead/Wight/Wight - Ready - I feel stronger!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "I feel stronger!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Undead/Wight/Wight - Select 1 - Great One.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Great One."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Wight/Wight - Select 2 - Set us free.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Set us free."
+          }
+        ]
       }
     }
   }

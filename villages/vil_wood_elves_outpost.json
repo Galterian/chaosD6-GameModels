@@ -1,30 +1,30 @@
 {
   "schema": "chaosd6.village/1",
-  "id": "vil_fey_hamlet",
+  "id": "vil_wood_elves_outpost",
   "version": "1.0.0",
-  "race": "race_fey",
-  "size": "hamlet",
-  "team": "{name} Hamlet",
+  "race": "race_wood_elves",
+  "size": "outpost",
+  "team": "{name} Outpost",
   "radius": 3,
   "clear_radius": 5,
   "cap": 6,
   "layout": [
     {
-      "building": "bld_fey_centre",
+      "building": "bld_wood_elves_centre",
       "at": [
         0,
         0
       ]
     },
     {
-      "building": "bld_fey_shop",
+      "building": "bld_wood_elves_shop",
       "at": [
         2,
         -2
       ]
     },
     {
-      "building": "bld_fey_lore",
+      "building": "bld_wood_elves_lore",
       "at": [
         -2,
         2
@@ -33,35 +33,35 @@
   ],
   "residents": [
     {
-      "npc": "npc_fey_quest_giver",
+      "npc": "npc_wood_elves_quest_giver",
       "at": [
         1,
         1
       ]
     },
     {
-      "npc": "npc_fey_storyteller",
+      "npc": "npc_wood_elves_storyteller",
       "at": [
         -1,
         -1
       ]
     },
     {
-      "npc": "npc_fey_builder",
+      "npc": "npc_wood_elves_builder",
       "at": [
         -1,
         0
       ]
     },
     {
-      "npc": "npc_fey_fighter",
+      "npc": "npc_wood_elves_fighter",
       "at": [
         1,
         0
       ]
     },
     {
-      "npc": "npc_fey_trader",
+      "npc": "npc_wood_elves_trader",
       "at": [
         0,
         -2
@@ -88,7 +88,7 @@
     "threat_radius": 9
   },
   "quests": [
-    "quest_fey_teach",
-    "quest_fey_elders"
+    "quest_wood_elves_teach",
+    "quest_wood_elves_elders"
   ]
 }

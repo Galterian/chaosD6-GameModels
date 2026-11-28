@@ -71,6 +71,15 @@
           "path": "assets/Sprites/Units/Siege/Ballista/Ballista - walk [ASSCw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Siege/Ballista/Ballista - Ready - Ballista! Armed and dangerous!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Ballista! Armed and dangerous!"
+          }
+        ]
       }
     }
   }

@@ -86,6 +86,59 @@
           "path": "assets/Sprites/Units/High Elves/Ice Maiden/Ice Maiden - walk [AEOXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/High Elves/Ice Maiden/Ice Maiden - Order 1 - Winter approaches.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Winter approaches."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Ice Maiden/Ice Maiden - Order 2 - As the Queen wills it.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "As the Queen wills it."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Ice Maiden/Ice Maiden - Order 3 - Let the snow fall.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Let the snow fall."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Ice Maiden/Ice Maiden - Order 4 - The north wind calls.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "The north wind calls."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/High Elves/Ice Maiden/Ice Maiden - Ready - We bring aid from the Ice Queen.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "We bring aid from the Ice Queen."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/High Elves/Ice Maiden/Ice Maiden - Select 1 - Yes.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Yes."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Ice Maiden/Ice Maiden - Select 2 - What is it.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "What is it."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Ice Maiden/Ice Maiden - Select 3 - We feel a chill.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "We feel a chill."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Ice Maiden/Ice Maiden - Select 4 - Don't bother us now.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Don't bother us now."
+          }
+        ]
       }
     }
   }

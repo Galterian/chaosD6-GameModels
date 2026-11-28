@@ -1,10 +1,10 @@
 {
   "schema": "chaosd6.village/1",
-  "id": "vil_plaguelords_hamlet",
+  "id": "vil_plaguelords_outpost",
   "version": "1.0.0",
   "race": "race_plaguelords",
-  "size": "hamlet",
-  "team": "{name} Hamlet",
+  "size": "outpost",
+  "team": "{name} Outpost",
   "radius": 3,
   "clear_radius": 5,
   "cap": 6,

@@ -170,6 +170,56 @@
           "path": "assets/Sprites/Units/Orcs/Kobold/Kobold - walk [AOBXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Kobold/Kobold - Deathblow - You not so smart now, eh!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "You not so smart now, eh!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Kobold/Kobold - Order 1 - Yeah.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Yeah."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Kobold/Kobold - Order 2 - You wait!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "You wait!"
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Kobold/Kobold - Order 3 - I'll be back for you.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I'll be back for you."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Kobold/Kobold - Ready - What you want.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "What you want."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Kobold/Kobold - Select 1 - Growl.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Growl."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Kobold/Kobold - Select 2 - Lemme go!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Lemme go!"
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Kobold/Kobold - Select 3 - Don't touch me.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Don't touch me."
+          }
+        ]
       }
     }
   }

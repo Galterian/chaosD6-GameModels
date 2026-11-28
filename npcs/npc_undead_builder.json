@@ -170,6 +170,56 @@
           "path": "assets/Sprites/Units/Undead/Zombie/Zombie - walk [AUBXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Undead/Zombie/Zombie - Deathblow - Meat!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Meat!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Undead/Zombie/Zombie - Order 1 - Yes.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Yes."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Zombie/Zombie - Order 2 - Going.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Going."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Zombie/Zombie - Order 3 - Feed me now!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Feed me now!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Undead/Zombie/Zombie - Ready - You called.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "You called."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Undead/Zombie/Zombie - Select 1 - Yes.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Yes."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Zombie/Zombie - Select 2 - Master.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Master."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Zombie/Zombie - Select 3 - Feed me.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Feed me."
+          }
+        ]
       }
     }
   }

@@ -77,6 +77,59 @@
           "path": "assets/Sprites/Units/Plaguelords/Plague Priest/Plague Priest - walk [AGGXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Plague Priest/Plague Priest - Order 1 - As you will.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "As you will."
+          },
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Plague Priest/Plague Priest - Order 2 - There is no cure!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "There is no cure!"
+          },
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Plague Priest/Plague Priest - Order 3 - Only more suffering.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Only more suffering."
+          },
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Plague Priest/Plague Priest - Order 4 - Kneel to Master's power.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Kneel to Master's power."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Plague Priest/Plague Priest - Ready - All praise to the Lord of the Plague!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "All praise to the Lord of the Plague!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Plague Priest/Plague Priest - Select 1 - Breathe deeply!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Breathe deeply!"
+          },
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Plague Priest/Plague Priest - Select 2 - Smell the decay.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Smell the decay."
+          },
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Plague Priest/Plague Priest - Select 3 - Taste the corruption.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Taste the corruption."
+          },
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Plague Priest/Plague Priest - Select 4 - Only death brings release.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Only death brings release."
+          }
+        ]
       }
     }
   }

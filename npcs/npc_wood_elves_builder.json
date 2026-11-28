@@ -170,6 +170,66 @@
           "path": "assets/Sprites/Units/Wood Elves/Treant/Treant - walk [AWJXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Treant/Treant - Deathblow - Timber!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Timber!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Treant/Treant - Order 1 - Slowly.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Slowly."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Treant/Treant - Order 2 - With the seasons.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "With the seasons."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Treant/Treant - Order 3 - All things change.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "All things change."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Treant/Treant - Order 4 - The forest dwindles.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "The forest dwindles."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Treant/Treant - Ready - Nature heeds your call.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Nature heeds your call."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Treant/Treant - Select 1 - Time passes.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Time passes."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Treant/Treant - Select 2 - Years mean nothing.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Years mean nothing."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Treant/Treant - Select 3 - Leaves are falling.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Leaves are falling."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Treant/Treant - Select 4 - The earth abides.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "The earth abides."
+          }
+        ]
       }
     }
   }

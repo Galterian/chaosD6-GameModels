@@ -101,6 +101,66 @@
           "path": "assets/Sprites/Units/Minotaurs/Minotaur King/Minotaur King - walk [AMGXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Minotaur King/Minotaur King - Deathblow - Growl.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Growl."
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Minotaur King/Minotaur King - Order 1 - I obey.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I obey."
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Minotaur King/Minotaur King - Order 2 - In Sartek's name.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "In Sartek's name."
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Minotaur King/Minotaur King - Order 3 - For my Lord.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "For my Lord."
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Minotaur King/Minotaur King - Order 4 - You test my restraint!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "You test my restraint!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Minotaur King/Minotaur King - Ready - Bow down before the avatar!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Bow down before the avatar!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Minotaur King/Minotaur King - Select 1 - And now.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "And now."
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Minotaur King/Minotaur King - Select 2 - Yes.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Yes."
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Minotaur King/Minotaur King - Select 3 - Time grows short.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Time grows short."
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Minotaur King/Minotaur King - Select 4 - I am here for a reason.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I am here for a reason."
+          }
+        ]
       }
     }
   }

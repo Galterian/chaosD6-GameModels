@@ -77,6 +77,40 @@
           "path": "assets/Sprites/Units/Plaguelords/Pyrohydra/Pyrohydra - walk [AGPYw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Pyrohydra/Pyrohydra - Deathblow.wav",
+            "usage": "play when the entity kills a target"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Pyrohydra/Pyrohydra - Order 1.wav",
+            "usage": "play when an action is queued / a target is set"
+          },
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Pyrohydra/Pyrohydra - Order 2.wav",
+            "usage": "play when an action is queued / a target is set"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Pyrohydra/Pyrohydra - Ready.wav",
+            "usage": "play when the entity spawns / is recruited"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Pyrohydra/Pyrohydra - Select 1.wav",
+            "usage": "play on click-select, pick randomly"
+          },
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Pyrohydra/Pyrohydra - Select 2.wav",
+            "usage": "play on click-select, pick randomly"
+          }
+        ]
       }
     }
   }

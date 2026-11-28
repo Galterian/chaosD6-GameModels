@@ -132,6 +132,66 @@
           "path": "assets/Sprites/Units/Dwarves/Dwarf Berserker/Dwarf Berserker - walk [ADJXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Berserker/Dwarf Berserker - Deathblow - Body slam!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Body slam!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Berserker/Dwarf Berserker - Order 1 - Come on!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Come on!"
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Berserker/Dwarf Berserker - Order 2 - Let's get into 'em!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Let's get into 'em!"
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Berserker/Dwarf Berserker - Order 3 - Smash 'em down!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Smash 'em down!"
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Berserker/Dwarf Berserker - Order 4 - I love the smell of entrails in the mornin….wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I love the smell of entrails in the mornin…."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Berserker/Dwarf Berserker - Ready - One, two, three.. Berserker!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "One, two, three.. Berserker!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Berserker/Dwarf Berserker - Select 1 - I'll kill 'em twice!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I'll kill 'em twice!"
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Berserker/Dwarf Berserker - Select 2 - Gouge their eyes!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Gouge their eyes!"
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Berserker/Dwarf Berserker - Select 3 - Bite their ears!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Bite their ears!"
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Dwarf Berserker/Dwarf Berserker - Select 4 - Rip their arms off!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Rip their arms off!"
+          }
+        ]
       }
     }
   }

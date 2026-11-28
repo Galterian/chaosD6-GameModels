@@ -76,6 +76,56 @@
           "path": "assets/Sprites/Units/Fey/Spriggan/Spriggan - walk [AFIXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Fey/Spriggan/Spriggan - Deathblow - Get THAT in ya!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Get THAT in ya!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Fey/Spriggan/Spriggan - Order 1 - Aye.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Aye."
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Spriggan/Spriggan - Order 2 - Let's be off!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Let's be off!"
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Spriggan/Spriggan - Order 3 - I'll be on me way, then.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I'll be on me way, then."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Fey/Spriggan/Spriggan - Ready - Ready for a wee bit'a fun!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Ready for a wee bit'a fun!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Fey/Spriggan/Spriggan - Select 1 - To be sure.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "To be sure."
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Spriggan/Spriggan - Select 2 - Whatcha wantin'.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Whatcha wantin'."
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Spriggan/Spriggan - Select 3 - Look at that, will ya!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Look at that, will ya!"
+          }
+        ]
       }
     }
   }

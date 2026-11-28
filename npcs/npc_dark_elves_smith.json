@@ -97,6 +97,66 @@
           "path": "assets/Sprites/Units/Dark Elves/Blackguard/Blackguard - walk [AKGXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Blackguard/Blackguard - Deathblow - Writhe in pain!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Writhe in pain!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Blackguard/Blackguard - Order 1 - Burn.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Burn."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Blackguard/Blackguard - Order 2 - For the Dark Flame.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "For the Dark Flame."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Blackguard/Blackguard - Order 3 - Kargoth guides me.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Kargoth guides me."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Blackguard/Blackguard - Order 4 - Fire consumes me.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Fire consumes me."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Blackguard/Blackguard - Ready - I am the instrument of Kargoth's will.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "I am the instrument of Kargoth's will."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Blackguard/Blackguard - Select 1 - I am the void.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I am the void."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Blackguard/Blackguard - Select 2 - My soul has fled.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "My soul has fled."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Blackguard/Blackguard - Select 3 - I see only darkness.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I see only darkness."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Blackguard/Blackguard - Select 4 - Nothing remains.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Nothing remains."
+          }
+        ]
       }
     }
   }

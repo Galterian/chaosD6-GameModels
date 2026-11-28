@@ -87,6 +87,66 @@
           "path": "assets/Sprites/Units/Dwarves/Khazrimi Guard/Khazrimi Guard - walk [ADLXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Khazrimi Guard/Khazrimi Guard - Deathblow - For the King!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "For the King!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Khazrimi Guard/Khazrimi Guard - Order 1 - Disarm!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Disarm!"
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Khazrimi Guard/Khazrimi Guard - Order 2 - As he wishes.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "As he wishes."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Khazrimi Guard/Khazrimi Guard - Order 3 - Beat a path!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Beat a path!"
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Khazrimi Guard/Khazrimi Guard - Order 4 - Hail to King Khorin!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Hail to King Khorin!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Khazrimi Guard/Khazrimi Guard - Ready - Make way for the Khazrim!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Make way for the Khazrim!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Khazrimi Guard/Khazrimi Guard - Select 1 - Aye.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Aye."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Khazrimi Guard/Khazrimi Guard - Select 2 - We guard the King!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "We guard the King!"
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Khazrimi Guard/Khazrimi Guard - Select 3 - Stand ready lads!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Stand ready lads!"
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Khazrimi Guard/Khazrimi Guard - Select 4 - The King approaches!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "The King approaches!"
+          }
+        ]
       }
     }
   }

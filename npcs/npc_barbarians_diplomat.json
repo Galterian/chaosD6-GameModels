@@ -144,6 +144,50 @@
           "path": "assets/Sprites/Units/Barbarians/Barbarian Hero/Barbarian Hero - walk [AMHXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Heroes/Barbarians/Barbarian Hero/Barbarian Hero - Deathblow.wav",
+            "usage": "play when the entity kills a target"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Heroes/Barbarians/Barbarian Hero/Barbarian Hero - Order 1.wav",
+            "usage": "play when an action is queued / a target is set"
+          },
+          {
+            "path": "assets/Sounds/Heroes/Barbarians/Barbarian Hero/Barbarian Hero - Order 2.wav",
+            "usage": "play when an action is queued / a target is set"
+          },
+          {
+            "path": "assets/Sounds/Heroes/Barbarians/Barbarian Hero/Barbarian Hero - Order 3.wav",
+            "usage": "play when an action is queued / a target is set"
+          },
+          {
+            "path": "assets/Sounds/Heroes/Barbarians/Barbarian Hero/Barbarian Hero - Order 4.wav",
+            "usage": "play when an action is queued / a target is set"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Heroes/Barbarians/Barbarian Hero/Barbarian Hero - Select 1.wav",
+            "usage": "play on click-select, pick randomly"
+          },
+          {
+            "path": "assets/Sounds/Heroes/Barbarians/Barbarian Hero/Barbarian Hero - Select 2.wav",
+            "usage": "play on click-select, pick randomly"
+          },
+          {
+            "path": "assets/Sounds/Heroes/Barbarians/Barbarian Hero/Barbarian Hero - Select 3.wav",
+            "usage": "play on click-select, pick randomly"
+          },
+          {
+            "path": "assets/Sounds/Heroes/Barbarians/Barbarian Hero/Barbarian Hero - Select 4.wav",
+            "usage": "play on click-select, pick randomly"
+          }
+        ]
       }
     }
   }

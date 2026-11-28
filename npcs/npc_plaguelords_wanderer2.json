@@ -77,6 +77,40 @@
           "path": "assets/Sprites/Units/Plaguelords/Cryohydra/Cryohydra - walk [AGCYw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Cryohydra/Cryohydra - Deathblow.wav",
+            "usage": "play when the entity kills a target"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Cryohydra/Cryohydra - Order 1.wav",
+            "usage": "play when an action is queued / a target is set"
+          },
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Cryohydra/Cryohydra - Order 2.wav",
+            "usage": "play when an action is queued / a target is set"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Cryohydra/Cryohydra - Ready.wav",
+            "usage": "play when the entity spawns / is recruited"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Cryohydra/Cryohydra - Select 1.wav",
+            "usage": "play on click-select, pick randomly"
+          },
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Cryohydra/Cryohydra - Select 2.wav",
+            "usage": "play on click-select, pick randomly"
+          }
+        ]
       }
     }
   }

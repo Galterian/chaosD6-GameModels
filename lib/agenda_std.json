@@ -305,6 +305,16 @@
           ]
         }
       ]
+    },
+    "outnumbered": {
+      ">": [
+        {
+          "var": "me.foes_near"
+        },
+        {
+          "var": "me.friends_near"
+        }
+      ]
     }
   },
   "agendas": {
@@ -1055,12 +1065,34 @@
       ]
     },
     "monster_guard": {
-      "description": "Holds its lair: attacks whatever comes close, returns when lured away.",
+      "description": "Holds its lair or the building it guards: attacks whatever comes close, returns when lured away; runs only when it is down to 1 life AND outnumbered.",
       "params": {
         "alert": 3,
         "leash": 5
       },
       "rules": [
+        {
+          "id": "flee_cornered",
+          "when": {
+            "and": [
+              {
+                "<=": [
+                  {
+                    "var": "me.life"
+                  },
+                  1
+                ]
+              },
+              {
+                "cond": "outnumbered"
+              }
+            ]
+          },
+          "goal": {
+            "do": "flee",
+            "from": "foe"
+          }
+        },
         {
           "id": "go_home",
           "when": {

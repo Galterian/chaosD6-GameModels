@@ -92,6 +92,59 @@
           "path": "assets/Sprites/Units/High Elves/Moonguard/Moonguard - walk [AEGXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/High Elves/Moonguard/Moonguard - Order 1 - For Lunarion.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "For Lunarion."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Moonguard/Moonguard - Order 2 - For the Moon King!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "For the Moon King!"
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Moonguard/Moonguard - Order 3 - If it will help.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "If it will help."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Moonguard/Moonguard - Order 4 - As good as done.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "As good as done."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/High Elves/Moonguard/Moonguard - Ready - The royal order of Moon Guard greets you, Sire.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "The royal order of Moon Guard greets you, Sire."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/High Elves/Moonguard/Moonguard - Select 1 - Indeed.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Indeed."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Moonguard/Moonguard - Select 2 - Praise Lunarion.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Praise Lunarion."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Moonguard/Moonguard - Select 3 - Hail to the King!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Hail to the King!"
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Moonguard/Moonguard - Select 4 - My life for the King.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "My life for the King."
+          }
+        ]
       }
     }
   }

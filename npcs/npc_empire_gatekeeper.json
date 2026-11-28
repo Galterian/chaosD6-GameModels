@@ -88,6 +88,56 @@
           "path": "assets/Sprites/Units/Empire/Halberdier/Halberdier - walk [Ahjxw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Empire/Halberdier/Halberdier - Deathblow - Slice and dice!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Slice and dice!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Empire/Halberdier/Halberdier - Order 1 - Away!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Away!"
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Halberdier/Halberdier - Order 2 - Step lively!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Step lively!"
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Halberdier/Halberdier - Order 3 - Company will advance!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Company will advance!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Empire/Halberdier/Halberdier - Ready - Halberdier, present and correct!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Halberdier, present and correct!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Empire/Halberdier/Halberdier - Select 1 - Ready!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Ready!"
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Halberdier/Halberdier - Select 2 - Present arms!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Present arms!"
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Halberdier/Halberdier - Select 3 - Company will form up!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Company will form up!"
+          }
+        ]
       }
     }
   }

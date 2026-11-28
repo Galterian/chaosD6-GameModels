@@ -77,6 +77,56 @@
           "path": "assets/Sprites/Units/High Elves/Dragon Knight/Dragon Knight - walk [AECXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/High Elves/Dragon Knight/Dragon Knight - Deathblow - Taste elven steel!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Taste elven steel!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/High Elves/Dragon Knight/Dragon Knight - Order 1 - [Horse].wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "[Horse]."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Dragon Knight/Dragon Knight - Order 2 - Done.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Done."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Dragon Knight/Dragon Knight - Order 3 - It is time.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "It is time."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/High Elves/Dragon Knight/Dragon Knight - Ready - My sword thirsts for blood.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "My sword thirsts for blood."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/High Elves/Dragon Knight/Dragon Knight - Select 1 - [Horse].wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "[Horse]."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Dragon Knight/Dragon Knight - Select 2 - My blade is sharp.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "My blade is sharp."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Dragon Knight/Dragon Knight - Select 3 - I fear nothing.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I fear nothing."
+          }
+        ]
       }
     }
   }

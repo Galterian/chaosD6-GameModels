@@ -93,6 +93,56 @@
           "path": "assets/Sprites/Units/Dwarves/Smith/Smith - walk [ADBXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Smith/Smith - Deathblow - Ha! I should'a joined the army.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Ha! I should'a joined the army."
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Smith/Smith - Order 1 - As ye wish.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "As ye wish."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Smith/Smith - Order 2 - T'will be done!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "T'will be done!"
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Smith/Smith - Order 3 - If ye say so.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "If ye say so."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Smith/Smith - Ready - Ye need a smith, I believe.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Ye need a smith, I believe."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Smith/Smith - Select 1 - Aye sir.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Aye sir."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Smith/Smith - Select 2 - What do you need.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "What do you need."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Smith/Smith - Select 3 - Give me something to build.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Give me something to build."
+          }
+        ]
       }
     }
   }

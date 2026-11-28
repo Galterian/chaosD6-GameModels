@@ -87,6 +87,56 @@
           "path": "assets/Sprites/Units/Undead/Skeleton/Skeleton - walk [AUIXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Undead/Skeleton/Skeleton - Deathblow - Feed the worms!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Feed the worms!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Undead/Skeleton/Skeleton - Order 1 - No pain.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "No pain."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Skeleton/Skeleton - Order 2 - No memories.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "No memories."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Skeleton/Skeleton - Order 3 - Only darkness.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Only darkness."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Undead/Skeleton/Skeleton - Ready - Arise from the earth!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Arise from the earth!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Undead/Skeleton/Skeleton - Select 1 - Master.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Master."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Skeleton/Skeleton - Select 2 - From dust we come.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "From dust we come."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Skeleton/Skeleton - Select 3 - To dust we go.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "To dust we go."
+          }
+        ]
       }
     }
   }

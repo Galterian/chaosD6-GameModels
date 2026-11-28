@@ -92,6 +92,59 @@
           "path": "assets/Sprites/Units/Empire/Black Mage/Black Mage - walk [AHGBw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Empire/Black Mage/Black Mage - Order 1 - Sadly.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Sadly."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Black Mage/Black Mage - Order 2 - So let it be written.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "So let it be written."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Black Mage/Black Mage - Order 3 - So let it be done.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "So let it be done."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Black Mage/Black Mage - Order 4 - Such is the way of things.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Such is the way of things."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Empire/Black Mage/Black Mage - Ready - Let the book of ages record this day.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Let the book of ages record this day."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Empire/Black Mage/Black Mage - Select 1 - Yes.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Yes."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Black Mage/Black Mage - Select 2 - You future calls.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "You future calls."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Black Mage/Black Mage - Select 3 - Nothing is certain.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Nothing is certain."
+          },
+          {
+            "path": "assets/Sounds/Units/Empire/Black Mage/Black Mage - Select 4 - All things change.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "All things change."
+          }
+        ]
       }
     }
   }

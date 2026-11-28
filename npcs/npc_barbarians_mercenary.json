@@ -136,6 +136,66 @@
           "path": "assets/Sprites/Units/Barbarians/Reaver/Reaver - walk [ABGXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/Reaver/Reaver - Deathblow - They fall before my blades.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "They fall before my blades."
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/Reaver/Reaver - Order 1 - Oh yes!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Oh yes!"
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Reaver/Reaver - Order 2 - Kill them all.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Kill them all."
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Reaver/Reaver - Order 3 - You'll not regret this.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "You'll not regret this."
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Reaver/Reaver - Order 4 - Already done.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Already done."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/Reaver/Reaver - Ready - You call for a Reaver.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "You call for a Reaver."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/Reaver/Reaver - Select 1 - Great One.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Great One."
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Reaver/Reaver - Select 2 - Keep clear.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Keep clear."
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Reaver/Reaver - Select 3 - I'm a Reaver.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I'm a Reaver."
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Reaver/Reaver - Select 4 - I'm trained to kill.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I'm trained to kill."
+          }
+        ]
       }
     }
   }

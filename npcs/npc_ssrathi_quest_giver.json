@@ -101,6 +101,50 @@
           "path": "assets/Sprites/Units/Ssrathi/Ssrathi Hero/Ssrathi Hero - walk [ALHXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Heroes/Default Heroes/Default Hero Voice 6/Default Hero Voice 6 - Deathblow.wav",
+            "usage": "play when the entity kills a target"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Heroes/Default Heroes/Default Hero Voice 6/Default Hero Voice 6 - Order 1.wav",
+            "usage": "play when an action is queued / a target is set"
+          },
+          {
+            "path": "assets/Sounds/Heroes/Default Heroes/Default Hero Voice 6/Default Hero Voice 6 - Order 2.wav",
+            "usage": "play when an action is queued / a target is set"
+          },
+          {
+            "path": "assets/Sounds/Heroes/Default Heroes/Default Hero Voice 6/Default Hero Voice 6 - Order 3.wav",
+            "usage": "play when an action is queued / a target is set"
+          },
+          {
+            "path": "assets/Sounds/Heroes/Default Heroes/Default Hero Voice 6/Default Hero Voice 6 - Order 4.wav",
+            "usage": "play when an action is queued / a target is set"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Heroes/Default Heroes/Default Hero Voice 6/Default Hero Voice 6 - Select 1.wav",
+            "usage": "play on click-select, pick randomly"
+          },
+          {
+            "path": "assets/Sounds/Heroes/Default Heroes/Default Hero Voice 6/Default Hero Voice 6 - Select 2.wav",
+            "usage": "play on click-select, pick randomly"
+          },
+          {
+            "path": "assets/Sounds/Heroes/Default Heroes/Default Hero Voice 6/Default Hero Voice 6 - Select 3.wav",
+            "usage": "play on click-select, pick randomly"
+          },
+          {
+            "path": "assets/Sounds/Heroes/Default Heroes/Default Hero Voice 6/Default Hero Voice 6 - Select 4.wav",
+            "usage": "play on click-select, pick randomly"
+          }
+        ]
       }
     }
   }

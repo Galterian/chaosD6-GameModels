@@ -90,6 +90,26 @@
           "path": "assets/Sprites/Units/Dark Dwarves/Firebomb/Firebomb - walk [AASXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Firebomb/Firebomb - Order 1.wav",
+            "usage": "play when an action is queued / a target is set"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Firebomb/Firebomb - Ready.wav",
+            "usage": "play when the entity spawns / is recruited"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Firebomb/Firebomb - Select 1.wav",
+            "usage": "play on click-select, pick randomly"
+          }
+        ]
       }
     }
   }

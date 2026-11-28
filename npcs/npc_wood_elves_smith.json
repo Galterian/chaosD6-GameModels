@@ -93,6 +93,66 @@
           "path": "assets/Sprites/Units/Wood Elves/Ironbark/Ironbark - walk [ATWXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Ironbark/Ironbark - Deathblow - Tree killer!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Tree killer!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Ironbark/Ironbark - Order 1 - Ironbark is here!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Ironbark is here!"
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Ironbark/Ironbark - Order 2 - For the Elves.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "For the Elves."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Ironbark/Ironbark - Order 3 - Let vines twist.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Let vines twist."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Ironbark/Ironbark - Order 4 - Let orchids bloom.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Let orchids bloom."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Ironbark/Ironbark - Ready - Enemies of the forest, beware!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Enemies of the forest, beware!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Ironbark/Ironbark - Select 1 - I call the Oaks.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I call the Oaks."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Ironbark/Ironbark - Select 2 - Cedar and Maple.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Cedar and Maple."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Ironbark/Ironbark - Select 3 - I summon the Ash.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I summon the Ash."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Ironbark/Ironbark - Select 4 - Bend like the Willow.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Bend like the Willow."
+          }
+        ]
       }
     }
   }

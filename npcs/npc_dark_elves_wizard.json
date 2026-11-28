@@ -94,6 +94,49 @@
           "path": "assets/Sprites/Units/Dark Elves/Sorceror/Sorceror - walk [AKNXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Sorceror/Sorceror - Order 1 - In His name.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "In His name."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Sorceror/Sorceror - Order 2 - Destroy them all!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Destroy them all!"
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Sorceror/Sorceror - Order 3 - For the Blood God.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "For the Blood God."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Sorceror/Sorceror - Ready - May the dark magic of Kargoth protect us.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "May the dark magic of Kargoth protect us."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Sorceror/Sorceror - Select 1 - Beware!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Beware!"
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Sorceror/Sorceror - Select 2 - Kargoth lives.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Kargoth lives."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Sorceror/Sorceror - Select 3 - Blood and souls for you my Lord.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Blood and souls for you my Lord."
+          }
+        ]
       }
     }
   }

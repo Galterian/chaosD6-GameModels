@@ -98,6 +98,58 @@
           "path": "assets/Sprites/Units/Swarm/Scorpionpriest/Scorpionpriest - walk [ARGXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Swarm/Scorpionpriest/Scorpionpriest - Order 1 - Yes!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Yes!"
+          },
+          {
+            "path": "assets/Sounds/Units/Swarm/Scorpionpriest/Scorpionpriest - Order 2 - We are strong!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "We are strong!"
+          },
+          {
+            "path": "assets/Sounds/Units/Swarm/Scorpionpriest/Scorpionpriest - Order 3 - Our enemies are weak.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Our enemies are weak."
+          },
+          {
+            "path": "assets/Sounds/Units/Swarm/Scorpionpriest/Scorpionpriest - Order 4 - Pain has made us great!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Pain has made us great!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Swarm/Scorpionpriest/Scorpionpriest - Ready - Praise Melkor, Lord of Famine!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Praise Melkor, Lord of Famine!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Swarm/Scorpionpriest/Scorpionpriest - Select 1 - Pain gives strength.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Pain gives strength."
+          },
+          {
+            "path": "assets/Sounds/Units/Swarm/Scorpionpriest/Scorpionpriest - Select 2 - Pleasure must me denied!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Pleasure must me denied!"
+          },
+          {
+            "path": "assets/Sounds/Units/Swarm/Scorpionpriest/Scorpionpriest - Select 3 - Enjoy your suffering!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Enjoy your suffering!"
+          },
+          {
+            "path": "assets/Sounds/Units/Swarm/Scorpionpriest/Scorpionpriest - Select 4.wav",
+            "usage": "play on click-select, pick randomly"
+          }
+        ]
       }
     }
   }

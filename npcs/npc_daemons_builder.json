@@ -170,6 +170,49 @@
           "path": "assets/Sprites/Units/Daemons/Imp/Imp - walk [AAIMw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Daemons/Imp/Imp - Order 1 - Yes!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Yes!"
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Imp/Imp - Order 2 - Show me.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Show me."
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Imp/Imp - Order 3 - They will regret this.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "They will regret this."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Daemons/Imp/Imp - Ready - Where I go, trouble follows!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Where I go, trouble follows!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Daemons/Imp/Imp - Select 1 - Hee hee hee!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Hee hee hee!"
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Imp/Imp - Select 2 - Confuse them!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Confuse them!"
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Imp/Imp - Select 3 - Trick them.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Trick them."
+          }
+        ]
       }
     }
   }

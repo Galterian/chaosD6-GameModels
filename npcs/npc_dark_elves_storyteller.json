@@ -87,6 +87,59 @@
           "path": "assets/Sprites/Units/Dark Elves/Kargoth/Kargoth - walk [ATKXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Kargoth/Kargoth - Order 1 - Show me pain.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Show me pain."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Kargoth/Kargoth - Order 2 - Inflict suffering.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Inflict suffering."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Kargoth/Kargoth - Order 3 - Burn everything!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Burn everything!"
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Kargoth/Kargoth - Order 4 - Destroy this place.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Destroy this place."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Kargoth/Kargoth - Ready - I have become death, Destroyer of worlds!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "I have become death, Destroyer of worlds!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Kargoth/Kargoth - Select 1 - Give me blood.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Give me blood."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Kargoth/Kargoth - Select 2 - Offer me souls.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Offer me souls."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Kargoth/Kargoth - Select 3 - Bring me victims.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Bring me victims."
+          },
+          {
+            "path": "assets/Sounds/Units/Dark Elves/Kargoth/Kargoth - Select 4 - I weave a web of doom!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I weave a web of doom!"
+          }
+        ]
       }
     }
   }

@@ -77,6 +77,60 @@
           "path": "assets/Sprites/Units/Undead/Vampire/Vampire - walk [AUGXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Undead/Vampire/Vampire - Deathblow - Your blood is good.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Your blood is good."
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Undead/Vampire/Vampire - Order 1 - As you wish.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "As you wish."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Vampire/Vampire - Order 2 - It would be a pleasure.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "It would be a pleasure."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Vampire/Vampire - Order 4.wav",
+            "usage": "play when an action is queued / a target is set"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Undead/Vampire/Vampire - Ready - I have arrived for the feast, yes.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "I have arrived for the feast, yes."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Undead/Vampire/Vampire - Select 1 - Yes.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Yes."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Vampire/Vampire - Select 2 - Great master.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Great master."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Vampire/Vampire - Select 3 - What is it you ask.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "What is it you ask."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Vampire/Vampire - Select 4 - I am the Chosen One.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I am the Chosen One."
+          }
+        ]
       }
     }
   }

@@ -153,9 +153,9 @@ start_same_race, hostile, enter, ally_all, building_broken, villager_attacked, t
   fighters; the Ministry of Foreign Affairs in its layout. A generated NPC placed into a full village takes a
   fighter's place.
 
-- `size: "hamlet"`: a smaller village (no wall, a few buildings and people). The map picks a full template for a cell
-  as always, then turns 40 % of the cells away from the spawn into the hamlet of the same race (`HAMLET_RATE`).
-  A race needs a full village before it may have a hamlet.
+- `size: "outpost"` (was `"hamlet"` until 2026-11-28): a smaller village (no wall, a few buildings and people). The map picks a full template for a cell
+  as always, then turns 40 % of the cells away from the spawn into the outpost of the same race (`OUTPOST_RATE`).
+  A race needs a full village before it may have an outpost. Layout 2 (new dimensions, js/villages.js villageTemplate) halves every template on the fly: wall radius, building and resident distances, wanderer ring, threat radius; it adds 4 wall towers (N/E/S/W, `bld_<race>_tower`) and the siege engines of the race (`role: "siege"`) posted inside (`post: "siege"`).
 - Offsets are axial hex offsets from the centre. The map (chaosD6 `game/js/villages.js`) puts one village per 200×200
   hex cell, ≥ 100 hexes from any other, and one near every spawn; its race is a hash pick among the templates.
 - Relationship, in percent (0..100): a hero starts at `start` (50), or `start_same_race` (70) when its character art

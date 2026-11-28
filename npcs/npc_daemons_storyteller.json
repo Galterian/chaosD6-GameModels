@@ -83,6 +83,66 @@
           "path": "assets/Sprites/Units/Daemons/Balora/Balora - walk [ATVXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Daemons/Balora/Balora - Deathblow - Unworthy creature!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Unworthy creature!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Daemons/Balora/Balora - Order 1 - Ha!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Ha!"
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Balora/Balora - Order 2 - I go where I wish.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I go where I wish."
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Balora/Balora - Order 3 - None may follow.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "None may follow."
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Balora/Balora - Order 4 - This world is mine.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "This world is mine."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Daemons/Balora/Balora - Ready - The shadow of Balora has fallen upon this land.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "The shadow of Balora has fallen upon this land."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Daemons/Balora/Balora - Select 1 - Worm!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Worm!"
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Balora/Balora - Select 2 - I am your better.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I am your better."
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Balora/Balora - Select 3 - Take your leave.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Take your leave."
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Balora/Balora - Select 4 - You think to command me.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "You think to command me."
+          }
+        ]
       }
     }
   }

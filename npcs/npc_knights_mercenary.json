@@ -132,6 +132,56 @@
           "path": "assets/Sprites/Units/Knights/Knight Champion/Knight Champion - walk [AHFXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Knights/Knight Champion/Knight Champion - Deathblow - Take that, fiend!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Take that, fiend!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Knights/Knight Champion/Knight Champion - Order 1 - For you, Sire.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "For you, Sire."
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Knight Champion/Knight Champion - Order 2 - We ride!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "We ride!"
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Knight Champion/Knight Champion - Order 3 - Charge!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Charge!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Knights/Knight Champion/Knight Champion - Ready - I pledge my life to you, Majesty.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "I pledge my life to you, Majesty."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Knights/Knight Champion/Knight Champion - Select 1 - Sire.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Sire."
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Knight Champion/Knight Champion - Select 2 - What ere.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "What ere."
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Knight Champion/Knight Champion - Select 3 - Your Majesty.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Your Majesty."
+          }
+        ]
       }
     }
   }

@@ -76,6 +76,49 @@
           "path": "assets/Sprites/Units/Minotaurs/Axe Thrower/Axe Thrower - walk [AMNXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Axe Thrower/Axe Thrower - Order 1 - Aaargh!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Aaargh!"
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Axe Thrower/Axe Thrower - Order 2 - To glory!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "To glory!"
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Axe Thrower/Axe Thrower - Order 3 - I smell blood.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I smell blood."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Axe Thrower/Axe Thrower - Ready - Let the battle begin.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Let the battle begin."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Axe Thrower/Axe Thrower - Select 1 - Growl.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Growl."
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Axe Thrower/Axe Thrower - Select 2 - I grow thirsty.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I grow thirsty."
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Axe Thrower/Axe Thrower - Select 3 - Let me feed.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Let me feed."
+          }
+        ]
       }
     }
   }

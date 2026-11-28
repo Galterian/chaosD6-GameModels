@@ -77,6 +77,56 @@
           "path": "assets/Sprites/Units/Undead/Shadow/Shadow - walk [AUXXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Undead/Shadow/Shadow - Deathblow - Bow before your master.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Bow before your master."
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Undead/Shadow/Shadow - Order 1 - Indeed.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Indeed."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Shadow/Shadow - Order 2 - 'Tis a trifle.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "'Tis a trifle."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Shadow/Shadow - Order 3 - I grow tired of this.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I grow tired of this."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Undead/Shadow/Shadow - Ready - Darkness arrives!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Darkness arrives!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Undead/Shadow/Shadow - Select 1 - What now.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "What now."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Shadow/Shadow - Select 2 - I am ready.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I am ready."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Shadow/Shadow - Select 3 - Always ready!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Always ready!"
+          }
+        ]
       }
     }
   }

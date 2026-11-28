@@ -77,6 +77,59 @@
           "path": "assets/Sprites/Units/Dwarves/Runelord/Runelord - walk [ADOXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Runelord/Runelord - Order 1 - Aye.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Aye."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Runelord/Runelord - Order 2 - Concentrate.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Concentrate."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Runelord/Runelord - Order 3 - Eternal vigilance.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Eternal vigilance."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Runelord/Runelord - Order 4 - Waver, and you shall fall.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Waver, and you shall fall."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Runelord/Runelord - Ready - The runes foretell.. A great victory.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "The runes foretell.. A great victory."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Runelord/Runelord - Select 1 - I call Khoren, rune of power.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I call Khoren, rune of power."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Runelord/Runelord - Select 2 - I name Arkhor, rune of strength.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I name Arkhor, rune of strength."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Runelord/Runelord - Select 3 - I call Kutar, rune of death.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I call Kutar, rune of death."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Runelord/Runelord - Select 4 - I name Osen, rune of life.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I name Osen, rune of life."
+          }
+        ]
       }
     }
   }

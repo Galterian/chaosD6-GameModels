@@ -132,6 +132,66 @@
           "path": "assets/Sprites/Units/Ssrathi/Lizard Rider/Lizard Rider - walk [ALCXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Lizard Rider/Lizard Rider - Deathblow - You are food!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "You are food!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Lizard Rider/Lizard Rider - Order 1 - Rrraaa!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Rrraaa!"
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Lizard Rider/Lizard Rider - Order 2 - I will lead.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I will lead."
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Lizard Rider/Lizard Rider - Order 3 - You will follow.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "You will follow."
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Lizard Rider/Lizard Rider - Order 4 - Keep your place.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Keep your place."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Lizard Rider/Lizard Rider - Ready - We live for battle.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "We live for battle."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Lizard Rider/Lizard Rider - Select 1 - We hunt.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "We hunt."
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Lizard Rider/Lizard Rider - Select 2 - Chase them down.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Chase them down."
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Lizard Rider/Lizard Rider - Select 3 - They cannot hide.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "They cannot hide."
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Lizard Rider/Lizard Rider - Select 4 - I am not here for your amusement.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I am not here for your amusement."
+          }
+        ]
       }
     }
   }

@@ -73,6 +73,49 @@
           "path": "assets/Sprites/Units/Fey/Sprite/Sprite - walk [AASPw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Fey/Sprite/Sprite - Order 1 - Mmh-mmm!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Mmh-mmm!"
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Sprite/Sprite - Order 2 - Waa-aahaahaahaa.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Waa-aahaahaahaa."
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Sprite/Sprite - Order 3 - Weeeeee!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Weeeeee!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Fey/Sprite/Sprite - Ready - Ooooh!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Ooooh!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Fey/Sprite/Sprite - Select 1 - Hmmm.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Hmmm."
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Sprite/Sprite - Select 2 - Hee-hee-hee, hee-hee-hee-hee-hee-hee!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Hee-hee-hee, hee-hee-hee-hee-hee-hee!"
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Sprite/Sprite - Select 3 - Ooooh!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Ooooh!"
+          }
+        ]
       }
     }
   }

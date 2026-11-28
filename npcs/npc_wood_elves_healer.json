@@ -77,6 +77,66 @@
           "path": "assets/Sprites/Units/Wood Elves/Dryad/Dryad - walk [AWGXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Dryad/Dryad - Deathblow - Ooh, I hate that.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Ooh, I hate that."
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Dryad/Dryad - Order 1 - Ooh yes.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Ooh yes."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Dryad/Dryad - Order 2 - Not here!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Not here!"
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Dryad/Dryad - Order 3 - Stay close to me.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Stay close to me."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Dryad/Dryad - Order 4 - Mmm, do that again!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Mmm, do that again!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Dryad/Dryad - Ready - Would I lead you astray.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Would I lead you astray."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Dryad/Dryad - Select 1 - My Lord!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "My Lord!"
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Dryad/Dryad - Select 2 - Don't leave me.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Don't leave me."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Dryad/Dryad - Select 3 - I like that.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I like that."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Dryad/Dryad - Select 4 - I've been a bad girl.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I've been a bad girl."
+          }
+        ]
       }
     }
   }

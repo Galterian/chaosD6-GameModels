@@ -148,6 +148,49 @@
           "path": "assets/Sprites/Units/Fey/Leprechaun/Leprechaun - walk [AFNXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Fey/Leprechaun/Leprechaun - Order 1 - Tricked ya!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Tricked ya!"
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Leprechaun/Leprechaun - Order 2 - Off we go.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Off we go."
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Leprechaun/Leprechaun - Order 3 - To the end of the rainbow!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "To the end of the rainbow!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Fey/Leprechaun/Leprechaun - Ready - Top of the mornin' to ya!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Top of the mornin' to ya!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Fey/Leprechaun/Leprechaun - Select 1 - Aye.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Aye."
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Leprechaun/Leprechaun - Select 2 - Watch me gold!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Watch me gold!"
+          },
+          {
+            "path": "assets/Sounds/Units/Fey/Leprechaun/Leprechaun - Select 3 - Answer me this.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Answer me this."
+          }
+        ]
       }
     }
   }

@@ -97,6 +97,66 @@
           "path": "assets/Sprites/Units/Knights/Knight Lord/Knight Lord - walk [AHEXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Knights/Knight Lord/Knight Lord - Deathblow - Die, fiendish scum!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Die, fiendish scum!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Knights/Knight Lord/Knight Lord - Order 1 - Onward!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Onward!"
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Knight Lord/Knight Lord - Order 2 - Smite them!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Smite them!"
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Knight Lord/Knight Lord - Order 3 - Expect no quarter.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Expect no quarter."
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Knight Lord/Knight Lord - Order 4 - Defend the right.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Defend the right."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Knights/Knight Lord/Knight Lord - Ready - Forces of darkness, beware!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Forces of darkness, beware!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Knights/Knight Lord/Knight Lord - Select 1 - My Liege.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "My Liege."
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Knight Lord/Knight Lord - Select 2 - Purge the world of darkness!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Purge the world of darkness!"
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Knight Lord/Knight Lord - Select 3 - I smell the taint of evil.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I smell the taint of evil."
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Knight Lord/Knight Lord - Select 4 - Against the tides of Chaos!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Against the tides of Chaos!"
+          }
+        ]
       }
     }
   }

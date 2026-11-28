@@ -76,6 +76,56 @@
           "path": "assets/Sprites/Units/Knights/Knight/Knight - walk [Ahdxw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Knights/Knight/Knight - Deathblow - Another notch in my blade.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Another notch in my blade."
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Knights/Knight/Knight - Order 1 - We're off.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "We're off."
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Knight/Knight - Order 2 - Move out!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Move out!"
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Knight/Knight - Order 3 - Keep it lively.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Keep it lively."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Knights/Knight/Knight - Ready - A good day for a battle, eh.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "A good day for a battle, eh."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Knights/Knight/Knight - Select 1 - Gather the troops.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Gather the troops."
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Knight/Knight - Select 2 - This looks promising.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "This looks promising."
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Knight/Knight - Select 3 - Looking forward to a good fight!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Looking forward to a good fight!"
+          }
+        ]
       }
     }
   }

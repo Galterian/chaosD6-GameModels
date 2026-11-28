@@ -148,6 +148,56 @@
           "path": "assets/Sprites/Units/Knights/Peasant/Peasant - walk [Ahbxw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Knights/Peasant/Peasant - Deathblow - Ooh! Bet you felt that!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Ooh! Bet you felt that!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Knights/Peasant/Peasant - Order 1 - Yeah.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Yeah."
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Peasant/Peasant - Order 2 - Alright.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Alright."
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Peasant/Peasant - Order 3 - Oh... Err... Yeah.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Oh... Err... Yeah."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Knights/Peasant/Peasant - Ready - Err... I am!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Err... I am!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Knights/Peasant/Peasant - Select 1 - Do what.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Do what."
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Peasant/Peasant - Select 2 - What's up.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "What's up."
+          },
+          {
+            "path": "assets/Sounds/Units/Knights/Peasant/Peasant - Select 3 - What do you say, gov.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "What do you say, gov."
+          }
+        ]
       }
     }
   }

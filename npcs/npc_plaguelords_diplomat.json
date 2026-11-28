@@ -132,6 +132,66 @@
           "path": "assets/Sprites/Units/Plaguelords/Lord Antharg/Lord Antharg - walk [ATGXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Lord Antharg/Lord Antharg - Deathblow - You are stricken!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "You are stricken!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Lord Antharg/Lord Antharg - Order 1 - Give in.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Give in."
+          },
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Lord Antharg/Lord Antharg - Order 2 - Do not struggle.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Do not struggle."
+          },
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Lord Antharg/Lord Antharg - Order 3 - Embrace the Plague.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Embrace the Plague."
+          },
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Lord Antharg/Lord Antharg - Order 4 - Civilization will fall.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Civilization will fall."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Lord Antharg/Lord Antharg - Ready - Plague is come to this land.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Plague is come to this land."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Lord Antharg/Lord Antharg - Select 1 - Life, ebbs away.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Life, ebbs away."
+          },
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Lord Antharg/Lord Antharg - Select 2 - The world is dying.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "The world is dying."
+          },
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Lord Antharg/Lord Antharg - Select 3 - Plague is eternal.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Plague is eternal."
+          },
+          {
+            "path": "assets/Sounds/Units/Plaguelords/Lord Antharg/Lord Antharg - Select 4 - Time does not heal all wounds.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Time does not heal all wounds."
+          }
+        ]
       }
     }
   }

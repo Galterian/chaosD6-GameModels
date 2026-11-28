@@ -144,6 +144,66 @@
           "path": "assets/Sprites/Units/Ssrathi/Naga/Naga - walk [ALGXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Naga/Naga - Deathblow - Begone intruders.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Begone intruders."
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Naga/Naga - Order 1 - Be wary.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Be wary."
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Naga/Naga - Order 2 - Keep vigil.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Keep vigil."
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Naga/Naga - Order 3 - I am right here.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I am right here."
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Naga/Naga - Order 4 - I like to watch.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I like to watch."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Naga/Naga - Ready - I guard this place.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "I guard this place."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Naga/Naga - Select 1 - Be silent.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Be silent."
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Naga/Naga - Select 2 - None shall pass.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "None shall pass."
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Naga/Naga - Select 3 - You are safe.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "You are safe."
+          },
+          {
+            "path": "assets/Sounds/Units/Ssrathi/Naga/Naga - Select 4 - I shall protect you.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I shall protect you."
+          }
+        ]
       }
     }
   }

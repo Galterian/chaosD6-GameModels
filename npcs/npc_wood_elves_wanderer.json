@@ -77,6 +77,56 @@
           "path": "assets/Sprites/Units/Wood Elves/Woodrider/Woodrider - walk [AWCXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Woodrider/Woodrider - Deathblow - Tree killer!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Tree killer!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Woodrider/Woodrider - Order 1 - We go.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "We go."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Woodrider/Woodrider - Order 2 - For the Goddess!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "For the Goddess!"
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Woodrider/Woodrider - Order 3 - With all haste.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "With all haste."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Woodrider/Woodrider - Ready - We ride the woods.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "We ride the woods."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Woodrider/Woodrider - Select 1 - Lord.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Lord."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Woodrider/Woodrider - Select 2 - You need us.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "You need us."
+          },
+          {
+            "path": "assets/Sounds/Units/Wood Elves/Woodrider/Woodrider - Select 3 - The woods are our home.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "The woods are our home."
+          }
+        ]
       }
     }
   }

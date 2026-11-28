@@ -140,6 +140,56 @@
           "path": "assets/Sprites/Units/Daemons/Quasit/Quasit - walk [AVBXw].png",
           "usage": "8-direction walk cycle"
         }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Daemons/Quasit/Quasit - Deathblow - Hey, bite my tail monkey boy.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Hey, bite my tail monkey boy."
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Daemons/Quasit/Quasit - Order 1 - Yes.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Yes."
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Quasit/Quasit - Order 2 - Your merest whim.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Your merest whim."
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Quasit/Quasit - Order 3 - Be cruel to me, Master!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Be cruel to me, Master!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Daemons/Quasit/Quasit - Ready - I grovel before you, Master.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "I grovel before you, Master."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Daemons/Quasit/Quasit - Select 1 - Master.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Master."
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Quasit/Quasit - Select 2 - What now!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "What now!"
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Quasit/Quasit - Select 3 - Hurt me Master!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Hurt me Master!"
+          }
+        ]
       }
     }
   }
