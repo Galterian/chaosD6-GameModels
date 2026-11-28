@@ -37,6 +37,18 @@
       "effect_shield",
       "effect_haste"
     ],
+    "classes": [
+      "class_warrior",
+      "class_reaver",
+      "class_barbarian",
+      "class_noble",
+      "class_assassin",
+      "class_guardian",
+      "class_overlord",
+      "class_weapon_master",
+      "class_kensei",
+      "class_paladin"
+    ],
     "innate_effect": null
   },
   "card": {
