@@ -2,7 +2,7 @@
   "schema": "chaosd6.race/1",
   "id": "race_plaguelords",
   "name": "Plaguelords",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "alignment": "evil",
   "alignment_pct": 5,
   "temper": "Worshippers of rot and change; to the Plaguelords every living thing is a cure that has not yet spoiled.",
@@ -80,7 +80,9 @@
     "npc_plaguelords_catapult",
     "npc_plaguelords_ballista",
     "npc_plaguelords_ram",
-    "npc_plaguelords_engineer"
+    "npc_plaguelords_engineer",
+    "npc_plaguelords_trap_seeker",
+    "npc_plaguelords_trap_seeker2"
   ],
   "card": {
     "name": "Plaguelords",

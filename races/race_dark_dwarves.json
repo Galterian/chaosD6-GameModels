@@ -2,7 +2,7 @@
   "schema": "chaosd6.race/1",
   "id": "race_dark_dwarves",
   "name": "Dark Dwarves",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "alignment": "evil",
   "alignment_pct": 35,
   "temper": "Soot-black smiths of fire and iron; they trade fairly, build cruelly, and think every other folk a fuel.",
@@ -80,7 +80,9 @@
     "npc_dark_dwarves_catapult",
     "npc_dark_dwarves_ballista",
     "npc_dark_dwarves_ram",
-    "npc_dark_dwarves_engineer"
+    "npc_dark_dwarves_engineer",
+    "npc_dark_dwarves_trap_seeker",
+    "npc_dark_dwarves_trap_seeker2"
   ],
   "card": {
     "name": "Dark Dwarves",

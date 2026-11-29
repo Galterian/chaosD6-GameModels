@@ -2,7 +2,7 @@
   "schema": "chaosd6.race/1",
   "id": "race_orcs",
   "name": "Orcs",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "alignment": "neutral",
   "alignment_pct": 55,
   "temper": "Rough, greedy and honest about it; an orc sells you anything, including the truth, if the price is right.",
@@ -80,7 +80,9 @@
     "npc_orcs_catapult",
     "npc_orcs_ballista",
     "npc_orcs_ram",
-    "npc_orcs_engineer"
+    "npc_orcs_engineer",
+    "npc_orcs_trap_seeker",
+    "npc_orcs_trap_seeker2"
   ],
   "card": {
     "name": "Orcs",

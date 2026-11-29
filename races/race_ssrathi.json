@@ -2,7 +2,7 @@
   "schema": "chaosd6.race/1",
   "id": "race_ssrathi",
   "name": "Ssrathi",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "alignment": "neutral",
   "alignment_pct": 40,
   "temper": "Cold-blooded and patient lizard-folk of the jungle; they keep every bargain — and every slight — in the temple records.",
@@ -80,7 +80,9 @@
     "npc_ssrathi_catapult",
     "npc_ssrathi_ballista",
     "npc_ssrathi_ram",
-    "npc_ssrathi_engineer"
+    "npc_ssrathi_engineer",
+    "npc_ssrathi_trap_seeker",
+    "npc_ssrathi_trap_seeker2"
   ],
   "card": {
     "name": "Ssrathi",

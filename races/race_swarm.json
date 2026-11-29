@@ -2,7 +2,7 @@
   "schema": "chaosd6.race/1",
   "id": "race_swarm",
   "name": "Swarm",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "alignment": "evil",
   "alignment_pct": 20,
   "temper": "One mind in a thousand shells; the Swarm trades with outsiders only until it learns how to eat them.",
@@ -80,7 +80,9 @@
     "npc_swarm_catapult",
     "npc_swarm_ballista",
     "npc_swarm_ram",
-    "npc_swarm_engineer"
+    "npc_swarm_engineer",
+    "npc_swarm_trap_seeker",
+    "npc_swarm_trap_seeker2"
   ],
   "card": {
     "name": "Swarm",

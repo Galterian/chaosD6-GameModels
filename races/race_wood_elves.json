@@ -2,7 +2,7 @@
   "schema": "chaosd6.race/1",
   "id": "race_wood_elves",
   "name": "Wood Elves",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "alignment": "good",
   "alignment_pct": 95,
   "temper": "Quiet hunters of the deep forest; they forgive a stranger once, and remember forever.",
@@ -80,7 +80,9 @@
     "npc_wood_elves_catapult",
     "npc_wood_elves_ballista",
     "npc_wood_elves_ram",
-    "npc_wood_elves_engineer"
+    "npc_wood_elves_engineer",
+    "npc_wood_elves_trap_seeker",
+    "npc_wood_elves_trap_seeker2"
   ],
   "card": {
     "name": "Wood Elves",

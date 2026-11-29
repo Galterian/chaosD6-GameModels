@@ -2,7 +2,7 @@
   "schema": "chaosd6.race/1",
   "id": "race_barbarians",
   "name": "Barbarians",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "alignment": "neutral",
   "alignment_pct": 60,
   "temper": "Loud, proud and fearless; they respect strength first and honesty second, and test both with a fist.",
@@ -80,7 +80,9 @@
     "npc_barbarians_catapult",
     "npc_barbarians_ballista",
     "npc_barbarians_ram",
-    "npc_barbarians_engineer"
+    "npc_barbarians_engineer",
+    "npc_barbarians_trap_seeker",
+    "npc_barbarians_trap_seeker2"
   ],
   "card": {
     "name": "Barbarians",

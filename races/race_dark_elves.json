@@ -2,7 +2,7 @@
   "schema": "chaosd6.race/1",
   "id": "race_dark_elves",
   "name": "Dark Elves",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "alignment": "evil",
   "alignment_pct": 30,
   "temper": "Elegant, cruel and clever; the Dark Elves smile at every guest and count the cost of each smile.",
@@ -80,7 +80,9 @@
     "npc_dark_elves_catapult",
     "npc_dark_elves_ballista",
     "npc_dark_elves_ram",
-    "npc_dark_elves_engineer"
+    "npc_dark_elves_engineer",
+    "npc_dark_elves_trap_seeker",
+    "npc_dark_elves_trap_seeker2"
   ],
   "card": {
     "name": "Dark Elves",

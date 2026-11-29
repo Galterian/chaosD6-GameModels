@@ -1,0 +1,117 @@
+{
+  "schema": "chaosd6.npc/1",
+  "id": "npc_dark_dwarves_trap_seeker",
+  "name": "Hellbore",
+  "version": "1.0.0",
+  "race": "race_dark_dwarves",
+  "role": "trap_seeker",
+  "home": null,
+  "rescued_from": "npc_dark_dwarves_wanderer",
+  "persona": "Once a wanderer of the wide circle; a hero walked it home, and now it sweeps the roads of its village for traps — and hires out its keen eyes to friends of the village.",
+  "lines": {
+    "greet": [
+      "You walked me home once. Let me watch your step now.",
+      "Every road hides a bite. I find it before it finds you."
+    ],
+    "warn": [
+      "I do not hunt traps for the likes of you."
+    ],
+    "traps": [
+      "Wait — something under the leaves ahead.",
+      "Clear ahead. Walk on.",
+      "There! A ward. Let me unpick it."
+    ]
+  },
+  "talk": [
+    {
+      "id": "craft",
+      "ask": "How do you find traps?",
+      "say": [
+        "I feel the ground the way you feel the wind — Super Sense, the wizards call it. And my order taught me to unpick what I find: everything within three strides.",
+        "Eyes on the ground, a prayer on the lips. A trap hates both."
+      ]
+    }
+  ],
+  "agenda": {
+    "uses": "villager",
+    "params": {},
+    "rules": []
+  },
+  "quests": [],
+  "unit": {
+    "stats": {
+      "vitality": 10,
+      "world": 16,
+      "matter": 14,
+      "will": 12
+    },
+    "life": 5,
+    "actions_per_round": 2,
+    "deck_effects": [
+      "effect_super_sense",
+      "effect_super_sense",
+      "effect_super_sense"
+    ],
+    "innate_effect": null,
+    "classes": [
+      "class_cleric"
+    ]
+  },
+  "card": {
+    "name": "Hellbore",
+    "tags": [
+      "npc",
+      "trap_seeker"
+    ],
+    "resources": {
+      "source": "warlords3_battlecry",
+      "wbc3_name": "Hellbore",
+      "wbc3_code": "AANX",
+      "wbc3_race": "Dark Dwarves",
+      "match_reason": "Hellbore of the Dark Dwarves",
+      "confidence": "high",
+      "sprites": {
+        "death": {
+          "path": "assets/Sprites/Units/Dark Dwarves/Hellbore/Hellbore - death [AANXd].png",
+          "usage": "8-direction death, play once"
+        },
+        "fidget": {
+          "path": "assets/Sprites/Units/Dark Dwarves/Hellbore/Hellbore - fidget [AANXf].png",
+          "usage": "8-direction fidget (idle variation)"
+        },
+        "idle": {
+          "path": "assets/Sprites/Units/Dark Dwarves/Hellbore/Hellbore - idle [AANX].png",
+          "usage": "8-direction idle loop (rows = directions, cols = frames; grid in assets/frames.json)"
+        },
+        "info": {
+          "path": "assets/Sprites/Units/Dark Dwarves/Hellbore/Hellbore - info [AANXi].png",
+          "usage": "info panel image: portrait on top, team-coloured icons below"
+        },
+        "walk": {
+          "path": "assets/Sprites/Units/Dark Dwarves/Hellbore/Hellbore - walk [AANXw].png",
+          "usage": "8-direction walk cycle"
+        }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Hellbore/Hellbore - Order 1.wav",
+            "usage": "play when an action is queued / a target is set"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Hellbore/Hellbore - Ready.wav",
+            "usage": "play when the entity spawns / is recruited"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Dark Dwarves/Hellbore/Hellbore - Select 1.wav",
+            "usage": "play on click-select, pick randomly"
+          }
+        ]
+      }
+    }
+  }
+}

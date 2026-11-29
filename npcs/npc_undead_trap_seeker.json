@@ -1,0 +1,151 @@
+{
+  "schema": "chaosd6.npc/1",
+  "id": "npc_undead_trap_seeker",
+  "name": "Skeleton Rider",
+  "version": "1.0.0",
+  "race": "race_undead",
+  "role": "trap_seeker",
+  "home": null,
+  "rescued_from": "npc_undead_wanderer",
+  "persona": "Once a wanderer of the wide circle; a hero walked it home, and now it sweeps the roads of its village for traps — and hires out its keen eyes to friends of the village.",
+  "lines": {
+    "greet": [
+      "You walked me home once. Let me watch your step now.",
+      "Every road hides a bite. I find it before it finds you."
+    ],
+    "warn": [
+      "I do not hunt traps for the likes of you."
+    ],
+    "traps": [
+      "Wait — something under the leaves ahead.",
+      "Clear ahead. Walk on.",
+      "There! A ward. Let me unpick it."
+    ]
+  },
+  "talk": [
+    {
+      "id": "craft",
+      "ask": "How do you find traps?",
+      "say": [
+        "I feel the ground the way you feel the wind — Super Sense, the wizards call it. And my order taught me to unpick what I find: everything within three strides.",
+        "Eyes on the ground, a prayer on the lips. A trap hates both."
+      ]
+    }
+  ],
+  "agenda": {
+    "uses": "villager",
+    "params": {},
+    "rules": []
+  },
+  "quests": [],
+  "unit": {
+    "stats": {
+      "vitality": 10,
+      "world": 16,
+      "matter": 14,
+      "will": 12
+    },
+    "life": 5,
+    "actions_per_round": 2,
+    "deck_effects": [
+      "effect_super_sense",
+      "effect_super_sense",
+      "effect_super_sense"
+    ],
+    "innate_effect": null,
+    "classes": [
+      "class_cleric"
+    ]
+  },
+  "card": {
+    "name": "Skeleton Rider",
+    "tags": [
+      "npc",
+      "trap_seeker"
+    ],
+    "resources": {
+      "source": "warlords3_battlecry",
+      "wbc3_name": "Skeleton Cavalry",
+      "wbc3_code": "AUCX",
+      "wbc3_race": "Undead",
+      "match_reason": "Skeleton Rider of the Undead",
+      "confidence": "high",
+      "sprites": {
+        "attack": {
+          "path": "assets/Sprites/Units/Undead/Skeleton Cavalry/Skeleton Cavalry - attack [AUCXa].png",
+          "usage": "8-direction attack, play on action A / skill"
+        },
+        "death": {
+          "path": "assets/Sprites/Units/Undead/Skeleton Cavalry/Skeleton Cavalry - death [AUCXd].png",
+          "usage": "8-direction death, play once"
+        },
+        "fidget": {
+          "path": "assets/Sprites/Units/Undead/Skeleton Cavalry/Skeleton Cavalry - fidget [AUCXf].png",
+          "usage": "8-direction fidget (idle variation)"
+        },
+        "idle": {
+          "path": "assets/Sprites/Units/Undead/Skeleton Cavalry/Skeleton Cavalry - idle [AUCX].png",
+          "usage": "8-direction idle loop (rows = directions, cols = frames; grid in assets/frames.json)"
+        },
+        "info": {
+          "path": "assets/Sprites/Units/Undead/Skeleton Cavalry/Skeleton Cavalry - info [AUCXi].png",
+          "usage": "info panel image: portrait on top, team-coloured icons below"
+        },
+        "walk": {
+          "path": "assets/Sprites/Units/Undead/Skeleton Cavalry/Skeleton Cavalry - walk [AUCXw].png",
+          "usage": "8-direction walk cycle"
+        }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Undead/Skeleton Cavalry/Skeleton Cavalry - Deathblow - To dust!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "To dust!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Undead/Skeleton Cavalry/Skeleton Cavalry - Order 1 - Slash them.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Slash them."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Skeleton Cavalry/Skeleton Cavalry - Order 2 - Trample them.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Trample them."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Skeleton Cavalry/Skeleton Cavalry - Order 3 - Break them.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Break them."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Undead/Skeleton Cavalry/Skeleton Cavalry - Ready - We ride, again.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "We ride, again."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Undead/Skeleton Cavalry/Skeleton Cavalry - Select 1 - To war.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "To war."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Skeleton Cavalry/Skeleton Cavalry - Select 2 - Eternal battle.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Eternal battle."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Skeleton Cavalry/Skeleton Cavalry - Select 3 - There is no peace for us.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "There is no peace for us."
+          }
+        ]
+      }
+    }
+  }
+}

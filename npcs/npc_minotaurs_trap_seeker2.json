@@ -1,0 +1,144 @@
+{
+  "schema": "chaosd6.npc/1",
+  "id": "npc_minotaurs_trap_seeker2",
+  "name": "Wandering Axe",
+  "version": "1.0.0",
+  "race": "race_minotaurs",
+  "role": "trap_seeker",
+  "home": null,
+  "rescued_from": "npc_minotaurs_wanderer2",
+  "persona": "Once a wanderer of the wide circle; a hero walked it home, and now it sweeps the roads of its village for traps — and hires out its keen eyes to friends of the village.",
+  "lines": {
+    "greet": [
+      "You walked me home once. Let me watch your step now.",
+      "Every road hides a bite. I find it before it finds you."
+    ],
+    "warn": [
+      "I do not hunt traps for the likes of you."
+    ],
+    "traps": [
+      "Wait — something under the leaves ahead.",
+      "Clear ahead. Walk on.",
+      "There! A ward. Let me unpick it."
+    ]
+  },
+  "talk": [
+    {
+      "id": "craft",
+      "ask": "How do you find traps?",
+      "say": [
+        "I feel the ground the way you feel the wind — Super Sense, the wizards call it. And my order taught me to unpick what I find: everything within three strides.",
+        "Eyes on the ground, a prayer on the lips. A trap hates both."
+      ]
+    }
+  ],
+  "agenda": {
+    "uses": "villager",
+    "params": {},
+    "rules": []
+  },
+  "quests": [],
+  "unit": {
+    "stats": {
+      "vitality": 18,
+      "world": 10,
+      "matter": 16,
+      "will": 8
+    },
+    "life": 5,
+    "actions_per_round": 2,
+    "deck_effects": [
+      "effect_super_sense",
+      "effect_super_sense",
+      "effect_super_sense"
+    ],
+    "innate_effect": null,
+    "classes": [
+      "class_cleric"
+    ]
+  },
+  "card": {
+    "name": "Wandering Axe",
+    "tags": [
+      "npc",
+      "trap_seeker"
+    ],
+    "resources": {
+      "source": "warlords3_battlecry",
+      "wbc3_name": "Axe Thrower",
+      "wbc3_code": "AMNX",
+      "wbc3_race": "Minotaurs",
+      "match_reason": "Wandering Axe of the Minotaurs",
+      "confidence": "high",
+      "sprites": {
+        "attack": {
+          "path": "assets/Sprites/Units/Minotaurs/Axe Thrower/Axe Thrower - attack [AMNXa].png",
+          "usage": "8-direction attack, play on action A / skill"
+        },
+        "death": {
+          "path": "assets/Sprites/Units/Minotaurs/Axe Thrower/Axe Thrower - death [AMNXd].png",
+          "usage": "8-direction death, play once"
+        },
+        "fidget": {
+          "path": "assets/Sprites/Units/Minotaurs/Axe Thrower/Axe Thrower - fidget [AMNXf].png",
+          "usage": "8-direction fidget (idle variation)"
+        },
+        "idle": {
+          "path": "assets/Sprites/Units/Minotaurs/Axe Thrower/Axe Thrower - idle [AMNX].png",
+          "usage": "8-direction idle loop (rows = directions, cols = frames; grid in assets/frames.json)"
+        },
+        "info": {
+          "path": "assets/Sprites/Units/Minotaurs/Axe Thrower/Axe Thrower - info [AMNXi].png",
+          "usage": "info panel image: portrait on top, team-coloured icons below"
+        },
+        "walk": {
+          "path": "assets/Sprites/Units/Minotaurs/Axe Thrower/Axe Thrower - walk [AMNXw].png",
+          "usage": "8-direction walk cycle"
+        }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Axe Thrower/Axe Thrower - Order 1 - Aaargh!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Aaargh!"
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Axe Thrower/Axe Thrower - Order 2 - To glory!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "To glory!"
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Axe Thrower/Axe Thrower - Order 3 - I smell blood.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I smell blood."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Axe Thrower/Axe Thrower - Ready - Let the battle begin.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Let the battle begin."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Axe Thrower/Axe Thrower - Select 1 - Growl.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Growl."
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Axe Thrower/Axe Thrower - Select 2 - I grow thirsty.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I grow thirsty."
+          },
+          {
+            "path": "assets/Sounds/Units/Minotaurs/Axe Thrower/Axe Thrower - Select 3 - Let me feed.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Let me feed."
+          }
+        ]
+      }
+    }
+  }
+}

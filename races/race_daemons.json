@@ -2,7 +2,7 @@
   "schema": "chaosd6.race/1",
   "id": "race_daemons",
   "name": "Daemons",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "alignment": "evil",
   "alignment_pct": 15,
   "temper": "Spawn of the burning Portal; every bargain with a daemon is honoured exactly — and costs more than it seemed.",
@@ -80,7 +80,9 @@
     "npc_daemons_catapult",
     "npc_daemons_ballista",
     "npc_daemons_ram",
-    "npc_daemons_engineer"
+    "npc_daemons_engineer",
+    "npc_daemons_trap_seeker",
+    "npc_daemons_trap_seeker2"
   ],
   "card": {
     "name": "Daemons",

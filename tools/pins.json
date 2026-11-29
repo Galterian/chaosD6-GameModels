@@ -3,11 +3,11 @@
   "files": {
     "tools/engine/gamemodels.mjs": {
       "source": "game/gamemodels.mjs",
-      "sha256": "447ece8ed9cbe6ff901f419236d7138053a197b6497aa4f3e59a0e5b3ca1ac56"
+      "sha256": "61fcbd4c055b99c9deb9116bd10420993c810252a9c5de29393d9364377dbc6b"
     },
     "tools/engine/agenda.mjs": {
       "source": "game/agenda.mjs",
-      "sha256": "da5333eea85428241e020f649e2bb15dd2cabacedb7382944414a88031eed92f"
+      "sha256": "5134563f1a87ccb0c31aa08ad0a106db57adbb342234f4f24e502e147c08fd80"
     },
     "tools/check.mjs": {
       "source": "game/tools/gamemodels-repo-template/tools/check.mjs",

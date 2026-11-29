@@ -2,7 +2,7 @@
   "schema": "chaosd6.race/1",
   "id": "race_knights",
   "name": "Knights",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "alignment": "good",
   "alignment_pct": 80,
   "temper": "Sworn to chivalry and to the Shrine of the Sword; a stranger is judged by their deeds, never by their purse.",
@@ -80,7 +80,9 @@
     "npc_knights_catapult",
     "npc_knights_ballista",
     "npc_knights_ram",
-    "npc_knights_engineer"
+    "npc_knights_engineer",
+    "npc_knights_trap_seeker",
+    "npc_knights_trap_seeker2"
   ],
   "card": {
     "name": "Knights",

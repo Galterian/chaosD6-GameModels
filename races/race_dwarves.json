@@ -2,7 +2,7 @@
   "schema": "chaosd6.race/1",
   "id": "race_dwarves",
   "name": "Dwarves",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "alignment": "good",
   "alignment_pct": 75,
   "temper": "Stubborn, honest and slow to trust; a dwarf remembers a debt — and a grudge — for three generations.",
@@ -80,7 +80,9 @@
     "npc_dwarves_catapult",
     "npc_dwarves_ballista",
     "npc_dwarves_ram",
-    "npc_dwarves_engineer"
+    "npc_dwarves_engineer",
+    "npc_dwarves_trap_seeker",
+    "npc_dwarves_trap_seeker2"
   ],
   "card": {
     "name": "Dwarves",

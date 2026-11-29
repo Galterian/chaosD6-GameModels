@@ -2,7 +2,7 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_wood_elves_wizard",
   "name": "Druid",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_wood_elves",
   "role": "wizard",
   "home": "bld_wood_elves_wizard",
@@ -20,6 +20,11 @@
     ],
     "warn": [
       "Do not touch the scrolls."
+    ],
+    "traps": [
+      "Mind your step here — this ground is warded now.",
+      "A little surprise for those who wish us harm.",
+      "Stand back. The ward bites the unwelcome."
     ]
   },
   "talk": [
@@ -35,7 +40,36 @@
   "agenda": {
     "uses": "villager",
     "params": {},
-    "rules": []
+    "rules": [
+      {
+        "id": "lay_traps",
+        "when": {
+          "and": [
+            {
+              "!": {
+                "cond": "foe_near"
+              }
+            },
+            {
+              "!": {
+                "cond": "raiding"
+              }
+            },
+            {
+              ">": [
+                {
+                  "var": "village.traps_left"
+                },
+                0
+              ]
+            }
+          ]
+        },
+        "goal": {
+          "do": "lay_traps"
+        }
+      }
+    ]
   },
   "quests": [
     "quest_wood_elves_secret"
@@ -139,5 +173,38 @@
         ]
       }
     }
+  },
+  "traps": {
+    "max": 20,
+    "rearm_turns": 10,
+    "kinds": [
+      {
+        "effect_id": "effect_poison",
+        "mode": "damage"
+      },
+      {
+        "effect_id": "effect_fireball",
+        "mode": "damage"
+      },
+      {
+        "effect_id": "effect_ice_blast",
+        "mode": "damage"
+      },
+      {
+        "effect_id": "effect_lightning",
+        "mode": "lock",
+        "n": 2
+      },
+      {
+        "effect_id": "effect_fossilization",
+        "mode": "lock",
+        "n": 3
+      },
+      {
+        "effect_id": "effect_banish",
+        "mode": "banish",
+        "range": 15
+      }
+    ]
   }
 }

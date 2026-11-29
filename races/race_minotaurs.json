@@ -2,7 +2,7 @@
   "schema": "chaosd6.race/1",
   "id": "race_minotaurs",
   "name": "Minotaurs",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "alignment": "neutral",
   "alignment_pct": 45,
   "temper": "Proud bull-folk of the arena; they honour a fair fight above gold, and an unfair one is never forgiven.",
@@ -80,7 +80,9 @@
     "npc_minotaurs_catapult",
     "npc_minotaurs_ballista",
     "npc_minotaurs_ram",
-    "npc_minotaurs_engineer"
+    "npc_minotaurs_engineer",
+    "npc_minotaurs_trap_seeker",
+    "npc_minotaurs_trap_seeker2"
   ],
   "card": {
     "name": "Minotaurs",

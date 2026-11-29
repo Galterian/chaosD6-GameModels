@@ -2,7 +2,7 @@
   "schema": "chaosd6.race/1",
   "id": "race_fey",
   "name": "Fey",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "alignment": "good",
   "alignment_pct": 85,
   "temper": "Merry, fickle and older than they look; a promise to the Fey is kept to the letter, never to the spirit.",
@@ -80,7 +80,9 @@
     "npc_fey_catapult",
     "npc_fey_ballista",
     "npc_fey_ram",
-    "npc_fey_engineer"
+    "npc_fey_engineer",
+    "npc_fey_trap_seeker",
+    "npc_fey_trap_seeker2"
   ],
   "card": {
     "name": "Fey",

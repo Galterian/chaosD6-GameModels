@@ -1,0 +1,151 @@
+{
+  "schema": "chaosd6.npc/1",
+  "id": "npc_barbarians_trap_seeker",
+  "name": "Rider",
+  "version": "1.0.0",
+  "race": "race_barbarians",
+  "role": "trap_seeker",
+  "home": null,
+  "rescued_from": "npc_barbarians_wanderer",
+  "persona": "Once a wanderer of the wide circle; a hero walked it home, and now it sweeps the roads of its village for traps — and hires out its keen eyes to friends of the village.",
+  "lines": {
+    "greet": [
+      "You walked me home once. Let me watch your step now.",
+      "Every road hides a bite. I find it before it finds you."
+    ],
+    "warn": [
+      "I do not hunt traps for the likes of you."
+    ],
+    "traps": [
+      "Wait — something under the leaves ahead.",
+      "Clear ahead. Walk on.",
+      "There! A ward. Let me unpick it."
+    ]
+  },
+  "talk": [
+    {
+      "id": "craft",
+      "ask": "How do you find traps?",
+      "say": [
+        "I feel the ground the way you feel the wind — Super Sense, the wizards call it. And my order taught me to unpick what I find: everything within three strides.",
+        "Eyes on the ground, a prayer on the lips. A trap hates both."
+      ]
+    }
+  ],
+  "agenda": {
+    "uses": "villager",
+    "params": {},
+    "rules": []
+  },
+  "quests": [],
+  "unit": {
+    "stats": {
+      "vitality": 10,
+      "world": 16,
+      "matter": 14,
+      "will": 12
+    },
+    "life": 5,
+    "actions_per_round": 2,
+    "deck_effects": [
+      "effect_super_sense",
+      "effect_super_sense",
+      "effect_super_sense"
+    ],
+    "innate_effect": null,
+    "classes": [
+      "class_cleric"
+    ]
+  },
+  "card": {
+    "name": "Rider",
+    "tags": [
+      "npc",
+      "trap_seeker"
+    ],
+    "resources": {
+      "source": "warlords3_battlecry",
+      "wbc3_name": "Rider",
+      "wbc3_code": "ABCX",
+      "wbc3_race": "Barbarians",
+      "match_reason": "Rider of the Barbarians",
+      "confidence": "high",
+      "sprites": {
+        "attack": {
+          "path": "assets/Sprites/Units/Barbarians/Rider/Rider - attack [ABCXa].png",
+          "usage": "8-direction attack, play on action A / skill"
+        },
+        "death": {
+          "path": "assets/Sprites/Units/Barbarians/Rider/Rider - death [ABCXd].png",
+          "usage": "8-direction death, play once"
+        },
+        "fidget": {
+          "path": "assets/Sprites/Units/Barbarians/Rider/Rider - fidget [ABCXf].png",
+          "usage": "8-direction fidget (idle variation)"
+        },
+        "idle": {
+          "path": "assets/Sprites/Units/Barbarians/Rider/Rider - idle [ABCX].png",
+          "usage": "8-direction idle loop (rows = directions, cols = frames; grid in assets/frames.json)"
+        },
+        "info": {
+          "path": "assets/Sprites/Units/Barbarians/Rider/Rider - info [ABCXi].png",
+          "usage": "info panel image: portrait on top, team-coloured icons below"
+        },
+        "walk": {
+          "path": "assets/Sprites/Units/Barbarians/Rider/Rider - walk [ABCXw].png",
+          "usage": "8-direction walk cycle"
+        }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/Rider/Rider - Deathblow - Ride them down!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Ride them down!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/Rider/Rider - Order 1 - Lead on!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Lead on!"
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Rider/Rider - Order 2 - We ride.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "We ride."
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Rider/Rider - Order 3 - Like the wind!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Like the wind!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/Rider/Rider - Ready - Ready to ride!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Ready to ride!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/Rider/Rider - Select 1 - Lord.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Lord."
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Rider/Rider - Select 2 - Master.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Master."
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/Rider/Rider - Select 3 - Where do we ride.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Where do we ride."
+          }
+        ]
+      }
+    }
+  }
+}
