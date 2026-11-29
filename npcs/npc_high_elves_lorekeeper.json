@@ -2,11 +2,11 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_high_elves_lorekeeper",
   "name": "Lorekeeper",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "race": "race_high_elves",
   "role": "storyteller",
   "home": "bld_high_elves_dragonstone",
-  "persona": "A wisp as old as the Dragonstone; it remembers every road of the Dimension.",
+  "persona": "A wisp as old as the Dragonstone; it remembers every road of the Dimension. Tends the wounded of the village as well.",
   "lines": {
     "greet": [
       "Listen, the stone remembers."
@@ -28,7 +28,7 @@
     }
   ],
   "agenda": {
-    "uses": "storyteller",
+    "uses": "storyteller_healer",
     "params": {},
     "rules": []
   },
@@ -43,6 +43,8 @@
     "life": 5,
     "actions_per_round": 2,
     "deck_effects": [
+      "effect_turn_life",
+      "effect_nature_embrace",
       "effect_vision",
       "effect_super_sense",
       "effect_light_darkness",
@@ -126,5 +128,8 @@
         ]
       }
     }
-  }
+  },
+  "roles": [
+    "healer"
+  ]
 }

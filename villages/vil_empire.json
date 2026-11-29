@@ -1,7 +1,7 @@
 {
   "schema": "chaosd6.village/1",
   "id": "vil_empire",
-  "version": "1.6.0",
+  "version": "1.8.0",
   "race": "race_empire",
   "team": "{name} Village",
   "radius": 6,
@@ -81,30 +81,6 @@
   ],
   "residents": [
     {
-      "npc": "npc_empire_reeve",
-      "at": [
-        -2,
-        9
-      ],
-      "post": "outside"
-    },
-    {
-      "npc": "npc_empire_chronicler",
-      "at": [
-        2,
-        7
-      ],
-      "post": "outside"
-    },
-    {
-      "npc": "npc_empire_diplomat",
-      "at": [
-        -4,
-        9
-      ],
-      "post": "outside"
-    },
-    {
       "npc": "npc_empire_gatekeeper",
       "at": [
         0,
@@ -121,7 +97,7 @@
       "post": "centre"
     },
     {
-      "npc": "npc_empire_pikeman",
+      "npc": "npc_empire_reeve",
       "at": [
         7,
         -7
@@ -129,12 +105,12 @@
       "post": "wall"
     },
     {
-      "npc": "npc_empire_pikeman",
+      "npc": "npc_empire_chronicler",
       "at": [
-        -7,
-        0
+        2,
+        7
       ],
-      "post": "wall"
+      "post": "outside"
     },
     {
       "npc": "npc_empire_trader",
@@ -151,17 +127,10 @@
       ]
     },
     {
-      "npc": "npc_empire_mason",
+      "npc": "npc_empire_engineer",
       "at": [
-        2,
-        1
-      ]
-    },
-    {
-      "npc": "npc_empire_blacksmith",
-      "at": [
-        0,
-        2
+        -1,
+        3
       ]
     },
     {
@@ -172,59 +141,17 @@
       ]
     },
     {
+      "npc": "npc_empire_blacksmith",
+      "at": [
+        0,
+        2
+      ]
+    },
+    {
       "npc": "npc_empire_mercenary",
       "at": [
         -2,
         -1
-      ]
-    },
-    {
-      "npc": "npc_empire_healer",
-      "at": [
-        0,
-        -2
-      ]
-    },
-    {
-      "npc": "npc_empire_engineer",
-      "at": [
-        -1,
-        3
-      ]
-    },
-    {
-      "npc": "npc_empire_archer",
-      "at": [
-        2,
-        -2
-      ]
-    },
-    {
-      "npc": "npc_empire_archer",
-      "at": [
-        2,
-        -3
-      ]
-    },
-    {
-      "npc": "npc_empire_archer",
-      "at": [
-        3,
-        -4
-      ]
-    },
-    {
-      "npc": "npc_empire_archer",
-      "at": [
-        4,
-        -4
-      ]
-    },
-    {
-      "npc": "npc_empire_archer",
-      "at": [
-        4,
-        -3
       ]
     }
   ],
@@ -234,15 +161,12 @@
       100
     ],
     "npcs": [
-      "npc_empire_red_mage",
-      "npc_empire_elephant_caravan",
       "npc_empire_red_mage"
     ]
   },
   "reputation": {
     "unit": "percent",
     "start": 50,
-    "start_same_race": 70,
     "hostile": 40,
     "enter": 70,
     "ally_all": 90,
@@ -272,5 +196,25 @@
       "horizontal": "assets/Sprites/Buildings/Shared/Walls (neutral, 2x1 horizontal)/Walls (neutral, 2x1 horizontal) - base [BWN1].png",
       "vertical": "assets/Sprites/Buildings/Shared/Walls (neutral, 1x2 vertical)/Walls (neutral, 1x2 vertical) - base [BWN2].png"
     }
+  },
+  "raid": {
+    "den_radius": 50,
+    "cooldown_turns": 30,
+    "wait_turns": 25,
+    "max_turns": 150,
+    "respawn_turns": 50,
+    "max_party": 6,
+    "reward": 10,
+    "ally_price": 10,
+    "ally_units": 3,
+    "ally_radius": 150,
+    "party_roles": [
+      "quest_giver",
+      "storyteller",
+      "smith",
+      "wizard",
+      "engineer",
+      "wanderer"
+    ]
   }
 }

@@ -2,7 +2,7 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_minotaurs_dragon",
   "name": "Fire Dragon",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_minotaurs",
   "role": "dragon",
   "home": "bld_minotaurs_centre",
@@ -22,13 +22,14 @@
     "params": {
       "alert": 4,
       "leash": 3,
-      "talk": 2
+      "talk": 2,
+      "wall_leash": 3
     },
     "rules": [
       {
         "id": "leash",
         "when": {
-          "cond": "far_from_home"
+          "cond": "far_from_wall"
         },
         "goal": {
           "do": "return"

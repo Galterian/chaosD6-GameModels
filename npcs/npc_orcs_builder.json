@@ -2,11 +2,11 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_orcs_builder",
   "name": "Builder",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_orcs",
   "role": "builder",
   "home": "bld_orcs_workshop",
-  "persona": "A builder with a cart of stones and opinions about walls; works for whoever pays.",
+  "persona": "A builder with a cart of stones and opinions about walls; works for whoever pays. Mends every broken wall and building of the village between jobs.",
   "lines": {
     "greet": [
       "Walls don't build themselves, friend.",
@@ -25,6 +25,14 @@
       "ask": "What can you build?",
       "say": [
         "A watchtower, a Shaman's Hut, a Goblin Tower if you have the patience — and barricades, always barricades."
+      ]
+    },
+    {
+      "id": "mending",
+      "ask": "What do you do here?",
+      "say": [
+        "When raiders break a wall or a building, I put it back — three good blows of work and it stands again.",
+        "I mend what raiders break here — and for the right price I build for you out there, too."
       ]
     }
   ],
@@ -222,5 +230,8 @@
         ]
       }
     }
+  },
+  "repairs": {
+    "rounds": 3
   }
 }

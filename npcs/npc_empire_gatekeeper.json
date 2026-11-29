@@ -2,11 +2,11 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_empire_gatekeeper",
   "name": "Gate Sergeant",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "race": "race_empire",
   "role": "guard",
   "home": "bld_empire_barracks",
-  "persona": "A halberdier sworn to the palisade gate; nobody the village does not trust walks past him.",
+  "persona": "A halberdier sworn to the palisade gate; nobody the village does not trust walks past him. It prepares the village's raids on the dens near by and on villages at war, and asks the nearest hero to join; it never leaves the walls.",
   "lines": {
     "warn": [
       "Gate's closed to strangers. Earn your welcome first.",
@@ -15,6 +15,10 @@
     "greet": [
       "You're known here. In you go.",
       "Mind your boots, the street's fresh-swept."
+    ],
+    "raid": [
+      "We march on {target}. Will you come with us, {hero}?",
+      "The war horn sounds — {target} must fall. Walk with us!"
     ]
   },
   "talk": [

@@ -2,7 +2,7 @@
   "schema": "chaosd6.agenda-lib/1",
   "id": "agenda_std",
   "name": "Standard agendas",
-  "description": "Named JsonLogic conditions ({\"cond\": id}) and the role agendas villagers, wanderers and monsters extend. An agenda is an ordered rule list: the first rule whose `when` holds gives the unit its goal for this action.",
+  "description": "Named JsonLogic conditions ({\"cond\": id}) and the role agendas villagers, wanderers and monsters extend. An agenda is an ordered rule list: the first rule whose `when` holds gives the unit its goal for this action. 2026-11-29: every village unit fights an enemy near; quest_guard (quest giver + guard), storyteller_healer; the gate unit / dragon leash from the wall (far_from_wall). 2026-11-29 (R6): condition `raiding` (ctx.raid: I march in my village's raid party) and rule `raid` → goal raid right after the fight in villager (smith, wizard, engineer), quest_guard (the leader), storyteller_healer and wanderer — they fight first, then march.",
   "conditions": {
     "hurt": {
       "<=": [
@@ -315,6 +315,31 @@
           "var": "me.friends_near"
         }
       ]
+    },
+    "far_from_wall": {
+      ">": [
+        {
+          "var": "me.dist_wall"
+        },
+        {
+          "var": "params.wall_leash"
+        }
+      ]
+    },
+    "village_broken": {
+      ">": [
+        {
+          "var": "village.broken"
+        },
+        0
+      ]
+    },
+    "raiding": {
+      "!!": [
+        {
+          "var": "raid"
+        }
+      ]
     }
   },
   "agendas": {
@@ -327,61 +352,22 @@
       },
       "rules": [
         {
-          "id": "war_flee",
+          "id": "fight",
           "when": {
-            "and": [
-              {
-                "cond": "foe_at_war"
-              },
-              {
-                "cond": "foe_near"
-              }
-            ]
-          },
-          "goal": {
-            "do": "flee",
-            "from": "foe"
-          }
-        },
-        {
-          "id": "flee_hurt",
-          "when": {
-            "and": [
-              {
-                "cond": "hurt"
-              },
-              {
-                "cond": "foe_near"
-              }
-            ]
-          },
-          "goal": {
-            "do": "flee",
-            "from": "foe"
-          }
-        },
-        {
-          "id": "fight_back",
-          "when": {
-            "and": [
-              {
-                "cond": "foe_adjacent"
-              },
-              {
-                "or": [
-                  {
-                    "cond": "alarm"
-                  },
-                  {
-                    "cond": "stranger_hostile"
-                  }
-                ]
-              }
-            ]
+            "cond": "foe_near"
           },
           "goal": {
             "do": "attack",
             "target": "foe"
+          }
+        },
+        {
+          "id": "raid",
+          "when": {
+            "cond": "raiding"
+          },
+          "goal": {
+            "do": "raid"
           }
         },
         {
@@ -466,16 +452,9 @@
           }
         },
         {
-          "id": "raider",
+          "id": "fight",
           "when": {
-            "and": [
-              {
-                "cond": "foe_near"
-              },
-              {
-                "cond": "stranger_hostile"
-              }
-            ]
+            "cond": "foe_near"
           },
           "goal": {
             "do": "attack",
@@ -522,37 +501,13 @@
       },
       "rules": [
         {
-          "id": "war_flee",
+          "id": "fight",
           "when": {
-            "and": [
-              {
-                "cond": "foe_at_war"
-              },
-              {
-                "cond": "foe_near"
-              }
-            ]
+            "cond": "foe_near"
           },
           "goal": {
-            "do": "flee",
-            "from": "foe"
-          }
-        },
-        {
-          "id": "flee_hurt",
-          "when": {
-            "and": [
-              {
-                "cond": "hurt"
-              },
-              {
-                "cond": "foe_near"
-              }
-            ]
-          },
-          "goal": {
-            "do": "flee",
-            "from": "foe"
+            "do": "attack",
+            "target": "foe"
           }
         },
         {
@@ -659,37 +614,13 @@
       },
       "rules": [
         {
-          "id": "war_flee",
+          "id": "fight",
           "when": {
-            "and": [
-              {
-                "cond": "foe_at_war"
-              },
-              {
-                "cond": "foe_near"
-              }
-            ]
+            "cond": "foe_near"
           },
           "goal": {
-            "do": "flee",
-            "from": "foe"
-          }
-        },
-        {
-          "id": "flee_hurt",
-          "when": {
-            "and": [
-              {
-                "cond": "hurt"
-              },
-              {
-                "cond": "foe_near"
-              }
-            ]
-          },
-          "goal": {
-            "do": "flee",
-            "from": "foe"
+            "do": "attack",
+            "target": "foe"
           }
         },
         {
@@ -771,13 +702,22 @@
       },
       "rules": [
         {
-          "id": "flee",
+          "id": "fight",
           "when": {
             "cond": "foe_near"
           },
           "goal": {
-            "do": "flee",
-            "from": "foe"
+            "do": "attack",
+            "target": "foe"
+          }
+        },
+        {
+          "id": "mend",
+          "when": {
+            "cond": "village_broken"
+          },
+          "goal": {
+            "do": "repair"
           }
         },
         {
@@ -817,40 +757,6 @@
       },
       "rules": [
         {
-          "id": "war_flee",
-          "when": {
-            "and": [
-              {
-                "cond": "foe_at_war"
-              },
-              {
-                "cond": "foe_near"
-              }
-            ]
-          },
-          "goal": {
-            "do": "flee",
-            "from": "foe"
-          }
-        },
-        {
-          "id": "flee_hurt",
-          "when": {
-            "and": [
-              {
-                "cond": "hurt"
-              },
-              {
-                "cond": "foe_adjacent"
-              }
-            ]
-          },
-          "goal": {
-            "do": "flee",
-            "from": "foe"
-          }
-        },
-        {
           "id": "heal",
           "when": {
             "cond": "friend_hurt"
@@ -858,6 +764,16 @@
           "goal": {
             "do": "heal",
             "target": "friend"
+          }
+        },
+        {
+          "id": "fight",
+          "when": {
+            "cond": "foe_near"
+          },
+          "goal": {
+            "do": "attack",
+            "target": "foe"
           }
         },
         {
@@ -943,6 +859,15 @@
           "goal": {
             "do": "attack",
             "target": "foe"
+          }
+        },
+        {
+          "id": "raid",
+          "when": {
+            "cond": "raiding"
+          },
+          "goal": {
+            "do": "raid"
           }
         },
         {
@@ -1232,9 +1157,19 @@
       "params": {
         "alert": 8,
         "leash": 3,
-        "talk": 2
+        "talk": 2,
+        "wall_leash": 3
       },
       "rules": [
+        {
+          "id": "wall_leash",
+          "when": {
+            "cond": "far_from_wall"
+          },
+          "goal": {
+            "do": "return"
+          }
+        },
         {
           "id": "war",
           "when": {
@@ -1270,16 +1205,9 @@
           }
         },
         {
-          "id": "raider",
+          "id": "fight",
           "when": {
-            "and": [
-              {
-                "cond": "foe_near"
-              },
-              {
-                "cond": "stranger_hostile"
-              }
-            ]
+            "cond": "foe_near"
           },
           "goal": {
             "do": "attack",
@@ -1387,16 +1315,9 @@
           }
         },
         {
-          "id": "raider",
+          "id": "fight",
           "when": {
-            "and": [
-              {
-                "cond": "foe_near"
-              },
-              {
-                "cond": "stranger_hostile"
-              }
-            ]
+            "cond": "foe_near"
           },
           "goal": {
             "do": "attack",
@@ -1422,13 +1343,13 @@
       },
       "rules": [
         {
-          "id": "flee",
+          "id": "fight",
           "when": {
             "cond": "foe_near"
           },
           "goal": {
-            "do": "flee",
-            "from": "foe"
+            "do": "attack",
+            "target": "foe"
           }
         },
         {
@@ -1494,16 +1415,9 @@
           }
         },
         {
-          "id": "raider",
+          "id": "fight",
           "when": {
-            "and": [
-              {
-                "cond": "foe_near"
-              },
-              {
-                "cond": "stranger_hostile"
-              }
-            ]
+            "cond": "foe_near"
           },
           "goal": {
             "do": "attack",
@@ -1539,37 +1453,13 @@
       },
       "rules": [
         {
-          "id": "war_flee",
+          "id": "fight",
           "when": {
-            "and": [
-              {
-                "cond": "foe_at_war"
-              },
-              {
-                "cond": "foe_near"
-              }
-            ]
+            "cond": "foe_near"
           },
           "goal": {
-            "do": "flee",
-            "from": "foe"
-          }
-        },
-        {
-          "id": "flee_hurt",
-          "when": {
-            "and": [
-              {
-                "cond": "hurt"
-              },
-              {
-                "cond": "foe_near"
-              }
-            ]
-          },
-          "goal": {
-            "do": "flee",
-            "from": "foe"
+            "do": "attack",
+            "target": "foe"
           }
         },
         {
@@ -1590,6 +1480,241 @@
             "do": "talk",
             "say": "greet",
             "target": "stranger"
+          }
+        },
+        {
+          "id": "go_home",
+          "when": {
+            "cond": "far_from_home"
+          },
+          "goal": {
+            "do": "return"
+          }
+        },
+        {
+          "id": "idle",
+          "when": true,
+          "goal": {
+            "do": "wander",
+            "radius": 1
+          }
+        }
+      ]
+    },
+    "quest_guard": {
+      "params": {
+        "alert": 5,
+        "leash": 3,
+        "talk": 2,
+        "beckon": 12
+      },
+      "rules": [
+        {
+          "id": "fight",
+          "when": {
+            "cond": "foe_near"
+          },
+          "goal": {
+            "do": "attack",
+            "target": "foe"
+          }
+        },
+        {
+          "id": "alarm",
+          "when": {
+            "and": [
+              {
+                "cond": "alarm"
+              },
+              {
+                "cond": "foe_seen"
+              }
+            ]
+          },
+          "goal": {
+            "do": "attack",
+            "target": "foe"
+          }
+        },
+        {
+          "id": "raid",
+          "when": {
+            "cond": "raiding"
+          },
+          "goal": {
+            "do": "raid"
+          }
+        },
+        {
+          "id": "reward",
+          "when": {
+            "and": [
+              {
+                "cond": "stranger_close"
+              },
+              {
+                "cond": "quest_ready"
+              }
+            ]
+          },
+          "goal": {
+            "do": "talk",
+            "say": "thanks",
+            "target": "stranger",
+            "complete": true
+          }
+        },
+        {
+          "id": "ask",
+          "when": {
+            "and": [
+              {
+                "cond": "stranger_close"
+              },
+              {
+                "cond": "quest_open"
+              },
+              {
+                "!": {
+                  "cond": "stranger_hostile"
+                }
+              }
+            ]
+          },
+          "goal": {
+            "do": "talk",
+            "say": "quest",
+            "target": "stranger"
+          }
+        },
+        {
+          "id": "beckon",
+          "when": {
+            "and": [
+              {
+                "cond": "stranger_seen"
+              },
+              {
+                "cond": "quest_open"
+              },
+              {
+                "<=": [
+                  {
+                    "var": "stranger.dist"
+                  },
+                  {
+                    "var": "params.beckon"
+                  }
+                ]
+              },
+              {
+                "!": {
+                  "cond": "stranger_hostile"
+                }
+              }
+            ]
+          },
+          "goal": {
+            "do": "approach",
+            "target": "stranger",
+            "stop": 2
+          }
+        },
+        {
+          "id": "walk",
+          "when": true,
+          "goal": {
+            "do": "post",
+            "at": "wall"
+          }
+        }
+      ]
+    },
+    "storyteller_healer": {
+      "params": {
+        "alert": 3,
+        "leash": 3,
+        "talk": 2,
+        "beckon": 12
+      },
+      "rules": [
+        {
+          "id": "heal",
+          "when": {
+            "cond": "friend_hurt"
+          },
+          "goal": {
+            "do": "heal",
+            "target": "friend"
+          }
+        },
+        {
+          "id": "fight",
+          "when": {
+            "cond": "foe_near"
+          },
+          "goal": {
+            "do": "attack",
+            "target": "foe"
+          }
+        },
+        {
+          "id": "raid",
+          "when": {
+            "cond": "raiding"
+          },
+          "goal": {
+            "do": "raid"
+          }
+        },
+        {
+          "id": "tell",
+          "when": {
+            "and": [
+              {
+                "cond": "stranger_close"
+              },
+              {
+                "!": {
+                  "cond": "stranger_hostile"
+                }
+              }
+            ]
+          },
+          "goal": {
+            "do": "talk",
+            "say": "lore",
+            "target": "stranger"
+          }
+        },
+        {
+          "id": "meet",
+          "when": {
+            "and": [
+              {
+                "cond": "stranger_seen"
+              },
+              {
+                "<=": [
+                  {
+                    "var": "stranger.dist"
+                  },
+                  {
+                    "var": "params.beckon"
+                  }
+                ]
+              },
+              {
+                "!": {
+                  "cond": "stranger_hostile"
+                }
+              }
+            ]
+          },
+          "goal": {
+            "do": "approach",
+            "target": "stranger",
+            "stop": 2
           }
         },
         {

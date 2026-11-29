@@ -2,7 +2,7 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_plaguelords_diplomat",
   "name": "Envoy",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_plaguelords",
   "role": "diplomat",
   "home": "bld_plaguelords_ministry",
@@ -83,9 +83,7 @@
       }
     ]
   },
-  "quests": [
-    "quest_plaguelords_spy"
-  ],
+  "quests": [],
   "unit": {
     "stats": {
       "vitality": 10,

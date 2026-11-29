@@ -2,7 +2,7 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_ssrathi_diplomat",
   "name": "Naga Envoy",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_ssrathi",
   "role": "diplomat",
   "home": "bld_ssrathi_ministry",
@@ -83,9 +83,7 @@
       }
     ]
   },
-  "quests": [
-    "quest_ssrathi_spy"
-  ],
+  "quests": [],
   "unit": {
     "stats": {
       "vitality": 10,

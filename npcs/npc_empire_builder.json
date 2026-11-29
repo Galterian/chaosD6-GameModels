@@ -2,11 +2,11 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_empire_builder",
   "name": "Builder",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "race": "race_empire",
   "role": "builder",
   "home": "bld_empire_barn",
-  "persona": "A mason with a cart of stones and opinions about walls.",
+  "persona": "A mason with a cart of stones and opinions about walls. Mends every broken wall and building of the village between jobs.",
   "lines": {
     "greet": [
       "Walls don't build themselves, friend.",
@@ -224,6 +224,17 @@
         "Watchtowers, granaries, a library if you have the patience — and barricades, always barricades.",
         "Give me stone and a free hex next to you and I will raise it."
       ]
+    },
+    {
+      "id": "mending",
+      "ask": "What do you do here?",
+      "say": [
+        "When raiders break a wall or a building, I put it back — three good blows of work and it stands again.",
+        "I mend what raiders break here — and for the right price I build for you out there, too."
+      ]
     }
-  ]
+  ],
+  "repairs": {
+    "rounds": 3
+  }
 }

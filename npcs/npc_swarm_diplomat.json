@@ -2,7 +2,7 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_swarm_diplomat",
   "name": "Envoy",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_swarm",
   "role": "diplomat",
   "home": "bld_swarm_ministry",
@@ -83,9 +83,7 @@
       }
     ]
   },
-  "quests": [
-    "quest_swarm_spy"
-  ],
+  "quests": [],
   "unit": {
     "stats": {
       "vitality": 10,

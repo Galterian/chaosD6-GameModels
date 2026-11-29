@@ -23,7 +23,7 @@ buildings[], npcs[], card: { name, tags, resources } }` — a village is named p
 - `alignment_pct` (0..100, percent of good): High Elves 100 · Wood Elves 95 · Fey 85 · Knights 80 · Dwarves 75 ·
   Empire 70 · Barbarians 60 · Orcs 55 · Minotaurs 45 · Ssrathi 40 · Dark Dwarves 35 · Dark Elves 30 · Swarm 20 ·
   Daemons 15 · Plaguelords 5 · Undead 0. Two villages start at `100 − 2 × |gap|` with each other; under 40 they are
-  at **war** (their people fight where they meet; the fighters walk out). Every NPC carries its race's alignment; a
+  at **war** (their people fight where they meet; the siege engines roll out). Every NPC carries its race's alignment; a
   hero starts at its character race's (50 for none) and moves ±5 with its deeds (helping an NPC: a quest, an envoy
   led, a wanderer walked home +5; attacking a villager who meant no harm −5). Monsters have none. A wanderer more
   than 30 apart from a hero is hostile to it. `alignment` (good / neutral / evil) picks the wall sprites.
@@ -42,8 +42,8 @@ card: { resources: { sprites: { base, construction?, info } } } }`
 - `produces`: one unit of that NPC every `every_turns` turns while the village is below its cap (20 at most). The
   races of 2026-11-25 produce nobody: every resident who falls comes back instead (see Village).
 - A building **brings back** the residents whose `home` it is: one who dies (or a diplomat who stays abroad as an
-  envoy) is reborn there 20 turns later (a `fighter` 50), while the building stands; both builders come back from the
-  centre.
+  envoy) is reborn there 20 turns later (an outpost's `fighter` 50), while the building stands; the builder comes back
+  from the centre.
 
 ## NPC
 
@@ -60,9 +60,12 @@ innate_effect }, card: { name, tags, resources: { wbc3_*, sprites: { idle, walk,
   `sabotage` quest pays for a spy mission instead: −5 % between the two, the hero +5 % with the diplomat's village;
   needs a `home`, its Ministry), `fighter` (the village host: falls on the people of villages at war with its own; walks
   out only while its village is at war; back 50 turns after it falls).
-- `repairs: { rounds 1..6 }` (a `builder` without `builds` — the **mason**, who never leaves): `rounds` actions in a
-  row of Empty Posture next to a broken building or wall hex of its village put it back (`vfix:` / the wall piece).
-  A village has at most two builders: the one for hire and the mason.
+- `roles` (optional, 2026-11-29): `[secondary…]` — roles the NPC absorbed besides its primary `role` (other ROLES,
+  not `siege` / `wanderer`, none twice). It keeps the abilities of all of them: talk topics, heal, the diplomat's
+  escort / spy, … (the 11-unit village: quest giver + `guard`, storyteller + `healer`, trader + `diplomat`).
+- `repairs: { rounds 1..6 }` (a `builder`): `rounds` actions in a row of Empty Posture next to a broken building or
+  wall hex of its village put it back (`vfix:` / the wall piece). Since 2026-11-29 the builder for hire also repairs
+  (builder + mason merged: `builds` and `repairs` together). A village has at most two builders.
 - `talk` (optional): `[ { id, ask, say[] } ]` — the NPC's own questions in its card, next to the ones its role gives
   (who are you · a storyteller's news, dangers and villages · a guard's gate and roads · a wizard reading your cards ·
   a smith's arms · a mercenary's hire · a trader's wares · its quests / barters · your standing · farewell). `say` is
@@ -108,16 +111,21 @@ The context a `when` reads (missing → null):
 | `friend` | nearest friendly unit: `id, dist, life, life_max` |
 | `stranger` | nearest human hero not of my side: `id, dist, dist_village, rep, quests_open, quests_ready` |
 | `leader` | the hero a follower follows: `id, dist` |
-| `village` | `id, name, radius, cap, units, alarm, rep: { hostile, enter, ally_all }` |
+| `village` | `id, name, radius, cap, units, alarm, broken (1: a builder that repairs has something to mend), rep: { hostile, enter, ally_all }` |
+| `raid` | only while I am in my village's raid party and it gathers or marches (2026-11-29): `dist` (to the target), `lead` (1: I lead), `phase` (`gather` / `march`), `kind` (`den` / `village`), `to: { q, r }`, `leader: { id, q, r, dist }`, `muster: { q, r }` (2 hexes beyond the gate guard's post) (condition `raiding`) |
 | `turn`, `params` | the turn, the agenda params |
 
 Goals (`goal.do`): `flee`, `attack`, `cast`, `defend`, `approach`, `talk` (`say`: greet / quest / thanks / lore /
 warn; `complete: true` hands out a ready quest), `return`, `patrol`, `wander`, `roam` (`min`, `max`), `build`
 (`ring`; inside a walled village: tend the wall), `heal`, `follow`, `post` (`at`: `gate` / `gate_inner` / `home` — go
 there and hold it; `wall` — walk the ring just inside the wall), `repair` (the mason: the nearest broken building /
-wall hex of its village), `idle`. Library agendas of 2026-11-25: `wall_guard`, `mason`, `fighter`, `diplomat`;
-condition `foe_at_war` (the guards fight it, the civilians run from it). A quest giver or storyteller inside a walled village meets a stranger outside at the gate's
-inner hex.
+wall hex of its village), `raid` (with the village's raid: wait at the muster outside the gate while it gathers, then march — the leader walks onto a den, the others close in), `idle`. Library agendas of 2026-11-25: `wall_guard`, `mason`, `fighter`, `diplomat`;
+condition `foe_at_war`. 2026-11-29: every village agenda fights an enemy near (`fight`: `foe_near` → attack, each
+with its own `alert`); nobody runs from a foe at war; `quest_guard` (quest giver + guard: walks the wall inside),
+`storyteller_healer`; `me.dist_wall` (hexes past the wall ring) with condition `far_from_wall` (`params.wall_leash`,
+3 for the gate unit and the dragon: they never go farther from the wall); `village_broken`. A quest giver or storyteller inside a walled village meets a stranger outside at the gate's
+inner hex. The village agendas (`villager`, `storyteller_healer`, `wanderer`, `quest_guard`) have the rule `raid`
+(`raiding` → `raid`) right after `fight` (`quest_guard`: after `alarm`).
 
 ## Quest
 
@@ -137,29 +145,50 @@ inner hex.
 
 `{ schema, id, version, race, size?, team: "{name} Village", radius, clear_radius, cap, layout: [ { building, at: [dq, dr] } ],
 residents: [ { npc, at, post? } ], wanderers: { ring: [50, 100], npcs[] }, reputation: { unit: "percent", start,
-start_same_race, hostile, enter, ally_all, building_broken, villager_attacked, trespass, threat_radius }, quests[], wall? }`
+hostile, enter, ally_all, building_broken, villager_attacked, trespass, threat_radius }, quests[], wall?, raid? }`
 
 - `wall: { radius, gate: [dq, dr], name, text, sprites: { joint, horizontal, vertical } }` — an unpassable ring of
   `radius` (between `radius` and `clear_radius`) around the centre; the one gap is `gate`, a corner hex of the ring
   (on an axis: `[0, R]`, `[R, 0]`, `[R, -R]`, …). Corners draw `joint`, the two flat sides `horizontal`, the rest
   `vertical`. A walled village has exactly one resident with `post: "gate"`, standing right outside the gate
   (`gate × (R+1)/R`); give it the `gate_guard` agenda: it steps onto the gate to bar a stranger the village does not
-  welcome yet and steps back for a welcome one. A resident with `post: "outside"` (the quest givers, the storyteller)
+  welcome yet and steps back for a welcome one. A resident with `post: "outside"` (the storyteller)
   waits between the wall and the cleared edge, never next to the gate, so a stranger gets quests and news there.
-  `post: "centre"` (a dragon only) stands next to the centre building (distance 1) and guards it. `post: "wall"` (a
-  wall guard) starts on the ring just inside the wall (distance `radius − 1`) and walks it.
-- A full village (2026-11-25) holds 20: its dragon, one of each type (quest giver, storyteller, trader, smith, wizard,
-  mercenary, healer, engineer, diplomat), the builder for hire and the mason, the gate guard, two wall guards and five
-  fighters; the Ministry of Foreign Affairs in its layout. A generated NPC placed into a full village takes a
-  fighter's place.
+  `post: "centre"` (a dragon only) stands next to the centre building (distance 1) and guards it. `post: "wall"` (the quest
+  giver + guard) starts on the ring just inside the wall (distance `radius − 1`) and walks it.
+- A full village (2026-11-29) has 11 units, roles merged, in this slot order: 1 the gate unit, 2 the dragon, 3 quest
+  giver + guard (`post: "wall"`), 4 storyteller + healer, 5 trader + diplomat, 6 the builder (for hire + repairs),
+  7 engineer, 8 wizard, 9 smith, 10 mercenary, 11 the wanderer (`wanderers.npcs`); no fighters — everyone fights. The
+  cap stays 20 (the fallen are reborn); the Ministry of Foreign Affairs in its layout. Layout 2's siege engines walk
+  out only for a war party or while the village is attacked.
+- `raid` (full villages only, 2026-11-29; game/village-raid.mjs): `{ den_radius: 50, cooldown_turns: 30, wait_turns: 25,
+  max_turns: 150, respawn_turns: 50, max_party: 6, reward: 10, ally_price: 10, ally_units: 3, ally_radius: 150,
+  party_roles: [quest_giver, storyteller, smith, wizard, engineer, wanderer] }` (integers; `party_roles` NPC roles, no
+  `siege` / `dragon` / `fighter`, at least `max_party` of them). The GateKeeper prepares a raid when (a) a known den not
+  broken lies within `den_radius` (or a found village is at war with it), (b) the village is at full strength (every
+  resident slot alive; at its cap if it produces), (c) `cooldown_turns` passed since the last raid ended — one at a time.
+  It asks the nearest hero (talk topic "Join the raid on <target>?", a HUD notice); the party (quest giver + guard
+  leads; a rescued wanderer too) marches when a hero joins or after `wait_turns`. Success: the den broken, or the enemy
+  village's GateKeeper killed — each joined hero alive gets +`reward` %. A raider who falls is ready again
+  `respawn_turns` later. The trader + diplomat may call a village at peace within `ally_radius` of the target: it sends up
+  to `ally_units` of its people, the two villages pay `ally_price` % of their relation. The GateKeeper never leaves.
+  World edits: `vrd:` / `vrde:` (the raid, its end), `vrj:` (a hero joined), `vraid:` (+10), `vally:` (the allies'
+  price), `dgone:` / `dden:` (a den guardian fallen / the den broken). An NPC's `lines.raid` (the GateKeeper's,
+  `{target}` / `{hero}`) is said when a hero joins.
+- Dens (2026-11-29, game/js/dens.js): a map dungeon named den / lair / hive / nest / burrow / warren has 2–3 guardian
+  monsters (from the seed + hex, home = the den) instead of a lurker; it is broken for good when every guardian fell and
+  a raider stood on it for one action. Towers (layout 2): 4 HP from world edits (`vtwr:` hits since the last rebuild);
+  once a turn each standing tower throws a stone (1 damage) at the nearest enemy of its village within 4; an Attack from
+  next to it or a siege shot takes 1 HP; a hero's first hit on a tower costs `building_broken`.
 
 - `size: "outpost"` (was `"hamlet"` until 2026-11-28): a smaller village (no wall, a few buildings and people). The map picks a full template for a cell
   as always, then turns 40 % of the cells away from the spawn into the outpost of the same race (`OUTPOST_RATE`).
   A race needs a full village before it may have an outpost. Layout 2 (new dimensions, js/villages.js villageTemplate) halves every template on the fly: wall radius, building and resident distances, wanderer ring, threat radius; it adds 4 wall towers (N/E/S/W, `bld_<race>_tower`) and the siege engines of the race (`role: "siege"`) posted inside (`post: "siege"`).
 - Offsets are axial hex offsets from the centre. The map (chaosD6 `game/js/villages.js`) puts one village per 200×200
   hex cell, ≥ 100 hexes from any other, and one near every spawn; its race is a hash pick among the templates.
-- Relationship, in percent (0..100): a hero starts at `start` (50), or `start_same_race` (70) when its character art
-  (picture, sounds) is of the village's race (the race's `wbc3_race`). Each quest done adds its `reputation` reward
+- Relationship, in percent (0..100): a hero starts at 65 − |the hero's alignment (live) − the village race's
+  `alignment_pct`| / 2, rounded half up (2026-11-29 #2: the same goodness 65, a gap of 50 → 40, 100 → 15; neither
+  `start` nor `start_same_race` is read). Each raid of the village the hero joined and survived to its success adds `raid.reward` (+10). Each quest done adds its `reputation` reward
   (+5); hurting a villager (`villager_attacked`, −5, once per villager — a kill of the same one adds nothing), breaking
   one of its buildings (`building_broken`, −5) and each walk inside the wall below `enter` (`trespass`, −5) lower it.
   Under `hostile` (40) the village attacks the hero within `threat_radius` of its centre (a wanderer also within 6 of

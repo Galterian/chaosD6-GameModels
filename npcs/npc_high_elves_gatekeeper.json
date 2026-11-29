@@ -2,11 +2,11 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_high_elves_gatekeeper",
   "name": "Gatekeeper",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "race": "race_high_elves",
   "role": "guard",
   "home": "bld_high_elves_white_tower",
-  "persona": "The Moonguard who holds the one gate in the moonwall; strangers wait outside until the village trusts them.",
+  "persona": "The Moonguard who holds the one gate in the moonwall; strangers wait outside until the village trusts them. It prepares the village's raids on the dens near by and on villages at war, and asks the nearest hero to join; it never leaves the walls.",
   "lines": {
     "warn": [
       "The gate stays shut to strangers. Win the village's trust first.",
@@ -15,6 +15,10 @@
     "greet": [
       "Starlight on your path, friend. Go in.",
       "The village knows you. Enter."
+    ],
+    "raid": [
+      "We march on {target}. Will you come with us, {hero}?",
+      "The war horn sounds — {target} must fall. Walk with us!"
     ]
   },
   "talk": [

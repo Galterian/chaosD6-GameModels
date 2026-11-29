@@ -2,11 +2,11 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_minotaurs_gatekeeper",
   "name": "Gate Bull",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_minotaurs",
   "role": "guard",
   "home": "bld_minotaurs_tower",
-  "persona": "Sworn to the gate; nobody the village does not trust walks past.",
+  "persona": "Sworn to the gate; nobody the village does not trust walks past. It prepares the village's raids on the dens near by and on villages at war, and asks the nearest hero to join; it never leaves the walls.",
   "lines": {
     "warn": [
       "Gate's closed to strangers. Earn your welcome first.",
@@ -14,6 +14,10 @@
     ],
     "greet": [
       "You're known here. In you go."
+    ],
+    "raid": [
+      "We march on {target}. Will you come with us, {hero}?",
+      "The war horn sounds — {target} must fall. Walk with us!"
     ]
   },
   "talk": [

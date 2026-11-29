@@ -2,11 +2,11 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_high_elves_builder",
   "name": "Wisp Builder",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "race": "race_high_elves",
   "role": "builder",
   "home": "bld_high_elves_dragon_shrine",
-  "persona": "A busy little wisp that weaves stone walls out of moonlight.",
+  "persona": "A busy little wisp that weaves stone walls out of moonlight. Mends every broken wall and building of the village between jobs.",
   "lines": {
     "greet": [
       "Mind the wall! It is still wet with moonlight.",
@@ -210,6 +210,17 @@
         "Spires, houses of healing, dragonstones — and a wall when you need one.",
         "Stand where you want it, and I will sing the stones into place beside you."
       ]
+    },
+    {
+      "id": "mending",
+      "ask": "What do you do here?",
+      "say": [
+        "When raiders break a wall or a building, I put it back — three good blows of work and it stands again.",
+        "I mend what raiders break here — and for the right price I build for you out there, too."
+      ]
     }
-  ]
+  ],
+  "repairs": {
+    "rounds": 3
+  }
 }

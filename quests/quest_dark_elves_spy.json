@@ -2,9 +2,9 @@
   "schema": "chaosd6.quest/1",
   "id": "quest_dark_elves_spy",
   "name": "Whispers and Sabotage",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_dark_elves",
-  "giver": "npc_dark_elves_diplomat",
+  "giver": "npc_dark_elves_trader",
   "need_text": "one skill card from your archive",
   "need": {
     "some": [

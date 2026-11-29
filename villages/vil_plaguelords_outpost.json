@@ -1,7 +1,7 @@
 {
   "schema": "chaosd6.village/1",
   "id": "vil_plaguelords_outpost",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_plaguelords",
   "size": "outpost",
   "team": "{name} Outpost",
@@ -78,7 +78,6 @@
   "reputation": {
     "unit": "percent",
     "start": 50,
-    "start_same_race": 70,
     "hostile": 40,
     "enter": 70,
     "ally_all": 90,

@@ -2,7 +2,7 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_daemons_diplomat",
   "name": "Quasit Herald",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_daemons",
   "role": "diplomat",
   "home": "bld_daemons_ministry",
@@ -83,9 +83,7 @@
       }
     ]
   },
-  "quests": [
-    "quest_daemons_spy"
-  ],
+  "quests": [],
   "unit": {
     "stats": {
       "vitality": 10,

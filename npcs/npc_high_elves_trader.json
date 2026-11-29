@@ -2,11 +2,11 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_high_elves_trader",
   "name": "Barterer",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "race": "race_high_elves",
   "role": "trader",
   "home": "bld_high_elves_merchant",
-  "persona": "A silver-tongued elf who trades in curiosities; prefers a good story to a good price, but takes both.",
+  "persona": "A silver-tongued elf who trades in curiosities; prefers a good story to a good price, but takes both. Speaks for the village to the other peoples too: walk them to another village and they stay there as its envoy.",
   "lines": {
     "greet": [
       "Curiosities, wonders, trinkets! Something for something, always.",
@@ -29,6 +29,14 @@
       "say": [
         "The humans of the Empire build palisades of wood. Wood! Can you imagine?",
         "Someone saw a unicorn by the lake at dawn. Someone always does."
+      ]
+    },
+    {
+      "id": "envoys",
+      "ask": "What does a diplomat do?",
+      "say": [
+        "I speak for my village to the other peoples. Walk me to one of them and I stay there as our envoy: both villages think better of each other — and of you.",
+        "Villages that think less than forty in a hundred of each other are at war; their fighters fall on each other wherever they meet. Peace is my trade, in the name of the Tree of Gold."
       ]
     }
   ],
@@ -93,7 +101,8 @@
   },
   "quests": [
     "quest_high_elves_trade_creature",
-    "quest_high_elves_trade_skill"
+    "quest_high_elves_trade_skill",
+    "quest_high_elves_spy"
   ],
   "unit": {
     "stats": {
@@ -203,5 +212,8 @@
         ]
       }
     }
-  }
+  },
+  "roles": [
+    "diplomat"
+  ]
 }

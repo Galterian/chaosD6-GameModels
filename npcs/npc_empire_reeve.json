@@ -2,11 +2,11 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_empire_reeve",
   "name": "Reeve",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "race": "race_empire",
   "role": "quest_giver",
   "home": "bld_empire_archway",
-  "persona": "The village headman: blunt, busy, short of good walls.",
+  "persona": "The village headman: blunt, busy, short of good walls. Guards the village too: walks the wall from the inside and fights whoever threatens it.",
   "lines": {
     "greet": [
       "Another wanderer. Well, make yourself useful.",
@@ -35,7 +35,7 @@
     }
   ],
   "agenda": {
-    "uses": "quest_giver",
+    "uses": "quest_guard",
     "params": {},
     "rules": []
   },
@@ -60,7 +60,19 @@
       "effect_turn_life",
       "effect_haste"
     ],
-    "innate_effect": null
+    "innate_effect": null,
+    "classes": [
+      "class_warrior",
+      "class_reaver",
+      "class_barbarian",
+      "class_noble",
+      "class_assassin",
+      "class_guardian",
+      "class_overlord",
+      "class_weapon_master",
+      "class_kensei",
+      "class_paladin"
+    ]
   },
   "card": {
     "name": "Reeve",
@@ -154,5 +166,8 @@
         ]
       }
     }
-  }
+  },
+  "roles": [
+    "guard"
+  ]
 }

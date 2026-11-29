@@ -2,9 +2,9 @@
   "schema": "chaosd6.quest/1",
   "id": "quest_ssrathi_spy",
   "name": "Whispers and Sabotage",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_ssrathi",
-  "giver": "npc_ssrathi_diplomat",
+  "giver": "npc_ssrathi_trader",
   "need_text": "one skill card from your archive",
   "need": {
     "some": [

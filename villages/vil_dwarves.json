@@ -1,7 +1,7 @@
 {
   "schema": "chaosd6.village/1",
   "id": "vil_dwarves",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "race": "race_dwarves",
   "team": "{name} Village",
   "radius": 6,
@@ -95,30 +95,6 @@
   ],
   "residents": [
     {
-      "npc": "npc_dwarves_quest_giver",
-      "at": [
-        -2,
-        -7
-      ],
-      "post": "outside"
-    },
-    {
-      "npc": "npc_dwarves_storyteller",
-      "at": [
-        2,
-        -9
-      ],
-      "post": "outside"
-    },
-    {
-      "npc": "npc_dwarves_diplomat",
-      "at": [
-        -4,
-        -5
-      ],
-      "post": "outside"
-    },
-    {
       "npc": "npc_dwarves_gatekeeper",
       "at": [
         0,
@@ -135,7 +111,7 @@
       "post": "centre"
     },
     {
-      "npc": "npc_dwarves_wall_guard",
+      "npc": "npc_dwarves_quest_giver",
       "at": [
         -7,
         7
@@ -143,12 +119,12 @@
       "post": "wall"
     },
     {
-      "npc": "npc_dwarves_wall_guard",
+      "npc": "npc_dwarves_storyteller",
       "at": [
-        7,
-        0
+        2,
+        -9
       ],
-      "post": "wall"
+      "post": "outside"
     },
     {
       "npc": "npc_dwarves_trader",
@@ -165,17 +141,10 @@
       ]
     },
     {
-      "npc": "npc_dwarves_mason",
+      "npc": "npc_dwarves_engineer",
       "at": [
-        -3,
-        2
-      ]
-    },
-    {
-      "npc": "npc_dwarves_smith",
-      "at": [
-        0,
-        2
+        -4,
+        1
       ]
     },
     {
@@ -186,58 +155,16 @@
       ]
     },
     {
+      "npc": "npc_dwarves_smith",
+      "at": [
+        0,
+        2
+      ]
+    },
+    {
       "npc": "npc_dwarves_mercenary",
       "at": [
         1,
-        -3
-      ]
-    },
-    {
-      "npc": "npc_dwarves_healer",
-      "at": [
-        -2,
-        -1
-      ]
-    },
-    {
-      "npc": "npc_dwarves_engineer",
-      "at": [
-        -4,
-        1
-      ]
-    },
-    {
-      "npc": "npc_dwarves_fighter",
-      "at": [
-        2,
-        -2
-      ]
-    },
-    {
-      "npc": "npc_dwarves_fighter",
-      "at": [
-        2,
-        -3
-      ]
-    },
-    {
-      "npc": "npc_dwarves_fighter",
-      "at": [
-        3,
-        -4
-      ]
-    },
-    {
-      "npc": "npc_dwarves_fighter",
-      "at": [
-        4,
-        -4
-      ]
-    },
-    {
-      "npc": "npc_dwarves_fighter",
-      "at": [
-        4,
         -3
       ]
     }
@@ -248,15 +175,12 @@
       100
     ],
     "npcs": [
-      "npc_dwarves_wanderer",
-      "npc_dwarves_wanderer2",
       "npc_dwarves_wanderer"
     ]
   },
   "reputation": {
     "unit": "percent",
     "start": 50,
-    "start_same_race": 70,
     "hostile": 40,
     "enter": 70,
     "ally_all": 90,
@@ -284,5 +208,25 @@
       "horizontal": "assets/Sprites/Buildings/Shared/Walls (good, 2x1 horizontal)/Walls (good, 2x1 horizontal) - base [BWG1].png",
       "vertical": "assets/Sprites/Buildings/Shared/Walls (good, 1x2 vertical)/Walls (good, 1x2 vertical) - base [BWG2].png"
     }
+  },
+  "raid": {
+    "den_radius": 50,
+    "cooldown_turns": 30,
+    "wait_turns": 25,
+    "max_turns": 150,
+    "respawn_turns": 50,
+    "max_party": 6,
+    "reward": 10,
+    "ally_price": 10,
+    "ally_units": 3,
+    "ally_radius": 150,
+    "party_roles": [
+      "quest_giver",
+      "storyteller",
+      "smith",
+      "wizard",
+      "engineer",
+      "wanderer"
+    ]
   }
 }

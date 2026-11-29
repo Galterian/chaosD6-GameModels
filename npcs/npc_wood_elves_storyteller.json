@@ -2,11 +2,11 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_wood_elves_storyteller",
   "name": "Old Treant",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_wood_elves",
   "role": "storyteller",
   "home": "bld_wood_elves_lore",
-  "persona": "Keeps the old tales of the Wood Elves and loves a listener.",
+  "persona": "Keeps the old tales of the Wood Elves and loves a listener. Tends the wounded of the village as well.",
   "lines": {
     "greet": [
       "Ah, a listener! Sit, sit."
@@ -27,7 +27,7 @@
     }
   ],
   "agenda": {
-    "uses": "storyteller",
+    "uses": "storyteller_healer",
     "params": {},
     "rules": []
   },
@@ -42,6 +42,8 @@
     "life": 5,
     "actions_per_round": 2,
     "deck_effects": [
+      "effect_turn_life",
+      "effect_potion_brew",
       "effect_vision",
       "effect_mind_blast",
       "effect_super_sense",
@@ -149,5 +151,8 @@
         ]
       }
     }
-  }
+  },
+  "roles": [
+    "healer"
+  ]
 }

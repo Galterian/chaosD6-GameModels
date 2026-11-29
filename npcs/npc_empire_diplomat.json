@@ -2,7 +2,7 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_empire_diplomat",
   "name": "Ambassador",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_empire",
   "role": "diplomat",
   "home": "bld_empire_ministry",
@@ -83,9 +83,7 @@
       }
     ]
   },
-  "quests": [
-    "quest_empire_spy"
-  ],
+  "quests": [],
   "unit": {
     "stats": {
       "vitality": 10,

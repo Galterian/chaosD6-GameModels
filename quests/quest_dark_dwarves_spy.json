@@ -2,9 +2,9 @@
   "schema": "chaosd6.quest/1",
   "id": "quest_dark_dwarves_spy",
   "name": "Whispers and Sabotage",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_dark_dwarves",
-  "giver": "npc_dark_dwarves_diplomat",
+  "giver": "npc_dark_dwarves_trader",
   "need_text": "one skill card from your archive",
   "need": {
     "some": [

@@ -2,11 +2,11 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_swarm_quest_giver",
   "name": "Hive Lord",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_swarm",
   "role": "quest_giver",
   "home": "bld_swarm_keep",
-  "persona": "The headman of the village: speaks for the Queen, and always has work for strong hands.",
+  "persona": "The headman of the village: speaks for the Queen, and always has work for strong hands. Guards the village too: walks the wall from the inside and fights whoever threatens it.",
   "lines": {
     "greet": [
       "Welcome to {village}, stranger.",
@@ -34,7 +34,7 @@
     }
   ],
   "agenda": {
-    "uses": "quest_giver",
+    "uses": "quest_guard",
     "params": {},
     "rules": []
   },
@@ -57,7 +57,19 @@
       "effect_harm",
       "effect_fear"
     ],
-    "innate_effect": null
+    "innate_effect": null,
+    "classes": [
+      "class_warrior",
+      "class_reaver",
+      "class_barbarian",
+      "class_noble",
+      "class_assassin",
+      "class_guardian",
+      "class_overlord",
+      "class_weapon_master",
+      "class_kensei",
+      "class_paladin"
+    ]
   },
   "card": {
     "name": "Hive Lord",
@@ -147,5 +159,8 @@
         ]
       }
     }
-  }
+  },
+  "roles": [
+    "guard"
+  ]
 }

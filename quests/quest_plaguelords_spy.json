@@ -2,9 +2,9 @@
   "schema": "chaosd6.quest/1",
   "id": "quest_plaguelords_spy",
   "name": "Whispers and Sabotage",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_plaguelords",
-  "giver": "npc_plaguelords_diplomat",
+  "giver": "npc_plaguelords_trader",
   "need_text": "one skill card from your archive",
   "need": {
     "some": [

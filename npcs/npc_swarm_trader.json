@@ -2,11 +2,11 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_swarm_trader",
   "name": "Scarab Trader",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_swarm",
   "role": "trader",
   "home": "bld_swarm_shop",
-  "persona": "A haggler with a cart full of oddments; barters cards for cards and never says what anything is worth.",
+  "persona": "A haggler with a cart full of oddments; barters cards for cards and never says what anything is worth. Speaks for the village to the other peoples too: walk them to another village and they stay there as its envoy.",
   "lines": {
     "greet": [
       "Everything has a price, friend!",
@@ -29,6 +29,14 @@
       "say": [
         "They say the Swarm pay well for Fear. They say a lot of things.",
         "A merchant swore he saw a dragon over the hills. He also swore his prices were fair."
+      ]
+    },
+    {
+      "id": "envoys",
+      "ask": "What does a diplomat do?",
+      "say": [
+        "I speak for my village to the other peoples. Walk me to one of them and I stay there as our envoy: both villages think better of each other — and of you.",
+        "Villages that think less than forty in a hundred of each other are at war; their fighters fall on each other wherever they meet. Peace is my trade, in the name of the Queen."
       ]
     }
   ],
@@ -93,7 +101,8 @@
   },
   "quests": [
     "quest_swarm_trade_creature",
-    "quest_swarm_trade_skill"
+    "quest_swarm_trade_skill",
+    "quest_swarm_spy"
   ],
   "unit": {
     "stats": {
@@ -184,5 +193,8 @@
         ]
       }
     }
-  }
+  },
+  "roles": [
+    "diplomat"
+  ]
 }

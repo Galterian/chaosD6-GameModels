@@ -2,7 +2,7 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_high_elves_diplomat",
   "name": "Moon Envoy",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_high_elves",
   "role": "diplomat",
   "home": "bld_high_elves_ministry",
@@ -83,9 +83,7 @@
       }
     ]
   },
-  "quests": [
-    "quest_high_elves_spy"
-  ],
+  "quests": [],
   "unit": {
     "stats": {
       "vitality": 10,
