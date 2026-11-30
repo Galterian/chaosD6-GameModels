@@ -54,7 +54,7 @@ innate_effect }, card: { name, tags, resources: { wbc3_*, sprites: { idle, walk,
 - `role`: `quest_giver`, `storyteller` (tells you about the Dimension), `builder`, `healer`, `guard`, `villager`,
   `wanderer` (roams 50–100 hexes from its village centre), `smith`, `wizard`, `mercenary` (follows a hero the village
   welcomes, when asked), `trader` (barters: its quests with `consume: true`), `dragon` (guards the centre building),
-  `engineer` (builds siege engines for a price), `siege` (a siege engine: only ever a follower), `diplomat` (says
+  `engineer` (builds siege engines for a price), `trap_seeker` (see below), `siege` (a siege engine: only ever a follower), `diplomat` (says
   where the other villages are — direction, walking time — and how they stand; a hero may lead it to one: there it
   stays as the envoy, the two villages +5 % with each other and the hero +5 % with both, once per hero and pair; its
   `sabotage` quest pays for a spy mission instead: −5 % between the two, the hero +5 % with the diplomat's village;
@@ -69,7 +69,7 @@ innate_effect }, card: { name, tags, resources: { wbc3_*, sprites: { idle, walk,
 - `talk` (optional): `[ { id, ask, say[] } ]` — the NPC's own questions in its card, next to the ones its role gives
   (who are you · a storyteller's news, dangers and villages · a guard's gate and roads · a wizard reading your cards ·
   a smith's arms · a mercenary's hire · a trader's wares · its quests / barters · your standing · farewell). `say` is
-  rotated; `{village}`, `{name}` are filled. Ids `who news danger villages enter standing magic arms hire wares bye` are
+  rotated; `{village}`, `{name}` are filled. Ids `who news danger villages enter standing magic arms hire wares seek bye` are
   the engine's.
 - `builds` (a builder only): `[ { id, ask, building, power: { kind: stance (code P|B) | mend | draw | explore } } | { id, ask, wall: true } ]`
   — what a hero who hired it can order ("Build a Watchtower here."): the race building's look on a free hex next to the
@@ -91,6 +91,19 @@ innate_effect }, card: { name, tags, resources: { wbc3_*, sprites: { idle, walk,
   a Catapult — pay one effect card"). One engine at a time per hero.
 - A `wanderer` far from its village asks a hero "Shall I walk you home?" — walked inside its village's cleared disc
   it is home: the hero +5 % with that village (and +5 alignment).
+- `trap_seeker` (2026-11-29): the wanderer once walked home lives in its village as its trap seeker. `rescued_from`
+  (required for this role, only for it): the id of a `wanderer` NPC of the same race; one trap seeker per wanderer. Its
+  unit is the wanderer's with `classes: [class_cleric]` and three `effect_super_sense` in `deck_effects`; it keeps one
+  Super Sense standing. For hire (`hire` topic, like a mercenary); hired, it answers "Search for traps in front of us"
+  (topic id `seek`, the engine's): it walks next to the hex ahead of the hero and taps its Cleric class (traps within 3
+  are disabled) every action until another command. Line kind `traps` (what it says when told to search).
+- `traps` (a `wizard` only, 2026-11-29): `{ max 1..20, rearm_turns 0..200, kinds: [ { effect_id, mode, n?, range? } ] }`
+  — the wizard lays up to `max` traps at its village's key hexes (the gate road, the approaches on the ring
+  `clear_radius + 2`, chokepoints between the wall and `clear_radius + 4`). `mode`: `damage` (the effect's trap
+  damage), `lock` (`n` 1..6 lost actions), `banish` (thrown `range` 5..30 hexes away from the village). Each trap is a
+  world edit `vtrp:<village id>:<slot>:<gen>` of the wizard (a sprung one gets a `gone` edit; the slot is laid again
+  `rearm_turns` later). Traps are seen by units not hostile to the village and sprung only by hostile ones. Line kind
+  `traps` (said while laying). Goal `lay_traps` (below).
 - Line placeholders: `{need}`, `{reward}`, `{village}`, `{village_dir}`, `{village_dist}`, `{lore}`, `{lore_dir}`.
 - A villager's team is its village's `"<Name> Village"`.
 
@@ -111,7 +124,7 @@ The context a `when` reads (missing → null):
 | `friend` | nearest friendly unit: `id, dist, life, life_max` |
 | `stranger` | nearest human hero not of my side: `id, dist, dist_village, rep, quests_open, quests_ready` |
 | `leader` | the hero a follower follows: `id, dist` |
-| `village` | `id, name, radius, cap, units, alarm, broken (1: a builder that repairs has something to mend), rep: { hostile, enter, ally_all }` |
+| `village` | `id, name, radius, cap, units, alarm, broken (1: a builder that repairs has something to mend), traps_left (a wizard with `traps`: how many it can still lay now, else 0), rep: { hostile, enter, ally_all }` |
 | `raid` | only while I am in my village's raid party and it gathers or marches (2026-11-29): `dist` (to the target), `lead` (1: I lead), `phase` (`gather` / `march`), `kind` (`den` / `village`), `to: { q, r }`, `leader: { id, q, r, dist }`, `muster: { q, r }` (2 hexes beyond the gate guard's post) (condition `raiding`) |
 | `turn`, `params` | the turn, the agenda params |
 
@@ -119,7 +132,7 @@ Goals (`goal.do`): `flee`, `attack`, `cast`, `defend`, `approach`, `talk` (`say`
 warn; `complete: true` hands out a ready quest), `return`, `patrol`, `wander`, `roam` (`min`, `max`), `build`
 (`ring`; inside a walled village: tend the wall), `heal`, `follow`, `post` (`at`: `gate` / `gate_inner` / `home` — go
 there and hold it; `wall` — walk the ring just inside the wall), `repair` (the mason: the nearest broken building /
-wall hex of its village), `raid` (with the village's raid: wait at the muster outside the gate while it gathers, then march — the leader walks onto a den, the others close in), `idle`. Library agendas of 2026-11-25: `wall_guard`, `mason`, `fighter`, `diplomat`;
+wall hex of its village), `raid` (with the village's raid: wait at the muster outside the gate while it gathers, then march — the leader walks onto a den, the others close in), `lay_traps` (a wizard with `traps`: walk to the next open trap site, one action of Empty Posture on it, then the trap is armed; out through the gate when the site is outside the wall), `idle`. Library agendas of 2026-11-25: `wall_guard`, `mason`, `fighter`, `diplomat`;
 condition `foe_at_war`. 2026-11-29: every village agenda fights an enemy near (`fight`: `foe_near` → attack, each
 with its own `alert`); nobody runs from a foe at war; `quest_guard` (quest giver + guard: walks the wall inside),
 `storyteller_healer`; `me.dist_wall` (hexes past the wall ring) with condition `far_from_wall` (`params.wall_leash`,
