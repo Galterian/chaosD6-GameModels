@@ -1,0 +1,24 @@
+{
+  "schema": "chaosd6.charge/1",
+  "id": "chg_squeeze",
+  "name": "Squeeze",
+  "version": "1.0.0",
+  "category": "special",
+  "kind": "squeeze",
+  "charges": 20,
+  "text": {
+    "effect": "Your Move passes over a unit in the way (enemy or friend) to the hex beyond.",
+    "drawback": "Enemies may move over your hex too."
+  },
+  "card": {
+    "resources": {
+      "sprites": {
+        "info": {
+          "path": "assets/Sprites/Units/Orcs/Goblin/Goblin - info [AOSXi].png",
+          "usage": "info panel image: the portrait at its top is shown over the action card",
+          "size": "144x374"
+        }
+      }
+    }
+  }
+}

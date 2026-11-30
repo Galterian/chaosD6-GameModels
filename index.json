@@ -814,5 +814,24 @@
   },
   "lib": {
     "agenda_std": "6c6555169456780b943392f5f4ed802200ff42a07cff98340b0c7b41c6bcfc60"
+  },
+  "charges": {
+    "chg_bow": "d3b4ad70fc87d099eadf3c8692ff967e47226f8047546a3b9c84ab22207a3485",
+    "chg_charge": "882dbca888a37e4cab73650017151150d06204c7237c940d13ebda22dd80981f",
+    "chg_disarm": "2dc170013dc588ab54e2a4145d0a07af7f7ce89d3e05cdd25e4d8d67df20c571",
+    "chg_great_axe": "01728f4687ac8c1c7ea0b6be5aeb8b76c32987f896dd6802a38c2b11e440e6a5",
+    "chg_hammer": "f1287e711986e2ae890a2282bf68cba8d08112a3d54d935e33cca8cde6eead81",
+    "chg_heavy_armour": "65beefcc342c5d2a7eeabaabc1b214a0552083be1602bee62357a3c37142d8a9",
+    "chg_hide": "8cca6d4df6dc8bed1cb3fb2be6b8440ff89fb76a62f559cf800ccbc6000dcb32",
+    "chg_katana": "a7980702b357e112ef690cd86efe0708f63df2e8dab87ac366abed08afe90e60",
+    "chg_martial_arts": "87b5b0fe4044edcdac061a38308f5046d42164e4d182be52372692dd7424f719",
+    "chg_move_behind": "96db91e531f6af97b413a17f93d7a522750fe62b65e845847ee06088f6c98b3b",
+    "chg_parry": "6e9f11447323f23d030e98f49eeae3977fab640a336493534a785c19b1b46798",
+    "chg_shield": "ac5184f5b4ee9d87d8d3a2f23f4f81e247cca17b5defa56b4d670960dadf334f",
+    "chg_spears": "4334d03e2bb62358d32e9d31418b1fe56111b04f554dfc201f779d7908f0ab90",
+    "chg_sprint": "87152a651fe830cb747b57f1a5cf054c86365f9a27dcb15feeb6d0723425d9e2",
+    "chg_squeeze": "ea06e367d3f0d4fc23963956a5861f623db2b1486afb1812ad2037203a9ecd42",
+    "chg_steal": "08ffc13aaeb7ca3c29b683ff8a44b0b4d8ddb2556ed96c051154b66f019b5588",
+    "chg_sunder": "5ae346c583cb8fa73c02f463444f2f3ae53dbc4e87ef6f891ed1ef6cb7a10bcd"
   }
 }

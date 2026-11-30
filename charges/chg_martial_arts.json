@@ -1,0 +1,24 @@
+{
+  "schema": "chaosd6.charge/1",
+  "id": "chg_martial_arts",
+  "name": "Martial Arts",
+  "version": "1.0.0",
+  "category": "perk",
+  "kind": "martial_arts",
+  "charges": 20,
+  "text": {
+    "effect": "A Posture that deals damage locks that opponent for its next action.",
+    "drawback": "No Empty Posture / Empty Move while an enemy is next to you or chasing you."
+  },
+  "card": {
+    "resources": {
+      "sprites": {
+        "info": {
+          "path": "assets/Sprites/Units/Barbarians/Barbarian/Barbarian - info [ABIXi].png",
+          "usage": "info panel image: the portrait at its top is shown over the action card",
+          "size": "144x374"
+        }
+      }
+    }
+  }
+}

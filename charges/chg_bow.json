@@ -1,0 +1,24 @@
+{
+  "schema": "chaosd6.charge/1",
+  "id": "chg_bow",
+  "name": "Bow / Crossbow",
+  "version": "1.0.0",
+  "category": "weapon",
+  "kind": "bow",
+  "charges": 20,
+  "text": {
+    "effect": "+1 range on your Attack (stacks with the Ranged Weapon skill).",
+    "drawback": "You cannot Attack while an enemy is next to you."
+  },
+  "card": {
+    "resources": {
+      "sprites": {
+        "info": {
+          "path": "assets/Sprites/Units/Dwarves/Dwarf Crossbow/Dwarf Crossbow - info [ADMXi].png",
+          "usage": "info panel image: the portrait at its top is shown over the action card",
+          "size": "144x374"
+        }
+      }
+    }
+  }
+}

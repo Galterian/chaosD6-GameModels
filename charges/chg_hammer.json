@@ -1,0 +1,24 @@
+{
+  "schema": "chaosd6.charge/1",
+  "id": "chg_hammer",
+  "name": "Hammer",
+  "version": "1.0.0",
+  "category": "weapon",
+  "kind": "hammer",
+  "charges": 20,
+  "text": {
+    "effect": "An enemy Block against your Attack deals you no damage.",
+    "drawback": "The action after a Hammer Attack must be an Empty Move or Empty Posture."
+  },
+  "card": {
+    "resources": {
+      "sprites": {
+        "info": {
+          "path": "assets/Sprites/Units/Dwarves/Smith/Smith - info [ADBXi].png",
+          "usage": "info panel image: the portrait at its top is shown over the action card",
+          "size": "144x374"
+        }
+      }
+    }
+  }
+}

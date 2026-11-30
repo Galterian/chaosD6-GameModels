@@ -1,0 +1,24 @@
+{
+  "schema": "chaosd6.charge/1",
+  "id": "chg_charge",
+  "name": "Charge",
+  "version": "1.0.0",
+  "category": "special",
+  "kind": "charge",
+  "charges": 20,
+  "text": {
+    "effect": "A Move on an enemy next to you pushes it one hex back, and you follow into its hex.",
+    "drawback": "No Empty Move while chased or an enemy is next to you."
+  },
+  "card": {
+    "resources": {
+      "sprites": {
+        "info": {
+          "path": "assets/Sprites/Units/Barbarians/Rider/Rider - info [ABCXi].png",
+          "usage": "info panel image: the portrait at its top is shown over the action card",
+          "size": "144x374"
+        }
+      }
+    }
+  }
+}

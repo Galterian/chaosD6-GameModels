@@ -1,0 +1,24 @@
+{
+  "schema": "chaosd6.charge/1",
+  "id": "chg_parry",
+  "name": "Parry",
+  "version": "1.0.0",
+  "category": "equipment",
+  "kind": "parry",
+  "charges": 20,
+  "text": {
+    "effect": "While you Block and miss health, the combat damage dealt to you heals you instead.",
+    "drawback": "Only while you Block, and never above your full life."
+  },
+  "card": {
+    "resources": {
+      "sprites": {
+        "info": {
+          "path": "assets/Sprites/Units/Knights/Knight Champion/Knight Champion - info [AHFXi].png",
+          "usage": "info panel image: the portrait at its top is shown over the action card",
+          "size": "144x374"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "chaosd6.charge/1",
+  "id": "chg_shield",
+  "name": "Shield",
+  "version": "1.0.0",
+  "category": "equipment",
+  "kind": "shield",
+  "charges": 20,
+  "text": {
+    "effect": "The first ranged combat damage each turn is stopped (0).",
+    "drawback": "Each cast takes one more action: its last element is emitted again."
+  },
+  "card": {
+    "resources": {
+      "sprites": {
+        "info": {
+          "path": "assets/Sprites/Units/Dwarves/Khazrimi Guard/Khazrimi Guard - info [ADLXi].png",
+          "usage": "info panel image: the portrait at its top is shown over the action card",
+          "size": "144x374"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema": "chaosd6.charge/1",
+  "id": "chg_hide",
+  "name": "Hide in Shadows",
+  "version": "1.0.0",
+  "category": "special",
+  "kind": "hide",
+  "charges": 20,
+  "text": {
+    "effect": "Monsters neither wake nor chase you unless you stand in front of them (the hex they face and its two neighbours).",
+    "drawback": "At most 2 Moves / Empty Moves a turn while chased or an enemy is next to you."
+  },
+  "card": {
+    "resources": {
+      "sprites": {
+        "info": {
+          "path": "assets/Sprites/Units/Undead/Shadow/Shadow - info [AUXXi].png",
+          "usage": "info panel image: the portrait at its top is shown over the action card",
+          "size": "144x374"
+        }
+      }
+    }
+  }
+}

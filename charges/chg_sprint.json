@@ -1,0 +1,24 @@
+{
+  "schema": "chaosd6.charge/1",
+  "id": "chg_sprint",
+  "name": "Double Move / Sprint",
+  "version": "1.0.0",
+  "category": "special",
+  "kind": "sprint",
+  "charges": 20,
+  "text": {
+    "effect": "Your Move goes 2 hexes along the journey.",
+    "drawback": "No Attack or Block in the turn you sprinted."
+  },
+  "card": {
+    "resources": {
+      "sprites": {
+        "info": {
+          "path": "assets/Sprites/Units/Dwarves/Dwarf Runner/Dwarf Runner - info [ADSXi].png",
+          "usage": "info panel image: the portrait at its top is shown over the action card",
+          "size": "144x374"
+        }
+      }
+    }
+  }
+}

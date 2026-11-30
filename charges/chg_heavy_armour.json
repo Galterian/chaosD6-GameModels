@@ -1,0 +1,24 @@
+{
+  "schema": "chaosd6.charge/1",
+  "id": "chg_heavy_armour",
+  "name": "Heavy Armour",
+  "version": "1.0.0",
+  "category": "equipment",
+  "kind": "heavy_armour",
+  "charges": 20,
+  "text": {
+    "effect": "The first combat damage each turn (any kind) is stopped (0).",
+    "drawback": "At most 2 Moves / Empty Moves a turn — 1 while an enemy is next to you."
+  },
+  "card": {
+    "resources": {
+      "sprites": {
+        "info": {
+          "path": "assets/Sprites/Units/Knights/Knight/Knight - info [Ahdxi].png",
+          "usage": "info panel image: the portrait at its top is shown over the action card",
+          "size": "144x374"
+        }
+      }
+    }
+  }
+}

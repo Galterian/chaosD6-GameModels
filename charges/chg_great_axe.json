@@ -1,0 +1,24 @@
+{
+  "schema": "chaosd6.charge/1",
+  "id": "chg_great_axe",
+  "name": "Great Axe",
+  "version": "1.0.0",
+  "category": "weapon",
+  "kind": "great_axe",
+  "charges": 20,
+  "text": {
+    "effect": "Your Attack strikes every enemy next to you.",
+    "drawback": "It strikes every ally and neutral next to you too."
+  },
+  "card": {
+    "resources": {
+      "sprites": {
+        "info": {
+          "path": "assets/Sprites/Units/Dwarves/Dwarf Berserker/Dwarf Berserker - info [ADJXi].png",
+          "usage": "info panel image: the portrait at its top is shown over the action card",
+          "size": "144x374"
+        }
+      }
+    }
+  }
+}

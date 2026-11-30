@@ -1,0 +1,24 @@
+{
+  "schema": "chaosd6.charge/1",
+  "id": "chg_move_behind",
+  "name": "Move Behind",
+  "version": "1.0.0",
+  "category": "special",
+  "kind": "move_behind",
+  "charges": 20,
+  "text": {
+    "effect": "A Move on an enemy within 2 lands behind it.",
+    "drawback": "No Empty Move while an enemy is next to you."
+  },
+  "card": {
+    "resources": {
+      "sprites": {
+        "info": {
+          "path": "assets/Sprites/Units/Dark Elves/Assassin/Assassin - info [AKJXi].png",
+          "usage": "info panel image: the portrait at its top is shown over the action card",
+          "size": "144x374"
+        }
+      }
+    }
+  }
+}

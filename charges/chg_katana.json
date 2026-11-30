@@ -1,0 +1,24 @@
+{
+  "schema": "chaosd6.charge/1",
+  "id": "chg_katana",
+  "name": "Katana",
+  "version": "1.0.0",
+  "category": "weapon",
+  "kind": "katana",
+  "charges": 20,
+  "text": {
+    "effect": "Every 3rd successful Attack is a critical: it deals 2.",
+    "drawback": "After 3 successful enemy Blocks it breaks: no Attack until a blacksmith."
+  },
+  "card": {
+    "resources": {
+      "sprites": {
+        "info": {
+          "path": "assets/Sprites/Units/Knights/Swordsman/Swordsman - info [AHKXi].png",
+          "usage": "info panel image: the portrait at its top is shown over the action card",
+          "size": "144x374"
+        }
+      }
+    }
+  }
+}

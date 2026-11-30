@@ -1,0 +1,24 @@
+{
+  "schema": "chaosd6.charge/1",
+  "id": "chg_disarm",
+  "name": "Disarm Block",
+  "version": "1.0.0",
+  "category": "equipment",
+  "kind": "disarm",
+  "charges": 20,
+  "text": {
+    "effect": "A successful Block breaks the attacker's charged weapon (back to the regular one).",
+    "drawback": "It only answers an Attack aimed at you."
+  },
+  "card": {
+    "resources": {
+      "sprites": {
+        "info": {
+          "path": "assets/Sprites/Units/Dark Elves/Blackguard/Blackguard - info [AKGXi].png",
+          "usage": "info panel image: the portrait at its top is shown over the action card",
+          "size": "144x374"
+        }
+      }
+    }
+  }
+}

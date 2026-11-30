@@ -1,0 +1,24 @@
+{
+  "schema": "chaosd6.charge/1",
+  "id": "chg_spears",
+  "name": "Spears / Javelins",
+  "version": "1.0.0",
+  "category": "weapon",
+  "kind": "spears",
+  "charges": 10,
+  "text": {
+    "effect": "Your Attack reaches 1 and 2 hexes (+1 range, stacks). Half charged: 10 charges.",
+    "drawback": "After the 10 Attacks no Attack at all until a blacksmith charges you again."
+  },
+  "card": {
+    "resources": {
+      "sprites": {
+        "info": {
+          "path": "assets/Sprites/Units/Empire/Pikeman/Pikeman - info [Ahixi].png",
+          "usage": "info panel image: the portrait at its top is shown over the action card",
+          "size": "144x374"
+        }
+      }
+    }
+  }
+}

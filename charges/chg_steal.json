@@ -1,0 +1,24 @@
+{
+  "schema": "chaosd6.charge/1",
+  "id": "chg_steal",
+  "name": "Steal Charges",
+  "version": "1.0.0",
+  "category": "perk",
+  "kind": "steal",
+  "charges": 20,
+  "text": {
+    "effect": "A Posture that deals combat damage steals 5 charges of the victim's fullest item.",
+    "drawback": "The stolen charges need a free (or the same) slot — yours or an ally's next to you — or they are lost."
+  },
+  "card": {
+    "resources": {
+      "sprites": {
+        "info": {
+          "path": "assets/Sprites/Units/Orcs/Kobold/Kobold - info [AOBXi].png",
+          "usage": "info panel image: the portrait at its top is shown over the action card",
+          "size": "144x374"
+        }
+      }
+    }
+  }
+}

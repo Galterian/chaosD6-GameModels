@@ -3,7 +3,7 @@
   "files": {
     "tools/engine/gamemodels.mjs": {
       "source": "game/gamemodels.mjs",
-      "sha256": "61fcbd4c055b99c9deb9116bd10420993c810252a9c5de29393d9364377dbc6b"
+      "sha256": "90e1403858835f316a9d7d9327d2c4a586522098ccd393fd57664a96522e12ef"
     },
     "tools/engine/agenda.mjs": {
       "source": "game/agenda.mjs",
