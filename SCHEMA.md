@@ -12,6 +12,7 @@ chaosD6-Resources (`assets/Sprites/...`).
 | `monsters/` | `chaosd6.monster/2` | `mon_*` | a monster: its creature **card** (stats, life, deck, sprites) and its **agenda** |
 | `villages/` | `chaosd6.village/1` | `vil_*` | a race's village template: layout, residents, cap, wanderers, reputation thresholds, quests |
 | `quests/` | `chaosd6.quest/1` | `quest_*` | what a quest giver asks for (JsonLogic over the hero's archive) and what it gives |
+| `charges/` | `chaosd6.charge/1` | `chg_*` | a Smith item: category (weapon / equipment / special / perk), kind, charges, effect + drawback text, picture |
 | `lib/` | `chaosd6.agenda-lib/1` | `agenda_*` | named conditions + the role agendas definitions extend |
 
 ## Race
@@ -74,7 +75,11 @@ innate_effect }, card: { name, tags, resources: { wbc3_*, sprites: { idle, walk,
 - `builds` (a builder only): `[ { id, ask, building, power: { kind: stance (code P|B) | mend | draw | explore } } | { id, ask, wall: true } ]`
   — what a hero who hired it can order ("Build a Watchtower here."): the race building's look on a free hex next to the
   hero (never inside a village), walkable, with that power for whoever stands on it; `wall` raises a Barricade.
-  `build_max` (1..10): how many of its buildings stand at once (the oldest comes down). Its price is one of its
+  Since 2026-11-30 the entry with id `tower` (or `tower: true`) is a REAL tower owned by the hero (chaosD6
+  `game/js/player-towers.js`): it blocks, shoots the owner's enemies within 4 once a turn, has 4 HP, and is torn down
+  like a fortress (stat buy 40 of the element picked at build time); at most 3 of a hero's towers stand, and a hire
+  raises at most 30 wall hexes. Every hire serves 100 turns, then the NPC walks home.
+  `build_max` (1..10): how many of its buildings stand at once (the oldest comes down; walls and towers aside). Its price is one of its
   `quests`: a `consume` quest whose `allies` reward names the builder itself ("Hire me — pay one effect card").
 - `life` = round(Σstats / 10) (ruling 2026-10-28). `deck_effects` are effect ids the unit casts.
 - `unit.tags` (optional): `flying` — the unit passes over walls, scenery and labyrinth walls but lands on an open hex
@@ -222,3 +227,20 @@ hostile, enter, ally_all, building_broken, villager_attacked, trespass, threat_r
   card's version history before the move stays in chaosD6 git (`data/creatures.json`, a frozen record).
 - `chaosd6.monster/1` (`{ …, creature, agenda }`, an agenda only) still loads: `creature` must be a /2 monster of this
   repo or a built-in chaosD6 creature — another body for the same card.
+
+## Charge
+
+`chaosd6.charge/1` (2026-11-29, memory project_smith_charges): an item a village **Smith** puts temporary charges on.
+`{ schema, id: chg_*, name, version, category, kind, charges, text: { effect, drawback }, card: { resources } }`
+
+- `category`: `weapon` (spent by an Attack), `equipment` (Block), `special` (Move), `perk` (Posture); Empty actions
+  spend nothing. One item per category at a time; a new one replaces the old.
+- `kind`: the rule the game applies (chaosD6 `game/charges.mjs`, all in the resolver): `bow`, `great_axe`, `spears`,
+  `hammer`, `katana`, `shield`, `heavy_armour`, `parry`, `disarm`, `sunder`, `move_behind`, `sprint`, `squeeze`,
+  `hide`, `charge`, `martial_arts`, `steal` — the engine's `CHARGE_KINDS` list; a kind it does not know fails the check.
+- `charges`: 1..20 (Spears 10). The price is one skill card of the hero's deck (gone for this game, the profile keeps
+  it). Charges are temporary: never in the profile, lost on death or when leaving the dimension.
+- `text.effect` / `text.drawback`: the lines the Smith's menu and the action-card tooltip show.
+- `card.resources.sprites.info.path`: the WBC3 unit picture shown over the A / B / M / P card with the charges left.
+- A Smith offers the catalog's charges when its npc has the `smith` role (`npc.charges`: an optional id list to
+  narrow it — smith only). `charges` is a reserved talk id.
