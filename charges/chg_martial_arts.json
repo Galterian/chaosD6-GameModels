@@ -2,13 +2,13 @@
   "schema": "chaosd6.charge/1",
   "id": "chg_martial_arts",
   "name": "Martial Arts",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "category": "perk",
   "kind": "martial_arts",
   "charges": 20,
   "text": {
     "effect": "A Posture that deals damage locks that opponent for its next action.",
-    "drawback": "No Empty Posture / Empty Move while an enemy is next to you or chasing you."
+    "drawback": "No Empty Posture / Empty Move while an enemy is next to you or chasing you. Its Posture needs 2 other action cards (Attack / Block / Move / Posture) in your hand. With no legal action left you pass: an Empty Move in place."
   },
   "card": {
     "resources": {
