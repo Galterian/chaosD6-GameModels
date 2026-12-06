@@ -1,7 +1,7 @@
 {
   "schema": "chaosd6.village/1",
   "id": "vil_empire",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "race": "race_empire",
   "team": "{name} Village",
   "radius": 6,
@@ -157,10 +157,11 @@
   ],
   "wanderers": {
     "ring": [
-      50,
-      100
+      30,
+      50
     ],
     "npcs": [
+      "npc_empire_red_mage",
       "npc_empire_red_mage"
     ]
   },
@@ -173,7 +174,8 @@
     "building_broken": -5,
     "villager_attacked": -5,
     "trespass": -5,
-    "threat_radius": 9
+    "threat_radius": 9,
+    "trap_see": 50
   },
   "quests": [
     "quest_empire_barricade",
@@ -199,7 +201,7 @@
   },
   "raid": {
     "den_radius": 50,
-    "cooldown_turns": 30,
+    "cooldown_turns": 50,
     "wait_turns": 25,
     "max_turns": 150,
     "respawn_turns": 50,

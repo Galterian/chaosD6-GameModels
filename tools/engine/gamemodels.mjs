@@ -350,7 +350,7 @@ export function checkGameModels(m, { known = null, assetFile = null } = {}) {
     if ((v.residents || []).filter(rs => m.npc[rs.npc]?.role === 'builder').length > 2) e(id, 'at most two builders (one for hire, one mason)');
     if (!v.size && (v.residents || []).some(rs => npcHasRole(m.npc[rs.npc], 'diplomat')) && !(v.layout || []).some(l => m.building[l.building]?.role === 'ministry')) e(id, 'a diplomat needs the Ministry of Foreign Affairs in the layout');
     const [a, b] = v.wanderers?.ring || [];
-    if (!(a >= 50 && b <= 100 && a < b)) e(id, 'wanderers.ring within [50, 100]');
+    if (!(a >= 25 && b <= 100 && a < b)) e(id, 'wanderers.ring within [25, 100]');   // 2026-12-05: two wanderers 30–50 out (was ≥ 50)
     for (const w of v.wanderers?.npcs || []) if (m.npc[w]?.role !== 'wanderer') e(id, `wanderer ${w} missing or not a wanderer`);
     const rp = v.reputation || {};
     // relationship in percent (user 2026-11-24): 0 ≤ hostile < start < enter ≤ ally_all ≤ 100; a hero starts at

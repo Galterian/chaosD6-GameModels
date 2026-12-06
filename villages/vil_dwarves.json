@@ -1,7 +1,7 @@
 {
   "schema": "chaosd6.village/1",
   "id": "vil_dwarves",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "race": "race_dwarves",
   "team": "{name} Village",
   "radius": 6,
@@ -171,10 +171,11 @@
   ],
   "wanderers": {
     "ring": [
-      50,
-      100
+      30,
+      50
     ],
     "npcs": [
+      "npc_dwarves_wanderer",
       "npc_dwarves_wanderer"
     ]
   },
@@ -187,7 +188,8 @@
     "building_broken": -5,
     "villager_attacked": -5,
     "trespass": -5,
-    "threat_radius": 9
+    "threat_radius": 9,
+    "trap_see": 50
   },
   "quests": [
     "quest_dwarves_teach",
@@ -211,7 +213,7 @@
   },
   "raid": {
     "den_radius": 50,
-    "cooldown_turns": 30,
+    "cooldown_turns": 50,
     "wait_turns": 25,
     "max_turns": 150,
     "respawn_turns": 50,
