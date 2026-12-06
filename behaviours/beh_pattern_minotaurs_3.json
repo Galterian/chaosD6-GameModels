@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_minotaurs_3",
+  "kind": "pattern",
+  "race": "race_minotaurs",
+  "version": "1.0.0",
+  "name": "Stampede Warband",
+  "summary": "A roaming war herd that charges dens and villages alike for glory and food.",
+  "priorities": [
+    "charge",
+    "plunder",
+    "glory"
+  ],
+  "raid_bias": "village",
+  "diplomacy": "warlike",
+  "trust_start": -2,
+  "gullibility": 0.3,
+  "curiosity": 0.4,
+  "dialogue_hooks": [
+    "targets",
+    "glory",
+    "food"
+  ],
+  "goods_bias": [
+    "brute labour",
+    "weapons"
+  ],
+  "quirk": "Paws the ground impatiently whenever anyone talks for too long."
+}

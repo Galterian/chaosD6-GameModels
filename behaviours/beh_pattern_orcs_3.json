@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_orcs_3",
+  "kind": "pattern",
+  "race": "race_orcs",
+  "version": "1.0.0",
+  "name": "Shaman Hut",
+  "summary": "Superstitious orcs led by a shaman who reads bones and spirits, wary of magic they don't understand.",
+  "priorities": [
+    "the spirits' will",
+    "omens",
+    "protection"
+  ],
+  "raid_bias": "den",
+  "diplomacy": "wary",
+  "trust_start": 0,
+  "gullibility": 0.6,
+  "curiosity": 0.6,
+  "dialogue_hooks": [
+    "spirits",
+    "bones",
+    "curses"
+  ],
+  "goods_bias": [
+    "rough guides",
+    "charms"
+  ],
+  "quirk": "Throws bones at your feet before answering, and argues with them."
+}

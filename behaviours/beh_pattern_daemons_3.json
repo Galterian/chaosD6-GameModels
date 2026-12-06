@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_daemons_3",
+  "kind": "pattern",
+  "race": "race_daemons",
+  "version": "1.0.0",
+  "name": "Velvet Temptation",
+  "summary": "Charming fiends who seduce rather than conquer, trading little pleasures for big promises.",
+  "priorities": [
+    "corrupt the virtuous",
+    "collect promises",
+    "never spill blood openly"
+  ],
+  "raid_bias": "rarely",
+  "diplomacy": "open",
+  "trust_start": 2,
+  "gullibility": 0.3,
+  "curiosity": 0.9,
+  "dialogue_hooks": [
+    "desires and wishes",
+    "the hero's weaknesses",
+    "gossip"
+  ],
+  "goods_bias": [
+    "curses",
+    "forbidden knowledge"
+  ],
+  "quirk": "Offers every guest a glass of something that is definitely not wine."
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_ssrathi_3",
+  "kind": "pattern",
+  "race": "race_ssrathi",
+  "version": "1.0.0",
+  "name": "Jade Market",
+  "summary": "Traders who deal in jade and feathers, scrupulously fair and very slow.",
+  "priorities": [
+    "fair trade",
+    "jade",
+    "patience"
+  ],
+  "raid_bias": "rarely",
+  "diplomacy": "open",
+  "trust_start": 2,
+  "gullibility": 0.3,
+  "curiosity": 0.6,
+  "dialogue_hooks": [
+    "prices",
+    "jade",
+    "bargains"
+  ],
+  "goods_bias": [
+    "jade",
+    "feathers"
+  ],
+  "quirk": "Every bargain takes three days of ceremony."
+}

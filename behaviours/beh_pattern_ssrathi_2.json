@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_ssrathi_2",
+  "kind": "pattern",
+  "race": "race_ssrathi",
+  "version": "1.0.0",
+  "name": "Serpent Hunters",
+  "summary": "Jungle warriors who hunt dens and the Swarm with patience and venom.",
+  "priorities": [
+    "hunt",
+    "guard the jungle",
+    "venom"
+  ],
+  "raid_bias": "den",
+  "diplomacy": "warlike",
+  "trust_start": -1,
+  "gullibility": 0.2,
+  "curiosity": 0.5,
+  "dialogue_hooks": [
+    "hunts",
+    "the Swarm",
+    "dens"
+  ],
+  "goods_bias": [
+    "serpent venoms",
+    "jungle guides"
+  ],
+  "quirk": "Stays perfectly still for minutes, then answers."
+}

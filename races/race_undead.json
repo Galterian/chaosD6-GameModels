@@ -2,9 +2,10 @@
   "schema": "chaosd6.race/1",
   "id": "race_undead",
   "name": "Undead",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "alignment": "evil",
   "alignment_pct": 0,
+  "ruler_title": "Lich Lord",
   "temper": "The restless dead; they hold no grudge and feel no mercy, and every living guest is one they have not met yet.",
   "village": "vil_undead",
   "village_names": {
@@ -82,7 +83,7 @@
     "npc_undead_ram",
     "npc_undead_engineer",
     "npc_undead_trap_seeker",
-    "npc_undead_trap_seeker2"
+    "npc_undead_ambusher"
   ],
   "card": {
     "name": "Undead",

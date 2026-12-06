@@ -1,0 +1,39 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_persona_03_silver_tongued_tempter",
+  "kind": "personality",
+  "version": "1.0.0",
+  "step": 3,
+  "alignment_pct": 15,
+  "name": "The Silver-Tongued Tempter",
+  "summary": "Charms and manipulates, always selling something you will regret. Every kindness is a hook.",
+  "traits": [
+    "charming",
+    "manipulative",
+    "patient",
+    "greedy"
+  ],
+  "honesty": 0.2,
+  "gullibility": 0.1,
+  "curiosity": 0.9,
+  "temper": "calm",
+  "speech": {
+    "style": "Velvet flattery with a hidden price.",
+    "emoji": [
+      "😏",
+      "🍷"
+    ]
+  },
+  "asks": [
+    "your desires",
+    "your secrets"
+  ],
+  "likes_in_others": [
+    "ambition",
+    "greed"
+  ],
+  "hates_in_others": [
+    "piety",
+    "suspicion"
+  ]
+}

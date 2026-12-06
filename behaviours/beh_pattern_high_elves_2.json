@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_high_elves_2",
+  "kind": "pattern",
+  "race": "race_high_elves",
+  "version": "1.0.0",
+  "name": "Silver Guard",
+  "summary": "A martial outpost of the realm, keen-eyed archers who hunt dens of evil with cold precision.",
+  "priorities": [
+    "destroy evil",
+    "guard the border",
+    "honour"
+  ],
+  "raid_bias": "den",
+  "diplomacy": "wary",
+  "trust_start": 0,
+  "gullibility": 0.1,
+  "curiosity": 0.5,
+  "dialogue_hooks": [
+    "dark powers",
+    "dens",
+    "border news"
+  ],
+  "goods_bias": [
+    "elven bows",
+    "enchantments"
+  ],
+  "quirk": "Never wastes an arrow — or a word."
+}

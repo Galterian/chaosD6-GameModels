@@ -1,0 +1,87 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_race_empire",
+  "kind": "race",
+  "race": "race_empire",
+  "version": "1.0.0",
+  "summary": "Practical, loud and loyal to the Lion Throne, the Empire runs on bread, steel and favours. They value order, a fair wage and a good story, and every village thinks it is the Emperor's favourite.",
+  "values": [
+    "loyalty to the Lion Throne",
+    "order and law",
+    "a fair wage",
+    "favours returned"
+  ],
+  "fears": [
+    "chaos and rebellion",
+    "the undead plague",
+    "losing the Emperor's favour"
+  ],
+  "wants": [
+    "news of threats to the realm",
+    "trade routes",
+    "skilled recruits",
+    "proof of loyalty"
+  ],
+  "speech": {
+    "tone": "Brisk, hearty and bureaucratic, mixing soldier's slang with official forms.",
+    "phrases": [
+      "By the Lion Throne! 🦁",
+      "Fill this form, then we talk. 📜",
+      "Bread and steel, friend, bread and steel. 🍞",
+      "The Emperor rewards the loyal. 👑",
+      "Report, soldier! What did you see?"
+    ],
+    "emoji": [
+      "🦁",
+      "👑",
+      "📜",
+      "🍞",
+      "⚔️"
+    ]
+  },
+  "trade": {
+    "likes": [
+      "steel and weapons",
+      "grain",
+      "loyal service",
+      "maps"
+    ],
+    "offers": [
+      "soldiers for hire",
+      "bread and supplies",
+      "letters of credit",
+      "imperial maps"
+    ]
+  },
+  "intrigue": {
+    "trusts": [
+      "sworn soldiers",
+      "official seals"
+    ],
+    "distrusts": [
+      "rebels",
+      "necromancers",
+      "foreign spies"
+    ],
+    "on_lie": "Opens an official inquiry, which is somehow worse than a duel."
+  },
+  "asks": [
+    "threats to imperial roads",
+    "undead sightings",
+    "which villages are loyal",
+    "rival war parties",
+    "trade opportunities"
+  ],
+  "quiz_themes": [
+    "the Lion Throne",
+    "imperial law and its forms",
+    "the legions",
+    "the war with the undead",
+    "favours and patronage"
+  ],
+  "interview": [
+    "Your captain orders you to burn a rebel farm with children inside. What do you do?",
+    "A merchant offers a bribe to skip the toll. Take it, report it, or bargain?",
+    "A deserter saves your patrol. Arrest him or hide him?"
+  ]
+}

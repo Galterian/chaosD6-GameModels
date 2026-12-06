@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_swarm_1",
+  "kind": "pattern",
+  "race": "race_swarm",
+  "version": "1.0.0",
+  "name": "Devouring Brood",
+  "summary": "A hungry brood that raids everything in reach for biomass.",
+  "priorities": [
+    "feed",
+    "grow",
+    "devour"
+  ],
+  "raid_bias": "both",
+  "diplomacy": "warlike",
+  "trust_start": -3,
+  "gullibility": 0.2,
+  "curiosity": 0.4,
+  "dialogue_hooks": [
+    "food",
+    "targets",
+    "growth"
+  ],
+  "goods_bias": [
+    "drone labour",
+    "chitin armour"
+  ],
+  "quirk": "Drones nibble the gate while you speak."
+}

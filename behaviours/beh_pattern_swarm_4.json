@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_swarm_4",
+  "kind": "pattern",
+  "race": "race_swarm",
+  "version": "1.0.0",
+  "name": "Queen's Mind",
+  "summary": "A hive where the Queen's mind is strongest, scheming to absorb the nearby villages one by one.",
+  "priorities": [
+    "the Queen's plan",
+    "absorb",
+    "expand"
+  ],
+  "raid_bias": "village",
+  "diplomacy": "scheming",
+  "trust_start": -2,
+  "gullibility": 0.2,
+  "curiosity": 0.7,
+  "dialogue_hooks": [
+    "the Queen's plan",
+    "weaknesses",
+    "allies to use"
+  ],
+  "goods_bias": [
+    "hive scouts",
+    "drone labour"
+  ],
+  "quirk": "All drones stop moving whenever the Queen 'speaks' through them."
+}

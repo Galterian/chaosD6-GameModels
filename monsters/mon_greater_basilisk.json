@@ -2,7 +2,7 @@
   "schema": "chaosd6.monster/2",
   "id": "mon_greater_basilisk",
   "name": "Greater Basilisk",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "race": "Minotaurs",
   "temper": "Greater Basilisk: lock.",
   "agenda": {
@@ -77,7 +77,7 @@
       },
       "wbc3_wiki": "https://etheria.fandom.com/wiki/Basilisk/1.03"
     },
-    "version": "1.1.0",
+    "version": "1.2.0",
     "data": {
       "stats": {
         "vitality": 15,
@@ -92,8 +92,8 @@
       "innate_effect_text": "Petrify (Vitality, Harmony): turn target to stone while in contact.",
       "on_action_rider": null,
       "deck_effects": [
+        "effect_mind_blast",
         "effect_drain",
-        "effect_harm",
         "effect_fossilization",
         "effect_empower"
       ]
@@ -102,7 +102,7 @@
       "effect_fossilization"
     ],
     "logic": {
-      "description": "Greater Basilisk (lock) — stats V15/W8/M12/Wi18, Σ 53, life 5 = round(Σ/10). Will (Concentration, Harmony) is its highest stat (18), so under Rule 21 casts of those elements lose most of their delta against it (max(caster − 18, 0) per element, Σ/10 rounded half up); World (Souls, Time, Space) is weakest (8) and hurts it most. A Summoning / Resurrect must bank 53 stat points to take it (stat_buy_paid). 2 action(s) per round. dice_pattern null = default BMAP 4d6 (Rule 5: one green Block, one blue/white Move, one red Attack, one black Posture die; the highest face is the action; the engine deals it an 11-card 6A/3M/1P/1B action deck in that spirit). When Posture wins it may pick an effect from its hand and skips the dice until every element is emitted. Innate effect effect_petrify (elem_vitality + elem_harmony; permanent/channeling): \"Turn the target into stone while you are in contact.\" It sits in the monster's hand once awakened and is cast on Posture / Empty Posture (Rule 20); it can only go out while none of its elements is Disabled. No on-action rider: damage is the plain resolution-matrix edge (rps_edge). Rule 3: once awakened it defends its tile, never leaves it, attacks any character in contact, regenerates to full when no enemy is in contact, and the next enemy player (after the one in contact) controls it. If a Summoning (∀ bind) or Resurrect takes it, it becomes the owner's ally (its alliance flips to the owner's side), follows the owner (closes the gap, fights only what is in reach) and when the permanent that holds it falls it vanishes (companion), falls again (raised) or returns to its own side (bound). Deck effects (user rulings 2026-11-15, rule_monster_deck_effects): its deck holds the 4 thematic effect cards Drain (effect_drain), Harm (effect_harm), Fossilization (effect_fossilization), Empower (effect_empower) (data.deck_effects, picked by game/monster-deck.mjs pickThematicEffects: AI-castable, affordable for its stats under monster_effect_affordable, 2 damage + 1 defensive + the best remaining, scored by stats, tags, name and innate effect) plus data.monster_deck.random random playable effects fixed per monster instance (seed: map seed, peer label, creature id) — 11 actions + 4 skills + 6 effects = 21 cards. Once awake npcPlan casts the affordable ones on Posture / Empty Posture (game/monster-deck.mjs npcCastChoice: damage on an enemy in reach, defence with an enemy within 2, control on an enemy in contact), continues a cast without moving (Rule 19) and recycles an unusable effect card to its discard pile when no action card is left in hand. Summons keep the 15-card deck.",
+      "description": "Greater Basilisk (lock) — stats V15/W8/M12/Wi18, Σ 53, life 5 = round(Σ/10). Will (Concentration, Harmony) is its highest stat (18), so under Rule 21 casts of those elements lose most of their delta against it (max(caster − 18, 0) per element, Σ/10 rounded half up); World (Souls, Time, Space) is weakest (8) and hurts it most. A Summoning / Resurrect must bank 53 stat points to take it (stat_buy_paid). 2 action(s) per round. dice_pattern null = default BMAP 4d6 (Rule 5: one green Block, one blue/white Move, one red Attack, one black Posture die; the highest face is the action; the engine deals it an 11-card 6A/3M/1P/1B action deck in that spirit). When Posture wins it may pick an effect from its hand and skips the dice until every element is emitted. Innate effect effect_petrify (elem_vitality + elem_harmony; permanent/channeling): \"Turn the target into stone while you are in contact.\" It sits in the monster's hand once awakened and is cast on Posture / Empty Posture (Rule 20); it can only go out while none of its elements is Disabled. No on-action rider: damage is the plain resolution-matrix edge (rps_edge). Rule 3: once awakened it defends its tile, never leaves it, attacks any character in contact, regenerates to full when no enemy is in contact, and the next enemy player (after the one in contact) controls it. If a Summoning (∀ bind) or Resurrect takes it, it becomes the owner's ally (its alliance flips to the owner's side), follows the owner (closes the gap, fights only what is in reach) and when the permanent that holds it falls it vanishes (companion), falls again (raised) or returns to its own side (bound). Deck effects (user rulings 2026-11-15, rule_monster_deck_effects): its deck holds the 4 thematic effect cards Mind Blast (effect_mind_blast), Drain (effect_drain), Fossilization (effect_fossilization), Empower (effect_empower) (data.deck_effects, picked by game/monster-deck.mjs pickThematicEffects: AI-castable, affordable for its stats under monster_effect_affordable, 2 damage + 1 defensive + the best remaining, scored by stats, tags, name and innate effect) plus data.monster_deck.random random playable effects fixed per monster instance (seed: map seed, peer label, creature id) — 11 actions + 4 skills + 6 effects = 21 cards. Once awake npcPlan casts the affordable ones on Posture / Empty Posture (game/monster-deck.mjs npcCastChoice: damage on an enemy in reach, defence with an enemy within 2, control on an enemy in contact), continues a cast without moving (Rule 19) and recycles an unusable effect card to its discard pile when no action card is left in hand. Summons keep the 15-card deck.",
       "prerequisites": [
         {
           "id": "awake",

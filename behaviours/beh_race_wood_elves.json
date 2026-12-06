@@ -1,0 +1,86 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_race_wood_elves",
+  "kind": "race",
+  "race": "race_wood_elves",
+  "version": "1.0.0",
+  "summary": "Quiet hunters of the deep forest who forgive a stranger once and remember forever. They are watchful, practical and fiercely protective of the wild.",
+  "values": [
+    "the forest",
+    "the hunt",
+    "one forgiveness",
+    "quiet"
+  ],
+  "fears": [
+    "axes and fire",
+    "the forest's death",
+    "loud strangers"
+  ],
+  "wants": [
+    "news of despoilers",
+    "where the beasts roam",
+    "rare seeds and herbs",
+    "respect for the forest"
+  ],
+  "speech": {
+    "tone": "Soft, sparse and watchful, as if listening to the trees between words.",
+    "phrases": [
+      "Shh. The forest listens. 🌲",
+      "One mistake is forgiven. Only one. 🏹",
+      "Tread lightly here. 🍃",
+      "The deer told us you were coming. 🦌",
+      "Speak, but softly."
+    ],
+    "emoji": [
+      "🌲",
+      "🏹",
+      "🍃",
+      "🦌",
+      "🌿"
+    ]
+  },
+  "trade": {
+    "likes": [
+      "rare seeds",
+      "herbs",
+      "news of the forest",
+      "nature cards"
+    ],
+    "offers": [
+      "forest guides",
+      "herbs and healing",
+      "bows and arrows",
+      "beast-lore"
+    ]
+  },
+  "intrigue": {
+    "trusts": [
+      "forest friends",
+      "the patient"
+    ],
+    "distrusts": [
+      "woodcutters",
+      "loud folk",
+      "fire-users"
+    ],
+    "on_lie": "Forgives the first time. The second time, you will never find their village again."
+  },
+  "asks": [
+    "despoilers in the forest",
+    "beasts and their dens",
+    "fires and axes",
+    "rival hunters"
+  ],
+  "quiz_themes": [
+    "the one forgiveness",
+    "the hunt and its respect",
+    "the forest spirits",
+    "why fire is feared",
+    "the silent ways"
+  ],
+  "interview": [
+    "A starving family cuts a sacred tree for firewood. What do you do?",
+    "A wounded beast threatens a village. Hunt it or heal it?",
+    "A stranger asks you to guide them through the forest. Do you?"
+  ]
+}

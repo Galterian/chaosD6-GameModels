@@ -1,0 +1,39 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_persona_12_stubborn_elder",
+  "kind": "personality",
+  "version": "1.0.0",
+  "step": 12,
+  "alignment_pct": 75,
+  "name": "The Stubborn Elder",
+  "summary": "Wise, honest and slow to trust; remembers everything and changes their mind rarely.",
+  "traits": [
+    "wise",
+    "stubborn",
+    "honest",
+    "traditional"
+  ],
+  "honesty": 0.9,
+  "gullibility": 0.2,
+  "curiosity": 0.5,
+  "temper": "touchy",
+  "speech": {
+    "style": "Slow, dry, proverb-laden.",
+    "emoji": [
+      "🪨",
+      "📖"
+    ]
+  },
+  "asks": [
+    "old tales",
+    "proof of character"
+  ],
+  "likes_in_others": [
+    "respect",
+    "tradition"
+  ],
+  "hates_in_others": [
+    "haste",
+    "rudeness"
+  ]
+}

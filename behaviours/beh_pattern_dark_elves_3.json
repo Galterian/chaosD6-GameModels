@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_dark_elves_3",
+  "kind": "pattern",
+  "race": "race_dark_elves",
+  "version": "1.0.0",
+  "name": "Velvet Market",
+  "summary": "A decadent trading house that sells pleasure, poison and slaves with exquisite manners.",
+  "priorities": [
+    "profit",
+    "luxury",
+    "useful debts"
+  ],
+  "raid_bias": "rarely",
+  "diplomacy": "open",
+  "trust_start": 2,
+  "gullibility": 0.4,
+  "curiosity": 0.7,
+  "dialogue_hooks": [
+    "prices",
+    "luxuries",
+    "who owes whom"
+  ],
+  "goods_bias": [
+    "poisons",
+    "spider-silk"
+  ],
+  "quirk": "Perfumes every bargain; you leave smelling of it for days."
+}

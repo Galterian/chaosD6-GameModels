@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_orcs_4",
+  "kind": "pattern",
+  "race": "race_orcs",
+  "version": "1.0.0",
+  "name": "Brawler Pit",
+  "summary": "Orcs who live for the fight; any guest who brawls well is a friend, any coward a joke.",
+  "priorities": [
+    "brawling",
+    "respect",
+    "fun"
+  ],
+  "raid_bias": "den",
+  "diplomacy": "open",
+  "trust_start": 1,
+  "gullibility": 0.4,
+  "curiosity": 0.5,
+  "dialogue_hooks": [
+    "brawls",
+    "strong fighters",
+    "jokes"
+  ],
+  "goods_bias": [
+    "mercenary muscle",
+    "meat"
+  ],
+  "quirk": "Greets you with a punch on the shoulder that hurts quite a lot."
+}

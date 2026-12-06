@@ -1,7 +1,7 @@
 {
   "schema": "chaosd6.village/1",
   "id": "vil_high_elves",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "race": "race_high_elves",
   "team": "{name} Village",
   "radius": 6,
@@ -162,7 +162,7 @@
     ],
     "npcs": [
       "npc_high_elves_unicorn_rider",
-      "npc_high_elves_unicorn_rider"
+      "npc_high_elves_dragon_knight"
     ]
   },
   "reputation": {
@@ -170,12 +170,13 @@
     "start": 50,
     "hostile": 40,
     "enter": 70,
-    "ally_all": 90,
+    "ally_all": 80,
     "building_broken": -5,
     "villager_attacked": -5,
     "trespass": -5,
     "threat_radius": 9,
-    "trap_see": 50
+    "trap_see": 50,
+    "ruler": 90
   },
   "quests": [
     "quest_high_elves_starfire",

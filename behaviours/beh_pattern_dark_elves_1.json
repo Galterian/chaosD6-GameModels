@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_dark_elves_1",
+  "kind": "pattern",
+  "race": "race_dark_elves",
+  "version": "1.0.0",
+  "name": "House of Whispers",
+  "summary": "Spymasters who deal only in information; a guest with fresh secrets is treated like royalty, a dull one like furniture.",
+  "priorities": [
+    "gather secrets",
+    "sell them dearly",
+    "stay unseen"
+  ],
+  "raid_bias": "rarely",
+  "diplomacy": "scheming",
+  "trust_start": 1,
+  "gullibility": 0.2,
+  "curiosity": 1.0,
+  "dialogue_hooks": [
+    "rumours",
+    "alliances",
+    "betrayals"
+  ],
+  "goods_bias": [
+    "rumours",
+    "spider-silk"
+  ],
+  "quirk": "Answers every question with a question of its own."
+}

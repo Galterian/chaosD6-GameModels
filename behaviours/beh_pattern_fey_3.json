@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_fey_3",
+  "kind": "pattern",
+  "race": "race_fey",
+  "version": "1.0.0",
+  "name": "Trickster Glade",
+  "summary": "Pranksters who test strangers with jokes and riddles; clever guests are adored, dull ones are turned into toads (briefly).",
+  "priorities": [
+    "mischief",
+    "clever games",
+    "fun"
+  ],
+  "raid_bias": "rarely",
+  "diplomacy": "open",
+  "trust_start": 1,
+  "gullibility": 0.5,
+  "curiosity": 1.0,
+  "dialogue_hooks": [
+    "riddles",
+    "pranks",
+    "clever lies"
+  ],
+  "goods_bias": [
+    "fairy luck",
+    "secret paths"
+  ],
+  "quirk": "Hides your boots during the conversation. Always."
+}

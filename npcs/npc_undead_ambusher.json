@@ -1,0 +1,154 @@
+{
+  "schema": "chaosd6.npc/1",
+  "id": "npc_undead_ambusher",
+  "name": "Wandering Shadow",
+  "version": "1.0.0",
+  "race": "race_undead",
+  "role": "ambusher",
+  "home": null,
+  "rescued_from": "npc_undead_wanderer2",
+  "persona": "Once a wanderer of the Undead; a hero walked it home. Now it waits in the village for a friend with a job: it cloaks itself and strikes from nowhere — and it can teach you the trick.",
+  "lines": {
+    "greet": [
+      "You walked me home. I owe you a knife in someone else's back.",
+      "Quiet feet, quiet blade. Who is it?"
+    ],
+    "warn": [
+      "I do not hide for the likes of you."
+    ],
+    "ambush": [
+      "They never see the first cut.",
+      "Now — from the shadows!",
+      "Stay unseen. Wait for my strike."
+    ]
+  },
+  "talk": [
+    {
+      "id": "craft",
+      "ask": "How do you strike unseen?",
+      "say": [
+        "Fire to blur the air, space to fold it around you — Invisibility. Walk in unseen; the first blow breaks the veil, so make it count.",
+        "An Attack, a Block or a spell shows you. Until then they cannot aim at you — not even their beasts see you."
+      ]
+    }
+  ],
+  "agenda": {
+    "uses": "villager",
+    "params": {},
+    "rules": []
+  },
+  "quests": [
+    "quest_undead_trade_invisibility"
+  ],
+  "unit": {
+    "stats": {
+      "vitality": 18,
+      "world": 10,
+      "matter": 16,
+      "will": 8
+    },
+    "life": 5,
+    "actions_per_round": 2,
+    "deck_effects": [
+      "effect_invisibility",
+      "effect_invisibility",
+      "effect_invisibility",
+      "effect_super_force"
+    ],
+    "innate_effect": null,
+    "classes": [
+      "class_rogue"
+    ]
+  },
+  "card": {
+    "name": "Wandering Shadow",
+    "tags": [
+      "npc",
+      "ambusher"
+    ],
+    "resources": {
+      "source": "warlords3_battlecry",
+      "wbc3_name": "Shadow",
+      "wbc3_code": "AUXX",
+      "wbc3_race": "Undead",
+      "match_reason": "Wandering Shadow of the Undead",
+      "confidence": "high",
+      "sprites": {
+        "attack": {
+          "path": "assets/Sprites/Units/Undead/Shadow/Shadow - attack [AUXXa].png",
+          "usage": "8-direction attack, play on action A / skill"
+        },
+        "death": {
+          "path": "assets/Sprites/Units/Undead/Shadow/Shadow - death [AUXXd].png",
+          "usage": "8-direction death, play once"
+        },
+        "fidget": {
+          "path": "assets/Sprites/Units/Undead/Shadow/Shadow - fidget [AUXXf].png",
+          "usage": "8-direction fidget (idle variation)"
+        },
+        "idle": {
+          "path": "assets/Sprites/Units/Undead/Shadow/Shadow - idle [AUXX].png",
+          "usage": "8-direction idle loop (rows = directions, cols = frames; grid in assets/frames.json)"
+        },
+        "info": {
+          "path": "assets/Sprites/Units/Undead/Shadow/Shadow - info [AUXXi].png",
+          "usage": "info panel image: portrait on top, team-coloured icons below"
+        },
+        "walk": {
+          "path": "assets/Sprites/Units/Undead/Shadow/Shadow - walk [AUXXw].png",
+          "usage": "8-direction walk cycle"
+        }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Undead/Shadow/Shadow - Deathblow - Bow before your master.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Bow before your master."
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Undead/Shadow/Shadow - Order 1 - Indeed.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Indeed."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Shadow/Shadow - Order 2 - 'Tis a trifle.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "'Tis a trifle."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Shadow/Shadow - Order 3 - I grow tired of this.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "I grow tired of this."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Undead/Shadow/Shadow - Ready - Darkness arrives!.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Darkness arrives!"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Undead/Shadow/Shadow - Select 1 - What now.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "What now."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Shadow/Shadow - Select 2 - I am ready.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I am ready."
+          },
+          {
+            "path": "assets/Sounds/Units/Undead/Shadow/Shadow - Select 3 - Always ready!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Always ready!"
+          }
+        ]
+      }
+    }
+  }
+}

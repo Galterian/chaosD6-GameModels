@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_plaguelords_4",
+  "kind": "pattern",
+  "race": "race_plaguelords",
+  "version": "1.0.0",
+  "name": "Whispering Sewers",
+  "summary": "Hidden schemers who spread rumours as well as rats, trading secrets for slow ruin.",
+  "priorities": [
+    "secret influence",
+    "corrupt from within",
+    "patience"
+  ],
+  "raid_bias": "rarely",
+  "diplomacy": "scheming",
+  "trust_start": -1,
+  "gullibility": 0.3,
+  "curiosity": 0.8,
+  "dialogue_hooks": [
+    "secrets",
+    "weak points",
+    "rumours"
+  ],
+  "goods_bias": [
+    "rats",
+    "cures"
+  ],
+  "quirk": "Every rat in the village seems to be listening."
+}

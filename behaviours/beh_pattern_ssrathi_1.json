@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_ssrathi_1",
+  "kind": "pattern",
+  "race": "race_ssrathi",
+  "version": "1.0.0",
+  "name": "Sun Temple",
+  "summary": "Priests of the sun keep the records and judge every stranger's past before speaking.",
+  "priorities": [
+    "the records",
+    "the sun rites",
+    "judgement"
+  ],
+  "raid_bias": "rarely",
+  "diplomacy": "wary",
+  "trust_start": 0,
+  "gullibility": 0.2,
+  "curiosity": 0.7,
+  "dialogue_hooks": [
+    "the records",
+    "omens",
+    "past deeds"
+  ],
+  "goods_bias": [
+    "temple blessings",
+    "records"
+  ],
+  "quirk": "Reads aloud everything the records say about you before saying hello."
+}

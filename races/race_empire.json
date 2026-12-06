@@ -2,7 +2,7 @@
   "schema": "chaosd6.race/1",
   "id": "race_empire",
   "name": "Empire",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "alignment": "good",
   "temper": "Practical, loud and loyal to the Lion Throne; they pay for help in bread, steel and favours.",
   "village": "vil_empire",
@@ -84,7 +84,8 @@
     "npc_empire_ballista",
     "npc_empire_ram",
     "npc_empire_diplomat",
-    "npc_empire_mason"
+    "npc_empire_mason",
+    "npc_empire_ambusher"
   ],
   "card": {
     "name": "Empire",
@@ -98,5 +99,6 @@
     }
   },
   "wbc3_race": "Empire",
-  "alignment_pct": 70
+  "alignment_pct": 70,
+  "ruler_title": "Governor"
 }

@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_knights_1",
+  "kind": "pattern",
+  "race": "race_knights",
+  "version": "1.0.0",
+  "name": "Order of the Grail",
+  "summary": "A holy order on a sacred quest, pious and gentle, offering aid to all who seek it humbly.",
+  "priorities": [
+    "the holy quest",
+    "charity",
+    "faith"
+  ],
+  "raid_bias": "den",
+  "diplomacy": "open",
+  "trust_start": 2,
+  "gullibility": 0.4,
+  "curiosity": 0.6,
+  "dialogue_hooks": [
+    "the quest",
+    "faith",
+    "the needy"
+  ],
+  "goods_bias": [
+    "holy blessings",
+    "escort"
+  ],
+  "quirk": "Kneels to pray before every meal, every fight and every bargain."
+}

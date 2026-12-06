@@ -1,0 +1,40 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_persona_11_dutiful_sergeant",
+  "kind": "personality",
+  "version": "1.0.0",
+  "step": 11,
+  "alignment_pct": 70,
+  "name": "The Dutiful Sergeant",
+  "summary": "Practical, loyal and fair; does the job, follows orders, looks after their people.",
+  "traits": [
+    "loyal",
+    "practical",
+    "fair",
+    "stubborn"
+  ],
+  "honesty": 0.8,
+  "gullibility": 0.4,
+  "curiosity": 0.5,
+  "temper": "calm",
+  "speech": {
+    "style": "Brisk, plain and practical.",
+    "emoji": [
+      "🛡️",
+      "🍞"
+    ]
+  },
+  "asks": [
+    "threats",
+    "orders",
+    "supplies"
+  ],
+  "likes_in_others": [
+    "reliability",
+    "hard work"
+  ],
+  "hates_in_others": [
+    "laziness",
+    "disloyalty"
+  ]
+}

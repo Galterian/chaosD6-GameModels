@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_high_elves_4",
+  "kind": "pattern",
+  "race": "race_high_elves",
+  "version": "1.0.0",
+  "name": "Ancient House",
+  "summary": "An old noble house proud of its lineage, playing long political games among the elven realms.",
+  "priorities": [
+    "lineage",
+    "influence",
+    "the realm's future"
+  ],
+  "raid_bias": "village",
+  "diplomacy": "scheming",
+  "trust_start": -1,
+  "gullibility": 0.2,
+  "curiosity": 0.7,
+  "dialogue_hooks": [
+    "lineage",
+    "alliances",
+    "old debts"
+  ],
+  "goods_bias": [
+    "wisdom and counsel",
+    "artefacts"
+  ],
+  "quirk": "Recites its family tree; it takes a while."
+}

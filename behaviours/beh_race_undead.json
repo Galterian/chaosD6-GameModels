@@ -1,0 +1,86 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_race_undead",
+  "kind": "race",
+  "race": "race_undead",
+  "version": "1.0.0",
+  "summary": "The restless dead who hold no grudge and feel no mercy; every living guest is one they have not met yet. They are patient, morbidly polite and endlessly hungry for the living world they lost.",
+  "values": [
+    "the eternal",
+    "the master's will",
+    "patience beyond death",
+    "order in the grave"
+  ],
+  "fears": [
+    "holy light",
+    "true death",
+    "being forgotten"
+  ],
+  "wants": [
+    "the living",
+    "knowledge of ancient tombs",
+    "souls",
+    "where the temples are"
+  ],
+  "speech": {
+    "tone": "Hollow, polite and slow, with dry gallows humour.",
+    "phrases": [
+      "We have all the time in the world. 💀",
+      "Do come in. Stay… forever. ⚰️",
+      "Your warmth is… distracting. 🦴",
+      "Death is only the beginning, friend.",
+      "Bones remember. 🕯️"
+    ],
+    "emoji": [
+      "💀",
+      "⚰️",
+      "🦴",
+      "🕯️",
+      "👻"
+    ]
+  },
+  "trade": {
+    "likes": [
+      "souls",
+      "bones and grave-goods",
+      "ancient lore",
+      "death-aspected cards"
+    ],
+    "offers": [
+      "undead servants",
+      "necromantic secrets",
+      "grave-goods",
+      "curses"
+    ]
+  },
+  "intrigue": {
+    "trusts": [
+      "the master",
+      "the dead"
+    ],
+    "distrusts": [
+      "priests",
+      "the living",
+      "the light"
+    ],
+    "on_lie": "Notes it calmly; they will wait centuries to collect."
+  },
+  "asks": [
+    "where the living gather",
+    "temples and holy sites",
+    "ancient tombs",
+    "heroes who fight the dead"
+  ],
+  "quiz_themes": [
+    "the master necromancer",
+    "the cycle of undeath",
+    "tomb rites",
+    "why light burns",
+    "the patience of the dead"
+  ],
+  "interview": [
+    "A living child befriends you. Spare or serve the master?",
+    "You remember your old family. Visit them or forget them?",
+    "The master offers you true death as a reward. Accept?"
+  ]
+}

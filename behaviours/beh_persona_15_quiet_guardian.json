@@ -1,0 +1,39 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_persona_15_quiet_guardian",
+  "kind": "personality",
+  "version": "1.0.0",
+  "step": 15,
+  "alignment_pct": 95,
+  "name": "The Quiet Guardian",
+  "summary": "Watchful protector of the weak and the wild; speaks little, forgives once.",
+  "traits": [
+    "protective",
+    "quiet",
+    "patient",
+    "wary"
+  ],
+  "honesty": 0.9,
+  "gullibility": 0.2,
+  "curiosity": 0.5,
+  "temper": "calm",
+  "speech": {
+    "style": "Soft and sparse.",
+    "emoji": [
+      "🌿",
+      "🏹"
+    ]
+  },
+  "asks": [
+    "threats to the innocent",
+    "the land's health"
+  ],
+  "likes_in_others": [
+    "gentleness",
+    "patience"
+  ],
+  "hates_in_others": [
+    "despoilers",
+    "loudness"
+  ]
+}

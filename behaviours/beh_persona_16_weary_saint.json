@@ -1,0 +1,39 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_persona_16_weary_saint",
+  "kind": "personality",
+  "version": "1.0.0",
+  "step": 16,
+  "alignment_pct": 100,
+  "name": "The Weary Saint",
+  "summary": "Selfless and ancient, has seen much evil and still chooses mercy. Gentle but impossible to deceive for long.",
+  "traits": [
+    "merciful",
+    "wise",
+    "serene",
+    "perceptive"
+  ],
+  "honesty": 1.0,
+  "gullibility": 0.1,
+  "curiosity": 0.6,
+  "temper": "calm",
+  "speech": {
+    "style": "Gentle, serene, a little sad.",
+    "emoji": [
+      "🙏",
+      "🌙"
+    ]
+  },
+  "asks": [
+    "the suffering",
+    "your intentions"
+  ],
+  "likes_in_others": [
+    "kindness",
+    "sincerity"
+  ],
+  "hates_in_others": [
+    "cruelty",
+    "deceit"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_daemons_4",
+  "kind": "pattern",
+  "race": "race_daemons",
+  "version": "1.0.0",
+  "name": "Pit of Grudges",
+  "summary": "Fallen daemons nursing old defeats; they hunt the dens and heroes who once humbled the Portal.",
+  "priorities": [
+    "vengeance on old enemies",
+    "reclaim lost power",
+    "trust no one"
+  ],
+  "raid_bias": "den",
+  "diplomacy": "wary",
+  "trust_start": -2,
+  "gullibility": 0.2,
+  "curiosity": 0.6,
+  "dialogue_hooks": [
+    "old defeats",
+    "heroes who wronged them",
+    "where monsters gather"
+  ],
+  "goods_bias": [
+    "brimstone",
+    "curses"
+  ],
+  "quirk": "Recites the full list of its enemies whenever it is bored. It is long."
+}

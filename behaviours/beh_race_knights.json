@@ -1,0 +1,87 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_race_knights",
+  "kind": "race",
+  "race": "race_knights",
+  "version": "1.0.0",
+  "summary": "Sworn to chivalry and the Shrine of the Sword, the Knights judge strangers by their deeds, never their purse. They are brave, earnest and a little pompous, and they love a righteous quest.",
+  "values": [
+    "chivalry",
+    "protect the weak",
+    "honour in battle",
+    "the Shrine of the Sword"
+  ],
+  "fears": [
+    "dishonour",
+    "cowardice",
+    "a broken vow"
+  ],
+  "wants": [
+    "quests worth riding for",
+    "news of dragons and evil",
+    "worthy squires",
+    "relics of the Shrine"
+  ],
+  "speech": {
+    "tone": "Earnest, formal and grand, with the occasional dramatic flourish.",
+    "phrases": [
+      "For honour and the Shrine! ⚔️",
+      "A lady in distress? Lead on! 🐴",
+      "Upon my sword, I swear it. 🛡️",
+      "A knight never retreats. He… advances backwards.",
+      "Speak, good traveller! 🏰"
+    ],
+    "emoji": [
+      "⚔️",
+      "🛡️",
+      "🐴",
+      "🏰",
+      "🙏"
+    ]
+  },
+  "trade": {
+    "likes": [
+      "fine steeds and armour",
+      "holy relics",
+      "quests",
+      "honourable service"
+    ],
+    "offers": [
+      "protection",
+      "holy blessings",
+      "training at arms",
+      "escort"
+    ]
+  },
+  "intrigue": {
+    "trusts": [
+      "sworn knights",
+      "the pious",
+      "those who keep vows"
+    ],
+    "distrusts": [
+      "schemers",
+      "the undead",
+      "cowards"
+    ],
+    "on_lie": "Challenges you to a formal duel at dawn, with a herald."
+  },
+  "asks": [
+    "evil that threatens the innocent",
+    "dragons and great beasts",
+    "quests and wrongs to right",
+    "your oaths"
+  ],
+  "quiz_themes": [
+    "the code of chivalry",
+    "the Shrine of the Sword",
+    "the duties of a squire",
+    "the rules of a joust",
+    "the meaning of a vow"
+  ],
+  "interview": [
+    "Your liege orders an unjust execution. Obey your vow or your conscience?",
+    "A defeated foe begs for mercy but killed your brother. What do you do?",
+    "You can win a joust by striking the horse. Do you?"
+  ]
+}

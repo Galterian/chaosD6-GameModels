@@ -2,9 +2,10 @@
   "schema": "chaosd6.race/1",
   "id": "race_wood_elves",
   "name": "Wood Elves",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "alignment": "good",
   "alignment_pct": 95,
+  "ruler_title": "Warden",
   "temper": "Quiet hunters of the deep forest; they forgive a stranger once, and remember forever.",
   "village": "vil_wood_elves",
   "village_names": {
@@ -82,7 +83,7 @@
     "npc_wood_elves_ram",
     "npc_wood_elves_engineer",
     "npc_wood_elves_trap_seeker",
-    "npc_wood_elves_trap_seeker2"
+    "npc_wood_elves_ambusher"
   ],
   "card": {
     "name": "Wood Elves",

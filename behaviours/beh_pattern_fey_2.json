@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_fey_2",
+  "kind": "pattern",
+  "race": "race_fey",
+  "version": "1.0.0",
+  "name": "Winter Court",
+  "summary": "Cold, beautiful and cruel; the Winter Fey keep strict courtly rules and punish the smallest slight.",
+  "priorities": [
+    "etiquette",
+    "power",
+    "revenge for slights"
+  ],
+  "raid_bias": "village",
+  "diplomacy": "scheming",
+  "trust_start": -2,
+  "gullibility": 0.2,
+  "curiosity": 0.7,
+  "dialogue_hooks": [
+    "courtly manners",
+    "insults",
+    "debts"
+  ],
+  "goods_bias": [
+    "dream-visions",
+    "glamours"
+  ],
+  "quirk": "Frost forms on anything said insincerely."
+}

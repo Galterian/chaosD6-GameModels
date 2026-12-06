@@ -2,7 +2,7 @@
   "schema": "chaosd6.monster/2",
   "id": "mon_pathrazer_of_ulamog",
   "name": "Pathrazer of Ulamog",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "race": "Daemons",
   "temper": "Pathrazer of Ulamog: brute.",
   "agenda": {
@@ -110,7 +110,7 @@
       },
       "wbc3_wiki": "https://etheria.fandom.com/wiki/Daemon_(Army)/1.03"
     },
-    "version": "1.1.0",
+    "version": "1.2.0",
     "data": {
       "stats": {
         "vitality": 15,
@@ -128,7 +128,7 @@
       },
       "deck_effects": [
         "effect_harm",
-        "effect_super_force",
+        "effect_mind_blast",
         "effect_potion_brew",
         "effect_combustion"
       ]
@@ -137,7 +137,7 @@
       "mon_rhox_brute"
     ],
     "logic": {
-      "description": "Pathrazer of Ulamog (brute) — stats V15/W8/M12/Wi15, Σ 50, life 5 = round(Σ/10). Vitality (elem_vitality) is its highest stat (15), so under Rule 21 casts of those elements lose most of their delta against it (max(caster − 15, 0) per element, Σ/10 rounded half up); World (Souls, Time, Space) is weakest (8) and hurts it most. A Summoning / Resurrect must bank 50 stat points to take it (stat_buy_paid). 3 action(s) per round. dice_pattern null = default BMAP 4d6 (Rule 5: one green Block, one blue/white Move, one red Attack, one black Posture die; the highest face is the action; the engine deals it an 11-card 6A/3M/1P/1B action deck in that spirit). When Posture wins it may pick an effect from its hand and skips the dice until every element is emitted. No innate effect: its hand holds only the effects that were lying on its tile (Rule 3). Rider: +1 damage whenever its revealed action is Posture (black) (P), on top of the resolution-matrix damage (rps_edge). Rule 3: once awakened it defends its tile, never leaves it, attacks any character in contact, regenerates to full when no enemy is in contact, and the next enemy player (after the one in contact) controls it. If a Summoning (∀ bind) or Resurrect takes it, it becomes the owner's ally (its alliance flips to the owner's side), follows the owner (closes the gap, fights only what is in reach) and when the permanent that holds it falls it vanishes (companion), falls again (raised) or returns to its own side (bound). Deck effects (user rulings 2026-11-15, rule_monster_deck_effects): its deck holds the 4 thematic effect cards Harm (effect_harm), Super force (effect_super_force), Potion brew (effect_potion_brew), Combustion (effect_combustion) (data.deck_effects, picked by game/monster-deck.mjs pickThematicEffects: AI-castable, affordable for its stats under monster_effect_affordable, 2 damage + 1 defensive + the best remaining, scored by stats, tags, name and innate effect) plus data.monster_deck.random random playable effects fixed per monster instance (seed: map seed, peer label, creature id) — 11 actions + 4 skills + 6 effects = 21 cards. Once awake npcPlan casts the affordable ones on Posture / Empty Posture (game/monster-deck.mjs npcCastChoice: damage on an enemy in reach, defence with an enemy within 2, control on an enemy in contact), continues a cast without moving (Rule 19) and recycles an unusable effect card to its discard pile when no action card is left in hand. Summons keep the 15-card deck.",
+      "description": "Pathrazer of Ulamog (brute) — stats V15/W8/M12/Wi15, Σ 50, life 5 = round(Σ/10). Vitality (elem_vitality) is its highest stat (15), so under Rule 21 casts of those elements lose most of their delta against it (max(caster − 15, 0) per element, Σ/10 rounded half up); World (Souls, Time, Space) is weakest (8) and hurts it most. A Summoning / Resurrect must bank 50 stat points to take it (stat_buy_paid). 3 action(s) per round. dice_pattern null = default BMAP 4d6 (Rule 5: one green Block, one blue/white Move, one red Attack, one black Posture die; the highest face is the action; the engine deals it an 11-card 6A/3M/1P/1B action deck in that spirit). When Posture wins it may pick an effect from its hand and skips the dice until every element is emitted. No innate effect: its hand holds only the effects that were lying on its tile (Rule 3). Rider: +1 damage whenever its revealed action is Posture (black) (P), on top of the resolution-matrix damage (rps_edge). Rule 3: once awakened it defends its tile, never leaves it, attacks any character in contact, regenerates to full when no enemy is in contact, and the next enemy player (after the one in contact) controls it. If a Summoning (∀ bind) or Resurrect takes it, it becomes the owner's ally (its alliance flips to the owner's side), follows the owner (closes the gap, fights only what is in reach) and when the permanent that holds it falls it vanishes (companion), falls again (raised) or returns to its own side (bound). Deck effects (user rulings 2026-11-15, rule_monster_deck_effects): its deck holds the 4 thematic effect cards Harm (effect_harm), Mind Blast (effect_mind_blast), Potion brew (effect_potion_brew), Combustion (effect_combustion) (data.deck_effects, picked by game/monster-deck.mjs pickThematicEffects: AI-castable, affordable for its stats under monster_effect_affordable, 2 damage + 1 defensive + the best remaining, scored by stats, tags, name and innate effect) plus data.monster_deck.random random playable effects fixed per monster instance (seed: map seed, peer label, creature id) — 11 actions + 4 skills + 6 effects = 21 cards. Once awake npcPlan casts the affordable ones on Posture / Empty Posture (game/monster-deck.mjs npcCastChoice: damage on an enemy in reach, defence with an enemy within 2, control on an enemy in contact), continues a cast without moving (Rule 19) and recycles an unusable effect card to its discard pile when no action card is left in hand. Summons keep the 15-card deck.",
       "prerequisites": [
         {
           "id": "awake",

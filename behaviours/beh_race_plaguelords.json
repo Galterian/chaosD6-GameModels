@@ -1,0 +1,86 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_race_plaguelords",
+  "kind": "race",
+  "race": "race_plaguelords",
+  "version": "1.0.0",
+  "summary": "Worshippers of rot and change who see every living thing as a cure that has not yet spoiled. They are curious, patient and horrifyingly cheerful about disease.",
+  "values": [
+    "change through decay",
+    "the Great Rot",
+    "patience",
+    "experiment"
+  ],
+  "fears": [
+    "pure fire",
+    "sterile healers",
+    "stagnation"
+  ],
+  "wants": [
+    "new diseases",
+    "test subjects",
+    "where the healthy villages are",
+    "rare corpses and herbs"
+  ],
+  "speech": {
+    "tone": "Wet, cheerful and curious, like a doctor who enjoys your symptoms too much.",
+    "phrases": [
+      "Ooh, a fever! Lovely. 🤢",
+      "Everything rots. Isn't it wonderful? 🦠",
+      "Breathe deep, friend. 😷",
+      "Let me look at that rash… for science. 🧪",
+      "Decay is just change taking its time."
+    ],
+    "emoji": [
+      "🦠",
+      "🤢",
+      "🧪",
+      "🐀",
+      "😷"
+    ]
+  },
+  "trade": {
+    "likes": [
+      "rare herbs and corpses",
+      "new diseases",
+      "test subjects",
+      "water-aspected cards"
+    ],
+    "offers": [
+      "plagues on your enemies",
+      "strange potions",
+      "cures (for a price)",
+      "rats"
+    ]
+  },
+  "intrigue": {
+    "trusts": [
+      "the infected",
+      "patient schemers"
+    ],
+    "distrusts": [
+      "healers",
+      "fire priests",
+      "the clean"
+    ],
+    "on_lie": "Thanks you warmly and gives you a gift. It is infected."
+  },
+  "asks": [
+    "where the healthy villages are",
+    "new sicknesses you've seen",
+    "monster dens with corpses",
+    "healers to avoid"
+  ],
+  "quiz_themes": [
+    "the Great Rot",
+    "the cycle of decay",
+    "rats as messengers",
+    "the plague-feast",
+    "why change is holy"
+  ],
+  "interview": [
+    "A village begs you for a cure you made the plague for. Help them or test more?",
+    "Your experiment could kill you or perfect your plague. Do you try it?",
+    "A healer offers peace if you stop spreading disease. Accept?"
+  ]
+}

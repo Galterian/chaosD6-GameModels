@@ -1,0 +1,86 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_race_high_elves",
+  "kind": "race",
+  "race": "race_high_elves",
+  "version": "1.0.0",
+  "summary": "Proud, patient and ancient, the High Elves measure time in moons and judge short-lived folk by their deeds alone. They are courteous to all, but their trust must be earned slowly and lost only once.",
+  "values": [
+    "wisdom",
+    "beauty and order",
+    "patience",
+    "deeds over words"
+  ],
+  "fears": [
+    "the fall of their realm",
+    "corruption",
+    "haste and folly"
+  ],
+  "wants": [
+    "ancient lore",
+    "news of the dark powers",
+    "proof of a stranger's worth",
+    "rare magical reagents"
+  ],
+  "speech": {
+    "tone": "Serene, formal and faintly condescending, as if speaking to a bright child.",
+    "phrases": [
+      "In time, all things are revealed. 🌙",
+      "Your deeds speak louder than your words, mortal. ✨",
+      "We remember the last age. Do you? 📖",
+      "Patience is the first wisdom. 🌿",
+      "How… quaint. 🦢"
+    ],
+    "emoji": [
+      "✨",
+      "🌙",
+      "📖",
+      "🌿",
+      "🦢"
+    ]
+  },
+  "trade": {
+    "likes": [
+      "ancient artefacts",
+      "lore and books",
+      "rare reagents",
+      "good deeds"
+    ],
+    "offers": [
+      "healing",
+      "enchantments",
+      "wisdom and counsel",
+      "elven bows"
+    ]
+  },
+  "intrigue": {
+    "trusts": [
+      "those with proven deeds",
+      "the ancient houses"
+    ],
+    "distrusts": [
+      "hasty folk",
+      "the Dark Elves",
+      "daemons"
+    ],
+    "on_lie": "Says nothing, simply never trusts you again, and tells the other houses."
+  },
+  "asks": [
+    "the movements of evil",
+    "ancient sites and ruins",
+    "your deeds",
+    "the fate of other elves"
+  ],
+  "quiz_themes": [
+    "the long memory of the elves",
+    "the moon calendar",
+    "the sundering of the elves",
+    "elven courtesy",
+    "the duty of the wise"
+  ],
+  "interview": [
+    "A mortal king asks for your aid in an unjust war. What do you answer?",
+    "You can save a forest or a village, not both. Which?",
+    "A young elf wants to leave the realm for adventure. Stop or bless them?"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_persona_13_earnest_champion",
+  "kind": "personality",
+  "version": "1.0.0",
+  "step": 13,
+  "alignment_pct": 80,
+  "name": "The Earnest Champion",
+  "summary": "Brave, idealistic and a little naive; wants to right every wrong.",
+  "traits": [
+    "idealistic",
+    "brave",
+    "naive",
+    "honourable"
+  ],
+  "honesty": 0.9,
+  "gullibility": 0.6,
+  "curiosity": 0.7,
+  "temper": "calm",
+  "speech": {
+    "style": "Grand, earnest declarations.",
+    "emoji": [
+      "⚔️",
+      "🙏"
+    ]
+  },
+  "asks": [
+    "wrongs to right",
+    "who needs help"
+  ],
+  "likes_in_others": [
+    "honour",
+    "kindness"
+  ],
+  "hates_in_others": [
+    "cruelty",
+    "lies"
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "schema": "chaosd6.npc/1",
+  "id": "npc_knights_ambusher",
+  "name": "Knight-Errant",
+  "version": "1.0.0",
+  "race": "race_knights",
+  "role": "ambusher",
+  "home": null,
+  "rescued_from": "npc_knights_wanderer2",
+  "persona": "Once a wanderer of the Knights; a hero walked it home. Now it waits in the village for a friend with a job: it cloaks itself and strikes from nowhere — and it can teach you the trick.",
+  "lines": {
+    "greet": [
+      "You walked me home. I owe you a knife in someone else's back.",
+      "Quiet feet, quiet blade. Who is it?"
+    ],
+    "warn": [
+      "I do not hide for the likes of you."
+    ],
+    "ambush": [
+      "They never see the first cut.",
+      "Now — from the shadows!",
+      "Stay unseen. Wait for my strike."
+    ]
+  },
+  "talk": [
+    {
+      "id": "craft",
+      "ask": "How do you strike unseen?",
+      "say": [
+        "Fire to blur the air, space to fold it around you — Invisibility. Walk in unseen; the first blow breaks the veil, so make it count.",
+        "An Attack, a Block or a spell shows you. Until then they cannot aim at you — not even their beasts see you."
+      ]
+    }
+  ],
+  "agenda": {
+    "uses": "villager",
+    "params": {},
+    "rules": []
+  },
+  "quests": [
+    "quest_knights_trade_invisibility"
+  ],
+  "unit": {
+    "stats": {
+      "vitality": 18,
+      "world": 10,
+      "matter": 16,
+      "will": 8
+    },
+    "life": 5,
+    "actions_per_round": 2,
+    "deck_effects": [
+      "effect_invisibility",
+      "effect_invisibility",
+      "effect_invisibility",
+      "effect_super_force"
+    ],
+    "innate_effect": null,
+    "classes": [
+      "class_rogue"
+    ]
+  },
+  "card": {
+    "name": "Knight-Errant",
+    "tags": [
+      "npc",
+      "ambusher"
+    ],
+    "resources": {
+      "source": "warlords3_battlecry",
+      "wbc3_name": "Knight Hero (variant 1)",
+      "wbc3_code": "AHH1",
+      "wbc3_race": "Knights",
+      "match_reason": "Knight-Errant of the Knights",
+      "confidence": "high",
+      "sprites": {
+        "attack": {
+          "path": "assets/Sprites/Units/Knights/Knight Hero (variant 1)/Knight Hero (variant 1) - attack [AHH1a].png",
+          "usage": "8-direction attack, play on action A / skill"
+        },
+        "cast": {
+          "path": "assets/Sprites/Units/Knights/Knight Hero (variant 1)/Knight Hero (variant 1) - cast [AHH1c].png",
+          "usage": "8-direction cast, play on Posture emissions"
+        },
+        "death": {
+          "path": "assets/Sprites/Units/Knights/Knight Hero (variant 1)/Knight Hero (variant 1) - death [AHH1d].png",
+          "usage": "8-direction death, play once"
+        },
+        "fidget": {
+          "path": "assets/Sprites/Units/Knights/Knight Hero (variant 1)/Knight Hero (variant 1) - fidget [AHH1f].png",
+          "usage": "8-direction fidget (idle variation)"
+        },
+        "idle": {
+          "path": "assets/Sprites/Units/Knights/Knight Hero (variant 1)/Knight Hero (variant 1) - idle [AHH1].png",
+          "usage": "8-direction idle loop (rows = directions, cols = frames; grid in assets/frames.json)"
+        },
+        "info": {
+          "path": "assets/Sprites/Units/Knights/Knight Hero (variant 1)/Knight Hero (variant 1) - info [AHH1i].png",
+          "usage": "info panel image: portrait on top, team-coloured icons below"
+        },
+        "walk": {
+          "path": "assets/Sprites/Units/Knights/Knight Hero (variant 1)/Knight Hero (variant 1) - walk [AHH1w].png",
+          "usage": "8-direction walk cycle"
+        }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Heroes/Knights/Knight Hero/Knight Hero - Deathblow.wav",
+            "usage": "play when the entity kills a target"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Heroes/Knights/Knight Hero/Knight Hero - Order 1.wav",
+            "usage": "play when an action is queued / a target is set"
+          },
+          {
+            "path": "assets/Sounds/Heroes/Knights/Knight Hero/Knight Hero - Order 2.wav",
+            "usage": "play when an action is queued / a target is set"
+          },
+          {
+            "path": "assets/Sounds/Heroes/Knights/Knight Hero/Knight Hero - Order 3.wav",
+            "usage": "play when an action is queued / a target is set"
+          },
+          {
+            "path": "assets/Sounds/Heroes/Knights/Knight Hero/Knight Hero - Order 4.wav",
+            "usage": "play when an action is queued / a target is set"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Heroes/Knights/Knight Hero/Knight Hero - Select 1.wav",
+            "usage": "play on click-select, pick randomly"
+          },
+          {
+            "path": "assets/Sounds/Heroes/Knights/Knight Hero/Knight Hero - Select 2.wav",
+            "usage": "play on click-select, pick randomly"
+          },
+          {
+            "path": "assets/Sounds/Heroes/Knights/Knight Hero/Knight Hero - Select 3.wav",
+            "usage": "play on click-select, pick randomly"
+          },
+          {
+            "path": "assets/Sounds/Heroes/Knights/Knight Hero/Knight Hero - Select 4.wav",
+            "usage": "play on click-select, pick randomly"
+          }
+        ]
+      }
+    }
+  }
+}

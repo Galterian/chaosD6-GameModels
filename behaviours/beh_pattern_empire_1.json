@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_empire_1",
+  "kind": "pattern",
+  "race": "race_empire",
+  "version": "1.0.0",
+  "name": "Lion Throne Garrison",
+  "summary": "A military post run by the book; drills at dawn, raids on schedule, and every stranger is a potential recruit or spy.",
+  "priorities": [
+    "defend the realm",
+    "discipline",
+    "recruit"
+  ],
+  "raid_bias": "den",
+  "diplomacy": "wary",
+  "trust_start": 0,
+  "gullibility": 0.3,
+  "curiosity": 0.6,
+  "dialogue_hooks": [
+    "threat reports",
+    "recruitment",
+    "orders from the capital"
+  ],
+  "goods_bias": [
+    "soldiers for hire",
+    "maps"
+  ],
+  "quirk": "Salutes everything, including the village goat."
+}

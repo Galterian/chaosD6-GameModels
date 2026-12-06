@@ -2,11 +2,11 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_knights_wanderer",
   "name": "Dancing Sword",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_knights",
   "role": "wanderer",
   "home": null,
-  "persona": "Walks the wide circle around the villages of the Knights.",
+  "persona": "Walks the wide circle around the villages of the Knights. A rogue of the roads: it cloaks itself (Invisibility) from those it counts as foes.",
   "lines": {
     "greet": [
       "Fair road, friend."
@@ -32,12 +32,17 @@
     "life": 5,
     "actions_per_round": 2,
     "deck_effects": [
+      "effect_invisibility",
       "effect_shield",
       "effect_super_force",
       "effect_haste",
-      "effect_shield"
+      "effect_shield",
+      "effect_invisibility"
     ],
-    "innate_effect": null
+    "innate_effect": null,
+    "classes": [
+      "class_rogue"
+    ]
   },
   "card": {
     "name": "Dancing Sword",

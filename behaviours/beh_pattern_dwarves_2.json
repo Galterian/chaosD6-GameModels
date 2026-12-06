@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_dwarves_2",
+  "kind": "pattern",
+  "race": "race_dwarves",
+  "version": "1.0.0",
+  "name": "Merchant Hold",
+  "summary": "A trading hold of bankers and smiths, eager for caravans and fair deals across the land.",
+  "priorities": [
+    "profitable trade",
+    "safe roads",
+    "good relations"
+  ],
+  "raid_bias": "den",
+  "diplomacy": "open",
+  "trust_start": 2,
+  "gullibility": 0.3,
+  "curiosity": 0.7,
+  "dialogue_hooks": [
+    "prices",
+    "caravans",
+    "who pays debts"
+  ],
+  "goods_bias": [
+    "fine weapons",
+    "ale"
+  ],
+  "quirk": "Bites every coin it receives, including the copper ones."
+}

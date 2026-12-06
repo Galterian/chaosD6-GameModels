@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_minotaurs_1",
+  "kind": "pattern",
+  "race": "race_minotaurs",
+  "version": "1.0.0",
+  "name": "Arena Herd",
+  "summary": "The arena rules everything; disputes, trade and leadership are settled by public bouts.",
+  "priorities": [
+    "the arena",
+    "champions",
+    "the herd's honour"
+  ],
+  "raid_bias": "both",
+  "diplomacy": "open",
+  "trust_start": 1,
+  "gullibility": 0.3,
+  "curiosity": 0.6,
+  "dialogue_hooks": [
+    "bouts",
+    "champions",
+    "challenges"
+  ],
+  "goods_bias": [
+    "arena champions",
+    "trophies"
+  ],
+  "quirk": "Every conversation ends with a friendly shove to test your footing."
+}

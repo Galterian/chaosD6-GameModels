@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_orcs_1",
+  "kind": "pattern",
+  "race": "race_orcs",
+  "version": "1.0.0",
+  "name": "Warboss Camp",
+  "summary": "A warlike camp under a strong boss, always ready to raid whatever looks weakest this week.",
+  "priorities": [
+    "loot",
+    "the boss's glory",
+    "fight"
+  ],
+  "raid_bias": "both",
+  "diplomacy": "warlike",
+  "trust_start": -1,
+  "gullibility": 0.4,
+  "curiosity": 0.5,
+  "dialogue_hooks": [
+    "raids",
+    "who's weak",
+    "loot"
+  ],
+  "goods_bias": [
+    "mercenary muscle",
+    "weapons"
+  ],
+  "quirk": "The boss changes every few days; nobody bothers learning names."
+}

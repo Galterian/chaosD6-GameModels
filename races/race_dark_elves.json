@@ -2,9 +2,10 @@
   "schema": "chaosd6.race/1",
   "id": "race_dark_elves",
   "name": "Dark Elves",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "alignment": "evil",
   "alignment_pct": 30,
+  "ruler_title": "Sovereign",
   "temper": "Elegant, cruel and clever; the Dark Elves smile at every guest and count the cost of each smile.",
   "village": "vil_dark_elves",
   "village_names": {
@@ -82,7 +83,7 @@
     "npc_dark_elves_ram",
     "npc_dark_elves_engineer",
     "npc_dark_elves_trap_seeker",
-    "npc_dark_elves_trap_seeker2"
+    "npc_dark_elves_ambusher"
   ],
   "card": {
     "name": "Dark Elves",

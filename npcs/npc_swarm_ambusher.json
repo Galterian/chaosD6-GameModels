@@ -1,0 +1,138 @@
+{
+  "schema": "chaosd6.npc/1",
+  "id": "npc_swarm_ambusher",
+  "name": "Wild Scorpion",
+  "version": "1.0.0",
+  "race": "race_swarm",
+  "role": "ambusher",
+  "home": null,
+  "rescued_from": "npc_swarm_wanderer2",
+  "persona": "Once a wanderer of the Swarm; a hero walked it home. Now it waits in the village for a friend with a job: it cloaks itself and strikes from nowhere — and it can teach you the trick.",
+  "lines": {
+    "greet": [
+      "You walked me home. I owe you a knife in someone else's back.",
+      "Quiet feet, quiet blade. Who is it?"
+    ],
+    "warn": [
+      "I do not hide for the likes of you."
+    ],
+    "ambush": [
+      "They never see the first cut.",
+      "Now — from the shadows!",
+      "Stay unseen. Wait for my strike."
+    ]
+  },
+  "talk": [
+    {
+      "id": "craft",
+      "ask": "How do you strike unseen?",
+      "say": [
+        "Fire to blur the air, space to fold it around you — Invisibility. Walk in unseen; the first blow breaks the veil, so make it count.",
+        "An Attack, a Block or a spell shows you. Until then they cannot aim at you — not even their beasts see you."
+      ]
+    }
+  ],
+  "agenda": {
+    "uses": "villager",
+    "params": {},
+    "rules": []
+  },
+  "quests": [
+    "quest_swarm_trade_invisibility"
+  ],
+  "unit": {
+    "stats": {
+      "vitality": 18,
+      "world": 10,
+      "matter": 16,
+      "will": 8
+    },
+    "life": 5,
+    "actions_per_round": 2,
+    "deck_effects": [
+      "effect_invisibility",
+      "effect_invisibility",
+      "effect_invisibility",
+      "effect_super_force"
+    ],
+    "innate_effect": null,
+    "classes": [
+      "class_rogue"
+    ]
+  },
+  "card": {
+    "name": "Wild Scorpion",
+    "tags": [
+      "npc",
+      "ambusher"
+    ],
+    "resources": {
+      "source": "warlords3_battlecry",
+      "wbc3_name": "Scorpion",
+      "wbc3_code": "ARIX",
+      "wbc3_race": "Swarm",
+      "match_reason": "Wild Scorpion of the Swarm",
+      "confidence": "high",
+      "sprites": {
+        "attack": {
+          "path": "assets/Sprites/Units/Swarm/Scorpion/Scorpion - attack [ARIXa].png",
+          "usage": "8-direction attack, play on action A / skill"
+        },
+        "death": {
+          "path": "assets/Sprites/Units/Swarm/Scorpion/Scorpion - death [ARIXd].png",
+          "usage": "8-direction death, play once"
+        },
+        "fidget": {
+          "path": "assets/Sprites/Units/Swarm/Scorpion/Scorpion - fidget [ARIXf].png",
+          "usage": "8-direction fidget (idle variation)"
+        },
+        "idle": {
+          "path": "assets/Sprites/Units/Swarm/Scorpion/Scorpion - idle [ARIX].png",
+          "usage": "8-direction idle loop (rows = directions, cols = frames; grid in assets/frames.json)"
+        },
+        "info": {
+          "path": "assets/Sprites/Units/Swarm/Scorpion/Scorpion - info [ARIXi].png",
+          "usage": "info panel image: portrait on top, team-coloured icons below"
+        },
+        "walk": {
+          "path": "assets/Sprites/Units/Swarm/Scorpion/Scorpion - walk [ARIXw].png",
+          "usage": "8-direction walk cycle"
+        }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Swarm/Scorpion/Scorpion - Deathblow.wav",
+            "usage": "play when the entity kills a target"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Swarm/Scorpion/Scorpion - Order 1.wav",
+            "usage": "play when an action is queued / a target is set"
+          },
+          {
+            "path": "assets/Sounds/Units/Swarm/Scorpion/Scorpion - Order 2.wav",
+            "usage": "play when an action is queued / a target is set"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Swarm/Scorpion/Scorpion - Ready.wav",
+            "usage": "play when the entity spawns / is recruited"
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Swarm/Scorpion/Scorpion - Select 1.wav",
+            "usage": "play on click-select, pick randomly"
+          },
+          {
+            "path": "assets/Sounds/Units/Swarm/Scorpion/Scorpion - Select 2.wav",
+            "usage": "play on click-select, pick randomly"
+          }
+        ]
+      }
+    }
+  }
+}

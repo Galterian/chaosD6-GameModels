@@ -2,11 +2,11 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_dark_elves_wanderer2",
   "name": "Queen Spider",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_dark_elves",
   "role": "wanderer",
   "home": null,
-  "persona": "A rover of the Dark Elves, far from home.",
+  "persona": "A rover of the Dark Elves, far from home. A rogue of the roads: it cloaks itself (Invisibility) from those it counts as foes.",
   "lines": {
     "greet": [
       "Hm. A traveller."
@@ -35,9 +35,13 @@
       "effect_invisibility",
       "effect_mind_blast",
       "effect_super_force",
-      "effect_shield"
+      "effect_shield",
+      "effect_invisibility"
     ],
-    "innate_effect": null
+    "innate_effect": null,
+    "classes": [
+      "class_rogue"
+    ]
   },
   "card": {
     "name": "Queen Spider",

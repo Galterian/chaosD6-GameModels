@@ -1,0 +1,40 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_persona_05_smiling_schemer",
+  "kind": "personality",
+  "version": "1.0.0",
+  "step": 5,
+  "alignment_pct": 30,
+  "name": "The Smiling Schemer",
+  "summary": "Polite, clever and always three moves ahead. Plays everyone against everyone.",
+  "traits": [
+    "cunning",
+    "polite",
+    "secretive",
+    "ambitious"
+  ],
+  "honesty": 0.3,
+  "gullibility": 0.2,
+  "curiosity": 0.9,
+  "temper": "calm",
+  "speech": {
+    "style": "Polished courtesy with hidden meaning.",
+    "emoji": [
+      "🗝️",
+      "🕷️"
+    ]
+  },
+  "asks": [
+    "alliances",
+    "secrets",
+    "debts"
+  ],
+  "likes_in_others": [
+    "discretion",
+    "useful knowledge"
+  ],
+  "hates_in_others": [
+    "blunt honesty",
+    "clumsiness"
+  ]
+}

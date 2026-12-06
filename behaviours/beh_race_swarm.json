@@ -1,0 +1,85 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_race_swarm",
+  "kind": "race",
+  "race": "race_swarm",
+  "version": "1.0.0",
+  "summary": "One mind in a thousand shells, the Swarm trades with outsiders only until it learns how to eat them. It is curious, alien and relentless, speaking as 'we' and judging everything by usefulness to the hive.",
+  "values": [
+    "the hive",
+    "growth",
+    "usefulness",
+    "the Queen's will"
+  ],
+  "fears": [
+    "fire",
+    "a divided hive",
+    "the Ssrathi hunters"
+  ],
+  "wants": [
+    "food and biomass",
+    "how other villages defend",
+    "new forms to absorb",
+    "the Queen's safety"
+  ],
+  "speech": {
+    "tone": "Clicking, plural and unsettlingly polite, always 'we', never 'I'.",
+    "phrases": [
+      "We are curious. Click. 🐜",
+      "You are… useful. For now. 🦗",
+      "The Queen hungers. 👑",
+      "We hear your words with a thousand ears.",
+      "Click-click. Biomass? 🍖"
+    ],
+    "emoji": [
+      "🐜",
+      "🦗",
+      "🕷️",
+      "👑",
+      "🍖"
+    ]
+  },
+  "trade": {
+    "likes": [
+      "biomass and food",
+      "information about defences",
+      "new forms",
+      "nature cards"
+    ],
+    "offers": [
+      "chitin armour",
+      "drone labour",
+      "strange resins",
+      "hive scouts"
+    ]
+  },
+  "intrigue": {
+    "trusts": [
+      "the hive only"
+    ],
+    "distrusts": [
+      "individuals",
+      "fire-wielders",
+      "anyone who leaves"
+    ],
+    "on_lie": "Clicks loudly; every drone remembers your scent as food."
+  },
+  "asks": [
+    "how villages defend themselves",
+    "where food is plentiful",
+    "monster dens with biomass",
+    "rival swarms"
+  ],
+  "quiz_themes": [
+    "the Queen",
+    "the one mind",
+    "biomass and growth",
+    "why fire is feared",
+    "forms the hive absorbed"
+  ],
+  "interview": [
+    "A drone wants to be called by a name. Allow it?",
+    "You can absorb an enemy's knowledge by eating them. Do you?",
+    "The Queen orders a raid that will kill half the drones. Obey?"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_barbarians_3",
+  "kind": "pattern",
+  "race": "race_barbarians",
+  "version": "1.0.0",
+  "name": "Skald's Circle",
+  "summary": "Ruled by singers who weigh every deed for its song; they reward a good story and punish a dull liar harder than a bold one.",
+  "priorities": [
+    "deeds worth a song",
+    "keep the clan's memory",
+    "honour the dead"
+  ],
+  "raid_bias": "rarely",
+  "diplomacy": "wary",
+  "trust_start": 0,
+  "gullibility": 0.4,
+  "curiosity": 0.9,
+  "dialogue_hooks": [
+    "legends of heroes",
+    "who did what, and was it brave",
+    "the songs of other clans"
+  ],
+  "goods_bias": [
+    "berserker lore",
+    "mead"
+  ],
+  "quirk": "Repeats your words back to you as a verse to see if you meant them."
+}

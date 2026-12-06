@@ -1,0 +1,157 @@
+{
+  "schema": "chaosd6.npc/1",
+  "id": "npc_dwarves_ambusher",
+  "name": "Wandering Runelord",
+  "version": "1.0.0",
+  "race": "race_dwarves",
+  "role": "ambusher",
+  "home": null,
+  "rescued_from": "npc_dwarves_wanderer2",
+  "persona": "Once a wanderer of the Dwarves; a hero walked it home. Now it waits in the village for a friend with a job: it cloaks itself and strikes from nowhere — and it can teach you the trick.",
+  "lines": {
+    "greet": [
+      "You walked me home. I owe you a knife in someone else's back.",
+      "Quiet feet, quiet blade. Who is it?"
+    ],
+    "warn": [
+      "I do not hide for the likes of you."
+    ],
+    "ambush": [
+      "They never see the first cut.",
+      "Now — from the shadows!",
+      "Stay unseen. Wait for my strike."
+    ]
+  },
+  "talk": [
+    {
+      "id": "craft",
+      "ask": "How do you strike unseen?",
+      "say": [
+        "Fire to blur the air, space to fold it around you — Invisibility. Walk in unseen; the first blow breaks the veil, so make it count.",
+        "An Attack, a Block or a spell shows you. Until then they cannot aim at you — not even their beasts see you."
+      ]
+    }
+  ],
+  "agenda": {
+    "uses": "villager",
+    "params": {},
+    "rules": []
+  },
+  "quests": [
+    "quest_dwarves_trade_invisibility"
+  ],
+  "unit": {
+    "stats": {
+      "vitality": 18,
+      "world": 10,
+      "matter": 16,
+      "will": 8
+    },
+    "life": 5,
+    "actions_per_round": 2,
+    "deck_effects": [
+      "effect_invisibility",
+      "effect_invisibility",
+      "effect_invisibility",
+      "effect_super_force"
+    ],
+    "innate_effect": null,
+    "classes": [
+      "class_rogue"
+    ]
+  },
+  "card": {
+    "name": "Wandering Runelord",
+    "tags": [
+      "npc",
+      "ambusher"
+    ],
+    "resources": {
+      "source": "warlords3_battlecry",
+      "wbc3_name": "Runelord",
+      "wbc3_code": "ADOX",
+      "wbc3_race": "Dwarves",
+      "match_reason": "Wandering Runelord of the Dwarves",
+      "confidence": "high",
+      "sprites": {
+        "attack": {
+          "path": "assets/Sprites/Units/Dwarves/Runelord/Runelord - attack [ADOXa].png",
+          "usage": "8-direction attack, play on action A / skill"
+        },
+        "death": {
+          "path": "assets/Sprites/Units/Dwarves/Runelord/Runelord - death [ADOXd].png",
+          "usage": "8-direction death, play once"
+        },
+        "fidget": {
+          "path": "assets/Sprites/Units/Dwarves/Runelord/Runelord - fidget [ADOXf].png",
+          "usage": "8-direction fidget (idle variation)"
+        },
+        "idle": {
+          "path": "assets/Sprites/Units/Dwarves/Runelord/Runelord - idle [ADOX].png",
+          "usage": "8-direction idle loop (rows = directions, cols = frames; grid in assets/frames.json)"
+        },
+        "info": {
+          "path": "assets/Sprites/Units/Dwarves/Runelord/Runelord - info [ADOXi].png",
+          "usage": "info panel image: portrait on top, team-coloured icons below"
+        },
+        "walk": {
+          "path": "assets/Sprites/Units/Dwarves/Runelord/Runelord - walk [ADOXw].png",
+          "usage": "8-direction walk cycle"
+        }
+      },
+      "sounds": {
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Runelord/Runelord - Order 1 - Aye.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Aye."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Runelord/Runelord - Order 2 - Concentrate.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Concentrate."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Runelord/Runelord - Order 3 - Eternal vigilance.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Eternal vigilance."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Runelord/Runelord - Order 4 - Waver, and you shall fall.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Waver, and you shall fall."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Runelord/Runelord - Ready - The runes foretell.. A great victory.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "The runes foretell.. A great victory."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Dwarves/Runelord/Runelord - Select 1 - I call Khoren, rune of power.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I call Khoren, rune of power."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Runelord/Runelord - Select 2 - I name Arkhor, rune of strength.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I name Arkhor, rune of strength."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Runelord/Runelord - Select 3 - I call Kutar, rune of death.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I call Kutar, rune of death."
+          },
+          {
+            "path": "assets/Sounds/Units/Dwarves/Runelord/Runelord - Select 4 - I name Osen, rune of life.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I name Osen, rune of life."
+          }
+        ]
+      }
+    }
+  }
+}

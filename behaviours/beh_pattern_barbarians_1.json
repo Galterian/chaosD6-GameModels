@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_barbarians_1",
+  "kind": "pattern",
+  "race": "race_barbarians",
+  "version": "1.0.0",
+  "name": "Wolfblood Clan",
+  "summary": "Raiding is their whole economy; every season they test the nearest den or village to keep their axes honest.",
+  "priorities": [
+    "glory in battle",
+    "plunder for the clan",
+    "feast the victors"
+  ],
+  "raid_bias": "both",
+  "diplomacy": "warlike",
+  "trust_start": -1,
+  "gullibility": 0.3,
+  "curiosity": 0.6,
+  "dialogue_hooks": [
+    "the next raid",
+    "who is the strongest",
+    "trophies"
+  ],
+  "goods_bias": [
+    "axes",
+    "trophies"
+  ],
+  "quirk": "Every guest must arm-wrestle the gatekeeper before talking business."
+}

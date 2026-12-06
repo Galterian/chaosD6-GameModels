@@ -1,0 +1,168 @@
+{
+  "schema": "chaosd6.npc/1",
+  "id": "npc_orcs_ambusher",
+  "name": "Wandering Giant",
+  "version": "1.0.0",
+  "race": "race_orcs",
+  "role": "ambusher",
+  "home": null,
+  "rescued_from": "npc_orcs_wanderer2",
+  "persona": "Once a wanderer of the Orcs; a hero walked it home. Now it waits in the village for a friend with a job: it cloaks itself and strikes from nowhere — and it can teach you the trick.",
+  "lines": {
+    "greet": [
+      "You walked me home. I owe you a knife in someone else's back.",
+      "Quiet feet, quiet blade. Who is it?"
+    ],
+    "warn": [
+      "I do not hide for the likes of you."
+    ],
+    "ambush": [
+      "They never see the first cut.",
+      "Now — from the shadows!",
+      "Stay unseen. Wait for my strike."
+    ]
+  },
+  "talk": [
+    {
+      "id": "craft",
+      "ask": "How do you strike unseen?",
+      "say": [
+        "Fire to blur the air, space to fold it around you — Invisibility. Walk in unseen; the first blow breaks the veil, so make it count.",
+        "An Attack, a Block or a spell shows you. Until then they cannot aim at you — not even their beasts see you."
+      ]
+    }
+  ],
+  "agenda": {
+    "uses": "villager",
+    "params": {},
+    "rules": []
+  },
+  "quests": [
+    "quest_orcs_trade_invisibility"
+  ],
+  "unit": {
+    "stats": {
+      "vitality": 18,
+      "world": 10,
+      "matter": 16,
+      "will": 8
+    },
+    "life": 5,
+    "actions_per_round": 2,
+    "deck_effects": [
+      "effect_invisibility",
+      "effect_invisibility",
+      "effect_invisibility",
+      "effect_super_force"
+    ],
+    "innate_effect": null,
+    "classes": [
+      "class_rogue"
+    ]
+  },
+  "card": {
+    "name": "Wandering Giant",
+    "tags": [
+      "npc",
+      "ambusher"
+    ],
+    "resources": {
+      "source": "warlords3_battlecry",
+      "wbc3_name": "Giant",
+      "wbc3_code": "AOGX",
+      "wbc3_race": "Orcs",
+      "match_reason": "Wandering Giant of the Orcs",
+      "confidence": "high",
+      "sprites": {
+        "attack": {
+          "path": "assets/Sprites/Units/Orcs/Giant/Giant - attack [AOGXa].png",
+          "usage": "8-direction attack, play on action A / skill"
+        },
+        "cast": {
+          "path": "assets/Sprites/Units/Orcs/Giant/Giant - cast [AOGXc].png",
+          "usage": "8-direction cast, play on Posture emissions"
+        },
+        "death": {
+          "path": "assets/Sprites/Units/Orcs/Giant/Giant - death [AOGXd].png",
+          "usage": "8-direction death, play once"
+        },
+        "fidget": {
+          "path": "assets/Sprites/Units/Orcs/Giant/Giant - fidget [AOGXf].png",
+          "usage": "8-direction fidget (idle variation)"
+        },
+        "idle": {
+          "path": "assets/Sprites/Units/Orcs/Giant/Giant - idle [AOGX].png",
+          "usage": "8-direction idle loop (rows = directions, cols = frames; grid in assets/frames.json)"
+        },
+        "info": {
+          "path": "assets/Sprites/Units/Orcs/Giant/Giant - info [AOGXi].png",
+          "usage": "info panel image: portrait on top, team-coloured icons below"
+        },
+        "walk": {
+          "path": "assets/Sprites/Units/Orcs/Giant/Giant - walk [AOGXw].png",
+          "usage": "8-direction walk cycle"
+        }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Giant/Giant - Deathblow - You look tasty.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "You look tasty."
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Giant/Giant - Order 1 - Duh okay!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Duh okay!"
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Giant/Giant - Order 2 - Need to eat.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Need to eat."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Giant/Giant - Order 3 - Must eat now!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Must eat now!"
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Giant/Giant - Order 4 - Might eat you!.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Might eat you!"
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Giant/Giant - Ready - Who's for dinner.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Who's for dinner."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Orcs/Giant/Giant - Select 1 - Yeah.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Yeah."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Giant/Giant - Select 2 - When's dinner!.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "When's dinner!"
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Giant/Giant - Select 3 - Who bring the food.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Who bring the food."
+          },
+          {
+            "path": "assets/Sounds/Units/Orcs/Giant/Giant - Select 4 - I could eat half a dragon.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I could eat half a dragon."
+          }
+        ]
+      }
+    }
+  }
+}

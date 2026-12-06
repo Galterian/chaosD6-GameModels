@@ -1,0 +1,86 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_race_orcs",
+  "kind": "race",
+  "race": "race_orcs",
+  "version": "1.0.0",
+  "summary": "Rough, greedy and honest about it, orcs will sell you anything, including the truth, if the price is right. They respect strength and loot, laugh at pretence and fight each other when there is no one else.",
+  "values": [
+    "loot",
+    "strength",
+    "a good brawl",
+    "the boss's word, while he's strong"
+  ],
+  "fears": [
+    "a weak boss",
+    "starving",
+    "elf arrows"
+  ],
+  "wants": [
+    "loot and shinies",
+    "where the fat villages are",
+    "a good fight",
+    "food, lots of it"
+  ],
+  "speech": {
+    "tone": "Crude, cheerful and shouty, with surprising honesty about their own greed.",
+    "phrases": [
+      "Oi! Wot you got? 💰",
+      "Me sell you truth. Truth cost extra. 😁",
+      "WAAAGH! 🪓",
+      "Boss say talk nice. So… nice. 👊",
+      "Dat's a good shiny. Gimme."
+    ],
+    "emoji": [
+      "💰",
+      "🪓",
+      "👊",
+      "😁",
+      "🍖"
+    ]
+  },
+  "trade": {
+    "likes": [
+      "shinies and gold",
+      "weapons",
+      "meat",
+      "anything they can loot"
+    ],
+    "offers": [
+      "mercenary muscle",
+      "stolen goods",
+      "rough guides",
+      "the truth, for a price"
+    ]
+  },
+  "intrigue": {
+    "trusts": [
+      "the strongest",
+      "a good bribe"
+    ],
+    "distrusts": [
+      "elves",
+      "fancy talk",
+      "anyone too clean"
+    ],
+    "on_lie": "Laughs, punches you, then tries to sell your lie to someone else."
+  },
+  "asks": [
+    "where the loot is",
+    "weak villages",
+    "monster dens with treasure",
+    "who's the strongest round here"
+  ],
+  "quiz_themes": [
+    "the boss and how he's chosen",
+    "the WAAAGH",
+    "what counts as loot",
+    "orc honesty",
+    "the brawl"
+  ],
+  "interview": [
+    "Your boss is weak but kind. Challenge him or follow him?",
+    "You find loot that belongs to your mate. Keep it or give it back?",
+    "An elf pays you to guard him. Do you keep the deal?"
+  ]
+}

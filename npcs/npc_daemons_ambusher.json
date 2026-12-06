@@ -1,0 +1,154 @@
+{
+  "schema": "chaosd6.npc/1",
+  "id": "npc_daemons_ambusher",
+  "name": "Wandering Salamander",
+  "version": "1.0.0",
+  "race": "race_daemons",
+  "role": "ambusher",
+  "home": null,
+  "rescued_from": "npc_daemons_wanderer2",
+  "persona": "Once a wanderer of the Daemons; a hero walked it home. Now it waits in the village for a friend with a job: it cloaks itself and strikes from nowhere — and it can teach you the trick.",
+  "lines": {
+    "greet": [
+      "You walked me home. I owe you a knife in someone else's back.",
+      "Quiet feet, quiet blade. Who is it?"
+    ],
+    "warn": [
+      "I do not hide for the likes of you."
+    ],
+    "ambush": [
+      "They never see the first cut.",
+      "Now — from the shadows!",
+      "Stay unseen. Wait for my strike."
+    ]
+  },
+  "talk": [
+    {
+      "id": "craft",
+      "ask": "How do you strike unseen?",
+      "say": [
+        "Fire to blur the air, space to fold it around you — Invisibility. Walk in unseen; the first blow breaks the veil, so make it count.",
+        "An Attack, a Block or a spell shows you. Until then they cannot aim at you — not even their beasts see you."
+      ]
+    }
+  ],
+  "agenda": {
+    "uses": "villager",
+    "params": {},
+    "rules": []
+  },
+  "quests": [
+    "quest_daemons_trade_invisibility"
+  ],
+  "unit": {
+    "stats": {
+      "vitality": 18,
+      "world": 10,
+      "matter": 16,
+      "will": 8
+    },
+    "life": 5,
+    "actions_per_round": 2,
+    "deck_effects": [
+      "effect_invisibility",
+      "effect_invisibility",
+      "effect_invisibility",
+      "effect_super_force"
+    ],
+    "innate_effect": null,
+    "classes": [
+      "class_rogue"
+    ]
+  },
+  "card": {
+    "name": "Wandering Salamander",
+    "tags": [
+      "npc",
+      "ambusher"
+    ],
+    "resources": {
+      "source": "warlords3_battlecry",
+      "wbc3_name": "Salamander",
+      "wbc3_code": "AVDX",
+      "wbc3_race": "Daemons",
+      "match_reason": "Wandering Salamander of the Daemons",
+      "confidence": "high",
+      "sprites": {
+        "attack": {
+          "path": "assets/Sprites/Units/Daemons/Salamander/Salamander - attack [AVDXa].png",
+          "usage": "8-direction attack, play on action A / skill"
+        },
+        "death": {
+          "path": "assets/Sprites/Units/Daemons/Salamander/Salamander - death [AVDXd].png",
+          "usage": "8-direction death, play once"
+        },
+        "fidget": {
+          "path": "assets/Sprites/Units/Daemons/Salamander/Salamander - fidget [AVDXf].png",
+          "usage": "8-direction fidget (idle variation)"
+        },
+        "idle": {
+          "path": "assets/Sprites/Units/Daemons/Salamander/Salamander - idle [AVDX].png",
+          "usage": "8-direction idle loop (rows = directions, cols = frames; grid in assets/frames.json)"
+        },
+        "info": {
+          "path": "assets/Sprites/Units/Daemons/Salamander/Salamander - info [AVDXi].png",
+          "usage": "info panel image: portrait on top, team-coloured icons below"
+        },
+        "walk": {
+          "path": "assets/Sprites/Units/Daemons/Salamander/Salamander - walk [AVDXw].png",
+          "usage": "8-direction walk cycle"
+        }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Daemons/Salamander/Salamander - Deathblow - Violent whooshing.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Violent whooshing."
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Daemons/Salamander/Salamander - Order 1 - Loud roar.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Loud roar."
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Salamander/Salamander - Order 2 - High roar.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "High roar."
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Salamander/Salamander - Order 3 - Short roar.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Short roar."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Daemons/Salamander/Salamander - Ready - Long roar.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Long roar."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Daemons/Salamander/Salamander - Select 1 - Short hiss.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Short hiss."
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Salamander/Salamander - Select 2 - Low hiss.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Low hiss."
+          },
+          {
+            "path": "assets/Sounds/Units/Daemons/Salamander/Salamander - Select 3 - Long hiss.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Long hiss."
+          }
+        ]
+      }
+    }
+  }
+}

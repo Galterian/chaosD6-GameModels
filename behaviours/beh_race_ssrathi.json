@@ -1,0 +1,86 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_race_ssrathi",
+  "kind": "race",
+  "race": "race_ssrathi",
+  "version": "1.0.0",
+  "summary": "Cold-blooded, patient lizard-folk of the jungle who keep every bargain and every slight in the temple records. They are ceremonial, calculating and deeply religious about the sun and the serpent.",
+  "values": [
+    "the temple records",
+    "patience",
+    "the serpent and the sun",
+    "bargains kept"
+  ],
+  "fears": [
+    "cold",
+    "the records being falsified",
+    "the warm-blooded hordes"
+  ],
+  "wants": [
+    "warmth and sun-stones",
+    "knowledge for the records",
+    "news of jungle threats",
+    "rare feathers and jade"
+  ],
+  "speech": {
+    "tone": "Hissing, slow and ceremonial, with formal titles for everything.",
+    "phrases": [
+      "Sssso. It shall be recorded. 📜",
+      "The sun watches all bargainssss. ☀️",
+      "Patience, warm-blood. 🐍",
+      "Your words are weighed in jade. 💚",
+      "Ssslight noted."
+    ],
+    "emoji": [
+      "🐍",
+      "☀️",
+      "📜",
+      "💚",
+      "🦎"
+    ]
+  },
+  "trade": {
+    "likes": [
+      "sun-stones and warmth",
+      "jade",
+      "feathers",
+      "records and knowledge"
+    ],
+    "offers": [
+      "jungle guides",
+      "serpent venoms",
+      "temple blessings",
+      "copies of the records"
+    ]
+  },
+  "intrigue": {
+    "trusts": [
+      "the temple records",
+      "those who honour bargains"
+    ],
+    "distrusts": [
+      "warm-bloods in a hurry",
+      "oath-breakers",
+      "the Swarm"
+    ],
+    "on_lie": "Records your lie in the temple records; every Ssrathi village will know it."
+  },
+  "asks": [
+    "threats in the jungle",
+    "where the Swarm moves",
+    "bargains others broke",
+    "sun-stones and jade"
+  ],
+  "quiz_themes": [
+    "the temple records",
+    "the serpent god",
+    "the sun-cycle rites",
+    "why cold is feared",
+    "bargain ceremonies"
+  ],
+  "interview": [
+    "The records show your ally broke a bargain long ago. Trust them now?",
+    "The sun-priest asks you to sacrifice a warm-blood. Obey?",
+    "You can erase a slight from the records for a fee. Do it?"
+  ]
+}

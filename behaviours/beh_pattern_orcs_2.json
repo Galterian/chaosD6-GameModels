@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_orcs_2",
+  "kind": "pattern",
+  "race": "race_orcs",
+  "version": "1.0.0",
+  "name": "Black Market Burrow",
+  "summary": "Orc traders and fences who buy and sell anything, no questions asked, all prices negotiable.",
+  "priorities": [
+    "profit",
+    "deals",
+    "no questions"
+  ],
+  "raid_bias": "rarely",
+  "diplomacy": "open",
+  "trust_start": 2,
+  "gullibility": 0.5,
+  "curiosity": 0.7,
+  "dialogue_hooks": [
+    "prices",
+    "stolen goods",
+    "deals"
+  ],
+  "goods_bias": [
+    "stolen goods",
+    "the truth, for a price"
+  ],
+  "quirk": "Tries to sell you your own boots back."
+}

@@ -2,11 +2,11 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_wood_elves_wanderer2",
   "name": "Wandering Druid",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_wood_elves",
   "role": "wanderer",
   "home": null,
-  "persona": "A rover of the Wood Elves, far from home.",
+  "persona": "A rover of the Wood Elves, far from home. A rogue of the roads: it cloaks itself (Invisibility) from those it counts as foes.",
   "lines": {
     "greet": [
       "Hm. A traveller."
@@ -32,12 +32,17 @@
     "life": 5,
     "actions_per_round": 2,
     "deck_effects": [
+      "effect_invisibility",
       "effect_haste",
       "effect_poison",
       "effect_super_force",
-      "effect_shield"
+      "effect_shield",
+      "effect_invisibility"
     ],
-    "innate_effect": null
+    "innate_effect": null,
+    "classes": [
+      "class_rogue"
+    ]
   },
   "card": {
     "name": "Wandering Druid",

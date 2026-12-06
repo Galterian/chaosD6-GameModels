@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_plaguelords_1",
+  "kind": "pattern",
+  "race": "race_plaguelords",
+  "version": "1.0.0",
+  "name": "Rot Cathedral",
+  "summary": "Priests of decay who hold sermons over pools of filth and welcome converts with a cough.",
+  "priorities": [
+    "spread the faith",
+    "convert",
+    "worship the rot"
+  ],
+  "raid_bias": "village",
+  "diplomacy": "open",
+  "trust_start": 0,
+  "gullibility": 0.3,
+  "curiosity": 0.6,
+  "dialogue_hooks": [
+    "the faith of decay",
+    "converts",
+    "miracles of rot"
+  ],
+  "goods_bias": [
+    "plagues",
+    "potions"
+  ],
+  "quirk": "The welcome cup is always slightly fizzing."
+}

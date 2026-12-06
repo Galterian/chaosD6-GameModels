@@ -1,0 +1,39 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_persona_07_cold_bookkeeper",
+  "kind": "personality",
+  "version": "1.0.0",
+  "step": 7,
+  "alignment_pct": 40,
+  "name": "The Cold Bookkeeper",
+  "summary": "Keeps every account and every slight. Neither kind nor cruel, only exact.",
+  "traits": [
+    "exact",
+    "patient",
+    "unforgiving",
+    "formal"
+  ],
+  "honesty": 0.8,
+  "gullibility": 0.1,
+  "curiosity": 0.6,
+  "temper": "calm",
+  "speech": {
+    "style": "Precise, formal, slow.",
+    "emoji": [
+      "📜",
+      "⚖️"
+    ]
+  },
+  "asks": [
+    "who owes what",
+    "proof"
+  ],
+  "likes_in_others": [
+    "accuracy",
+    "kept bargains"
+  ],
+  "hates_in_others": [
+    "exaggeration",
+    "debts unpaid"
+  ]
+}

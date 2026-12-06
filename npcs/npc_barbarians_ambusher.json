@@ -1,0 +1,144 @@
+{
+  "schema": "chaosd6.npc/1",
+  "id": "npc_barbarians_ambusher",
+  "name": "War Dog",
+  "version": "1.0.0",
+  "race": "race_barbarians",
+  "role": "ambusher",
+  "home": null,
+  "rescued_from": "npc_barbarians_wanderer2",
+  "persona": "Once a wanderer of the Barbarians; a hero walked it home. Now it waits in the village for a friend with a job: it cloaks itself and strikes from nowhere — and it can teach you the trick.",
+  "lines": {
+    "greet": [
+      "You walked me home. I owe you a knife in someone else's back.",
+      "Quiet feet, quiet blade. Who is it?"
+    ],
+    "warn": [
+      "I do not hide for the likes of you."
+    ],
+    "ambush": [
+      "They never see the first cut.",
+      "Now — from the shadows!",
+      "Stay unseen. Wait for my strike."
+    ]
+  },
+  "talk": [
+    {
+      "id": "craft",
+      "ask": "How do you strike unseen?",
+      "say": [
+        "Fire to blur the air, space to fold it around you — Invisibility. Walk in unseen; the first blow breaks the veil, so make it count.",
+        "An Attack, a Block or a spell shows you. Until then they cannot aim at you — not even their beasts see you."
+      ]
+    }
+  ],
+  "agenda": {
+    "uses": "villager",
+    "params": {},
+    "rules": []
+  },
+  "quests": [
+    "quest_barbarians_trade_invisibility"
+  ],
+  "unit": {
+    "stats": {
+      "vitality": 18,
+      "world": 10,
+      "matter": 16,
+      "will": 8
+    },
+    "life": 5,
+    "actions_per_round": 2,
+    "deck_effects": [
+      "effect_invisibility",
+      "effect_invisibility",
+      "effect_invisibility",
+      "effect_super_force"
+    ],
+    "innate_effect": null,
+    "classes": [
+      "class_rogue"
+    ]
+  },
+  "card": {
+    "name": "War Dog",
+    "tags": [
+      "npc",
+      "ambusher"
+    ],
+    "resources": {
+      "source": "warlords3_battlecry",
+      "wbc3_name": "War Dog",
+      "wbc3_code": "ABDX",
+      "wbc3_race": "Barbarians",
+      "match_reason": "War Dog of the Barbarians",
+      "confidence": "high",
+      "sprites": {
+        "attack": {
+          "path": "assets/Sprites/Units/Barbarians/War Dog/War Dog - attack [ABDXa].png",
+          "usage": "8-direction attack, play on action A / skill"
+        },
+        "death": {
+          "path": "assets/Sprites/Units/Barbarians/War Dog/War Dog - death [ABDXd].png",
+          "usage": "8-direction death, play once"
+        },
+        "fidget": {
+          "path": "assets/Sprites/Units/Barbarians/War Dog/War Dog - fidget [ABDXf].png",
+          "usage": "8-direction fidget (idle variation)"
+        },
+        "idle": {
+          "path": "assets/Sprites/Units/Barbarians/War Dog/War Dog - idle [ABDX].png",
+          "usage": "8-direction idle loop (rows = directions, cols = frames; grid in assets/frames.json)"
+        },
+        "info": {
+          "path": "assets/Sprites/Units/Barbarians/War Dog/War Dog - info [ABDXi].png",
+          "usage": "info panel image: portrait on top, team-coloured icons below"
+        },
+        "walk": {
+          "path": "assets/Sprites/Units/Barbarians/War Dog/War Dog - walk [ABDXw].png",
+          "usage": "8-direction walk cycle"
+        }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/War Dog/War Dog - Deathblow - Vicious growl.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Vicious growl."
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/War Dog/War Dog - Order 1 - Short growl.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Short growl."
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/War Dog/War Dog - Order 2 - Affirmative growl.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Affirmative growl."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/War Dog/War Dog - Ready - Howl.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "Howl."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/Barbarians/War Dog/War Dog - Select 1 - Barking.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Barking."
+          },
+          {
+            "path": "assets/Sounds/Units/Barbarians/War Dog/War Dog - Select 2 - Low growl.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "Low growl."
+          }
+        ]
+      }
+    }
+  }
+}

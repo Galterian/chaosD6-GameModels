@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_daemons_2",
+  "kind": "pattern",
+  "race": "race_daemons",
+  "version": "1.0.0",
+  "name": "Burning Host",
+  "summary": "A war camp straight from the Portal, eager to scorch the nearest holy village and drag back trophies.",
+  "priorities": [
+    "burn the pious",
+    "feed the Portal",
+    "terror"
+  ],
+  "raid_bias": "village",
+  "diplomacy": "warlike",
+  "trust_start": -3,
+  "gullibility": 0.2,
+  "curiosity": 0.4,
+  "dialogue_hooks": [
+    "which village to burn",
+    "holy relics",
+    "fear"
+  ],
+  "goods_bias": [
+    "brimstone and hellfire",
+    "curses"
+  ],
+  "quirk": "Its gatekeeper sets small things on fire while it listens."
+}

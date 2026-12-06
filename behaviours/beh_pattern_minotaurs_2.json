@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_minotaurs_2",
+  "kind": "pattern",
+  "race": "race_minotaurs",
+  "version": "1.0.0",
+  "name": "Labyrinth Keepers",
+  "summary": "Guardians of an ancient maze, mystical and suspicious, who speak of fate and the bull-god.",
+  "priorities": [
+    "guard the labyrinth",
+    "the bull-god's will",
+    "keep secrets"
+  ],
+  "raid_bias": "den",
+  "diplomacy": "wary",
+  "trust_start": -1,
+  "gullibility": 0.2,
+  "curiosity": 0.5,
+  "dialogue_hooks": [
+    "fate",
+    "the labyrinth",
+    "omens"
+  ],
+  "goods_bias": [
+    "labyrinth guidance",
+    "bull-hide"
+  ],
+  "quirk": "Gives directions only in riddles about left and right."
+}

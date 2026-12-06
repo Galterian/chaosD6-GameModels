@@ -2,11 +2,11 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_wood_elves_wanderer",
   "name": "Wandering Rider",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_wood_elves",
   "role": "wanderer",
   "home": null,
-  "persona": "Walks the wide circle around the villages of the Wood Elves.",
+  "persona": "Walks the wide circle around the villages of the Wood Elves. A rogue of the roads: it cloaks itself (Invisibility) from those it counts as foes.",
   "lines": {
     "greet": [
       "Fair road, friend."
@@ -32,12 +32,17 @@
     "life": 5,
     "actions_per_round": 2,
     "deck_effects": [
+      "effect_invisibility",
       "effect_nature_embrace",
       "effect_haste",
       "effect_vision",
-      "effect_shield"
+      "effect_shield",
+      "effect_invisibility"
     ],
-    "innate_effect": null
+    "innate_effect": null,
+    "classes": [
+      "class_rogue"
+    ]
   },
   "card": {
     "name": "Wandering Rider",

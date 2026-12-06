@@ -2,9 +2,10 @@
   "schema": "chaosd6.race/1",
   "id": "race_fey",
   "name": "Fey",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "alignment": "good",
   "alignment_pct": 85,
+  "ruler_title": "Monarch",
   "temper": "Merry, fickle and older than they look; a promise to the Fey is kept to the letter, never to the spirit.",
   "village": "vil_fey",
   "village_names": {
@@ -82,7 +83,7 @@
     "npc_fey_ram",
     "npc_fey_engineer",
     "npc_fey_trap_seeker",
-    "npc_fey_trap_seeker2"
+    "npc_fey_ambusher"
   ],
   "card": {
     "name": "Fey",

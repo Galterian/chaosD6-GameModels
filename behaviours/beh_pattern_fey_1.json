@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_fey_1",
+  "kind": "pattern",
+  "race": "race_fey",
+  "version": "1.0.0",
+  "name": "Summer Revel",
+  "summary": "An endless party under the stars; joyful, generous and dangerously easy to never leave.",
+  "priorities": [
+    "joy",
+    "revelry",
+    "beauty"
+  ],
+  "raid_bias": "rarely",
+  "diplomacy": "open",
+  "trust_start": 3,
+  "gullibility": 0.6,
+  "curiosity": 0.8,
+  "dialogue_hooks": [
+    "songs",
+    "dances",
+    "gifts"
+  ],
+  "goods_bias": [
+    "glamours",
+    "fairy luck"
+  ],
+  "quirk": "Every guest must dance before being allowed to speak."
+}

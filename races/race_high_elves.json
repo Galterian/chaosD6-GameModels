@@ -2,7 +2,7 @@
   "schema": "chaosd6.race/1",
   "id": "race_high_elves",
   "name": "High Elves",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "alignment": "good",
   "temper": "Proud, patient and old; they measure time in moons and trust short-lived folk only after a deed.",
   "village": "vil_high_elves",
@@ -84,7 +84,8 @@
     "npc_high_elves_ballista",
     "npc_high_elves_ram",
     "npc_high_elves_diplomat",
-    "npc_high_elves_mason"
+    "npc_high_elves_mason",
+    "npc_high_elves_ambusher"
   ],
   "card": {
     "name": "High Elves",
@@ -98,5 +99,6 @@
     }
   },
   "wbc3_race": "High Elves",
-  "alignment_pct": 100
+  "alignment_pct": 100,
+  "ruler_title": "High Regent"
 }

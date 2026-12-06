@@ -1,0 +1,86 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_race_minotaurs",
+  "kind": "race",
+  "race": "race_minotaurs",
+  "version": "1.0.0",
+  "summary": "Proud bull-folk of the arena who honour a fair fight above gold. They are blunt, competitive and loyal to the herd, and they never forgive an unfair blow.",
+  "values": [
+    "a fair fight",
+    "the herd",
+    "strength and stamina",
+    "the arena's honour"
+  ],
+  "fears": [
+    "the labyrinth's curse",
+    "being tricked",
+    "a coward's victory"
+  ],
+  "wants": [
+    "worthy opponents",
+    "news of the arenas",
+    "strong food and drink",
+    "where great beasts roam"
+  ],
+  "speech": {
+    "tone": "Deep, snorting and direct, punctuated by stomping hooves.",
+    "phrases": [
+      "Hrrmph! Fight fair or die! 🐂",
+      "The arena tells the truth. 🏟️",
+      "Many words. Little horn.",
+      "You stand well, little one. 💪",
+      "Snort! A trick? I smell a trick! 😤"
+    ],
+    "emoji": [
+      "🐂",
+      "🏟️",
+      "💪",
+      "😤",
+      "🪓"
+    ]
+  },
+  "trade": {
+    "likes": [
+      "strong food",
+      "weapons for the arena",
+      "worthy challenges",
+      "trophies"
+    ],
+    "offers": [
+      "arena champions",
+      "brute labour",
+      "bull-hide",
+      "labyrinth guidance"
+    ]
+  },
+  "intrigue": {
+    "trusts": [
+      "anyone who fought them fairly",
+      "herd-kin"
+    ],
+    "distrusts": [
+      "tricksters",
+      "magicians",
+      "sneaks"
+    ],
+    "on_lie": "Bellows, charges, and remembers your face for life."
+  },
+  "asks": [
+    "worthy fighters nearby",
+    "monster dens worth testing",
+    "arena contests",
+    "rival war parties"
+  ],
+  "quiz_themes": [
+    "the arena and its rules",
+    "the herd",
+    "the labyrinth legend",
+    "the honour of horns",
+    "what makes a fair fight"
+  ],
+  "interview": [
+    "Your rival trips before the arena bout. Wait for him to rise or strike?",
+    "A herd-brother cheated to win. Expose him or protect him?",
+    "You are lost in the labyrinth with a stranger. Lead, follow or leave them?"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_race_dwarves",
+  "kind": "race",
+  "race": "race_dwarves",
+  "version": "1.0.0",
+  "summary": "Stubborn, honest folk of stone halls who remember every debt and every grudge for three generations. They trust slowly, trade fairly and judge a stranger by the quality of their work.",
+  "values": [
+    "an honest bargain",
+    "craftsmanship",
+    "kin and ancestors",
+    "a debt repaid"
+  ],
+  "fears": [
+    "a broken oath",
+    "the deep things below",
+    "losing the hold's honour"
+  ],
+  "wants": [
+    "fine ores and gems",
+    "news of old grudges",
+    "where lost dwarf holds lie",
+    "good ale"
+  ],
+  "speech": {
+    "tone": "Gruff, slow and dry-witted, every word weighed like a gem.",
+    "phrases": [
+      "Hmph. We'll see if your word holds. ⛏️",
+      "That's elf-work. Shoddy. 🍺",
+      "The Book of Grudges has room for you.",
+      "Stone remembers, and so do we. 🪨",
+      "A fair price, fairly paid. Good. 💎"
+    ],
+    "emoji": [
+      "⛏️",
+      "🍺",
+      "🪨",
+      "💎",
+      "🛡️"
+    ]
+  },
+  "trade": {
+    "likes": [
+      "ores and gems",
+      "well-made tools",
+      "ale",
+      "earth-aspected cards"
+    ],
+    "offers": [
+      "fine weapons and armour",
+      "stonework and repairs",
+      "ale",
+      "runes"
+    ]
+  },
+  "intrigue": {
+    "trusts": [
+      "oath-sworn friends",
+      "old allies of the hold"
+    ],
+    "distrusts": [
+      "elves",
+      "the Dark Dwarves",
+      "anyone in a hurry"
+    ],
+    "on_lie": "Writes your name in the Book of Grudges and stops talking to you for a very long time."
+  },
+  "asks": [
+    "where the dark dwarves dig",
+    "monster dens under the hills",
+    "which villages owe debts",
+    "rich veins of ore"
+  ],
+  "quiz_themes": [
+    "the Book of Grudges",
+    "ancestor worship",
+    "the oath of the anvil",
+    "why dwarves distrust elves",
+    "the value of a beard"
+  ],
+  "interview": [
+    "An elf saved your brother but insulted your king. Repay or resent?",
+    "You find a vein of gold under a rival clan's tunnel. Dig, tell, or forget?",
+    "A friend broke an oath to save a child. Is it a grudge?"
+  ]
+}

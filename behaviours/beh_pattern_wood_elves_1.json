@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_wood_elves_1",
+  "kind": "pattern",
+  "race": "race_wood_elves",
+  "version": "1.0.0",
+  "name": "Hunters' Lodge",
+  "summary": "Practical hunters who track beasts and dens and value a guest who knows the wild.",
+  "priorities": [
+    "the hunt",
+    "protect the forest",
+    "respect the prey"
+  ],
+  "raid_bias": "den",
+  "diplomacy": "open",
+  "trust_start": 1,
+  "gullibility": 0.3,
+  "curiosity": 0.6,
+  "dialogue_hooks": [
+    "hunts",
+    "beasts",
+    "tracks"
+  ],
+  "goods_bias": [
+    "bows and arrows",
+    "beast-lore"
+  ],
+  "quirk": "Judges you by how quietly you walk in."
+}

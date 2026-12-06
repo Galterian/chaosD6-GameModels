@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_barbarians_4",
+  "kind": "pattern",
+  "race": "race_barbarians",
+  "version": "1.0.0",
+  "name": "Iron Chieftain's Hold",
+  "summary": "One warlord rules by fear and gifts; loyalty is bought with plunder and the hold schemes to swallow its neighbours.",
+  "priorities": [
+    "the chieftain's power",
+    "tribute from the weak",
+    "crush rivals"
+  ],
+  "raid_bias": "village",
+  "diplomacy": "scheming",
+  "trust_start": -2,
+  "gullibility": 0.2,
+  "curiosity": 0.7,
+  "dialogue_hooks": [
+    "who pays tribute",
+    "which village to take next",
+    "spies and traitors"
+  ],
+  "goods_bias": [
+    "iron",
+    "strong arms"
+  ],
+  "quirk": "Hangs the shields of conquered villages on its gate and names each one."
+}

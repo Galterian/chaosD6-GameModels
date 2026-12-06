@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_plaguelords_3",
+  "kind": "pattern",
+  "race": "race_plaguelords",
+  "version": "1.0.0",
+  "name": "Pestilent Host",
+  "summary": "A marching horde that spreads plague by force, eager to infect the next healthy village.",
+  "priorities": [
+    "infect",
+    "spread",
+    "overwhelm"
+  ],
+  "raid_bias": "village",
+  "diplomacy": "warlike",
+  "trust_start": -3,
+  "gullibility": 0.2,
+  "curiosity": 0.4,
+  "dialogue_hooks": [
+    "targets",
+    "the healthy",
+    "spreading"
+  ],
+  "goods_bias": [
+    "plagues",
+    "rats"
+  ],
+  "quirk": "Counts its flies as soldiers."
+}

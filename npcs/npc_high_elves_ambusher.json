@@ -1,0 +1,154 @@
+{
+  "schema": "chaosd6.npc/1",
+  "id": "npc_high_elves_ambusher",
+  "name": "Dragon Knight",
+  "version": "1.0.0",
+  "race": "race_high_elves",
+  "role": "ambusher",
+  "home": null,
+  "rescued_from": "npc_high_elves_dragon_knight",
+  "persona": "Once a wanderer of the High Elves; a hero walked it home. Now it waits in the village for a friend with a job: it cloaks itself and strikes from nowhere — and it can teach you the trick.",
+  "lines": {
+    "greet": [
+      "You walked me home. I owe you a knife in someone else's back.",
+      "Quiet feet, quiet blade. Who is it?"
+    ],
+    "warn": [
+      "I do not hide for the likes of you."
+    ],
+    "ambush": [
+      "They never see the first cut.",
+      "Now — from the shadows!",
+      "Stay unseen. Wait for my strike."
+    ]
+  },
+  "talk": [
+    {
+      "id": "craft",
+      "ask": "How do you strike unseen?",
+      "say": [
+        "Fire to blur the air, space to fold it around you — Invisibility. Walk in unseen; the first blow breaks the veil, so make it count.",
+        "An Attack, a Block or a spell shows you. Until then they cannot aim at you — not even their beasts see you."
+      ]
+    }
+  ],
+  "agenda": {
+    "uses": "villager",
+    "params": {},
+    "rules": []
+  },
+  "quests": [
+    "quest_high_elves_trade_invisibility"
+  ],
+  "unit": {
+    "stats": {
+      "vitality": 18,
+      "world": 14,
+      "matter": 18,
+      "will": 12
+    },
+    "life": 6,
+    "actions_per_round": 3,
+    "deck_effects": [
+      "effect_invisibility",
+      "effect_invisibility",
+      "effect_invisibility",
+      "effect_super_force"
+    ],
+    "innate_effect": null,
+    "classes": [
+      "class_rogue"
+    ]
+  },
+  "card": {
+    "name": "Dragon Knight",
+    "tags": [
+      "npc",
+      "ambusher"
+    ],
+    "resources": {
+      "source": "warlords3_battlecry",
+      "wbc3_name": "Dragon Knight",
+      "wbc3_code": "AECX",
+      "wbc3_race": "High Elves",
+      "match_reason": "Dragon Knight of the High Elves",
+      "confidence": "high",
+      "sprites": {
+        "attack": {
+          "path": "assets/Sprites/Units/High Elves/Dragon Knight/Dragon Knight - attack [AECXa].png",
+          "usage": "8-direction attack, play on action A / skill"
+        },
+        "death": {
+          "path": "assets/Sprites/Units/High Elves/Dragon Knight/Dragon Knight - death [AECXd].png",
+          "usage": "8-direction death, play once"
+        },
+        "fidget": {
+          "path": "assets/Sprites/Units/High Elves/Dragon Knight/Dragon Knight - fidget [AECXf].png",
+          "usage": "8-direction fidget (idle variation)"
+        },
+        "idle": {
+          "path": "assets/Sprites/Units/High Elves/Dragon Knight/Dragon Knight - idle [AECX].png",
+          "usage": "8-direction idle loop (rows = directions, cols = frames; grid in assets/frames.json)"
+        },
+        "info": {
+          "path": "assets/Sprites/Units/High Elves/Dragon Knight/Dragon Knight - info [Aecxi].png",
+          "usage": "info panel image: portrait on top, team-coloured icons below"
+        },
+        "walk": {
+          "path": "assets/Sprites/Units/High Elves/Dragon Knight/Dragon Knight - walk [AECXw].png",
+          "usage": "8-direction walk cycle"
+        }
+      },
+      "sounds": {
+        "deathblow": [
+          {
+            "path": "assets/Sounds/Units/High Elves/Dragon Knight/Dragon Knight - Deathblow - Taste elven steel!.wav",
+            "usage": "play when the entity kills a target",
+            "quote": "Taste elven steel!"
+          }
+        ],
+        "order": [
+          {
+            "path": "assets/Sounds/Units/High Elves/Dragon Knight/Dragon Knight - Order 1 - [Horse].wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "[Horse]."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Dragon Knight/Dragon Knight - Order 2 - Done.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "Done."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Dragon Knight/Dragon Knight - Order 3 - It is time.wav",
+            "usage": "play when an action is queued / a target is set",
+            "quote": "It is time."
+          }
+        ],
+        "ready": [
+          {
+            "path": "assets/Sounds/Units/High Elves/Dragon Knight/Dragon Knight - Ready - My sword thirsts for blood.wav",
+            "usage": "play when the entity spawns / is recruited",
+            "quote": "My sword thirsts for blood."
+          }
+        ],
+        "select": [
+          {
+            "path": "assets/Sounds/Units/High Elves/Dragon Knight/Dragon Knight - Select 1 - [Horse].wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "[Horse]."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Dragon Knight/Dragon Knight - Select 2 - My blade is sharp.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "My blade is sharp."
+          },
+          {
+            "path": "assets/Sounds/Units/High Elves/Dragon Knight/Dragon Knight - Select 3 - I fear nothing.wav",
+            "usage": "play on click-select, pick randomly",
+            "quote": "I fear nothing."
+          }
+        ]
+      }
+    }
+  }
+}

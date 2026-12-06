@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_ssrathi_4",
+  "kind": "pattern",
+  "race": "race_ssrathi",
+  "version": "1.0.0",
+  "name": "Cold Blood Conclave",
+  "summary": "Schemers who play long games against the warm-blooded, collecting slights for later revenge.",
+  "priorities": [
+    "revenge",
+    "patience",
+    "power"
+  ],
+  "raid_bias": "village",
+  "diplomacy": "scheming",
+  "trust_start": -2,
+  "gullibility": 0.2,
+  "curiosity": 0.8,
+  "dialogue_hooks": [
+    "slights",
+    "revenge",
+    "weakness"
+  ],
+  "goods_bias": [
+    "serpent venoms",
+    "records"
+  ],
+  "quirk": "Licks the air to taste your lies."
+}

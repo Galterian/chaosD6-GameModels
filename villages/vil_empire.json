@@ -1,7 +1,7 @@
 {
   "schema": "chaosd6.village/1",
   "id": "vil_empire",
-  "version": "1.9.0",
+  "version": "1.10.0",
   "race": "race_empire",
   "team": "{name} Village",
   "radius": 6,
@@ -162,7 +162,7 @@
     ],
     "npcs": [
       "npc_empire_red_mage",
-      "npc_empire_red_mage"
+      "npc_empire_elephant_caravan"
     ]
   },
   "reputation": {
@@ -170,12 +170,13 @@
     "start": 50,
     "hostile": 40,
     "enter": 70,
-    "ally_all": 90,
+    "ally_all": 80,
     "building_broken": -5,
     "villager_attacked": -5,
     "trespass": -5,
     "threat_radius": 9,
-    "trap_see": 50
+    "trap_see": 50,
+    "ruler": 90
   },
   "quests": [
     "quest_empire_barricade",

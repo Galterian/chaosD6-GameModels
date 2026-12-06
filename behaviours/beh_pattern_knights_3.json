@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_knights_3",
+  "kind": "pattern",
+  "race": "race_knights",
+  "version": "1.0.0",
+  "name": "Tourney Court",
+  "summary": "A court of tournaments and pageants where reputation is everything and gossip travels faster than horses.",
+  "priorities": [
+    "prestige",
+    "tournaments",
+    "courtly love"
+  ],
+  "raid_bias": "rarely",
+  "diplomacy": "open",
+  "trust_start": 1,
+  "gullibility": 0.5,
+  "curiosity": 0.8,
+  "dialogue_hooks": [
+    "tournaments",
+    "gossip",
+    "romance"
+  ],
+  "goods_bias": [
+    "training at arms",
+    "steeds"
+  ],
+  "quirk": "Keeps a scoreboard of every guest's courtesy."
+}

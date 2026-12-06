@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_wood_elves_2",
+  "kind": "pattern",
+  "race": "race_wood_elves",
+  "version": "1.0.0",
+  "name": "Druid Circle",
+  "summary": "Mystics of the trees who speak for the forest and distrust anything made of iron.",
+  "priorities": [
+    "the forest's will",
+    "balance",
+    "healing"
+  ],
+  "raid_bias": "rarely",
+  "diplomacy": "wary",
+  "trust_start": 0,
+  "gullibility": 0.2,
+  "curiosity": 0.6,
+  "dialogue_hooks": [
+    "the trees' voices",
+    "balance",
+    "despoilers"
+  ],
+  "goods_bias": [
+    "herbs and healing",
+    "forest guides"
+  ],
+  "quirk": "Asks a tree's permission before answering you."
+}

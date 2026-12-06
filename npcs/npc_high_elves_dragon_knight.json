@@ -2,11 +2,11 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_high_elves_dragon_knight",
   "name": "Dragon Knight",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_high_elves",
   "role": "wanderer",
   "home": null,
-  "persona": "A patrol of one, keeping the wilds clear around the village.",
+  "persona": "A patrol of one, keeping the wilds clear around the village. A rogue of the roads: it cloaks itself (Invisibility) from those it counts as foes.",
   "lines": {
     "greet": [
       "Stand aside, I hunt."
@@ -32,12 +32,17 @@
     "life": 6,
     "actions_per_round": 3,
     "deck_effects": [
+      "effect_invisibility",
       "effect_fireball",
       "effect_shield",
       "effect_lightning",
-      "effect_haste"
+      "effect_haste",
+      "effect_invisibility"
     ],
-    "innate_effect": null
+    "innate_effect": null,
+    "classes": [
+      "class_rogue"
+    ]
   },
   "card": {
     "name": "Dragon Knight",

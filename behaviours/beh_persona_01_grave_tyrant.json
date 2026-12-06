@@ -1,0 +1,40 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_persona_01_grave_tyrant",
+  "kind": "personality",
+  "version": "1.0.0",
+  "step": 1,
+  "alignment_pct": 0,
+  "name": "The Grave Tyrant",
+  "summary": "Cold, total and remorseless; sees others only as servants or obstacles. Rules through fear and never forgives.",
+  "traits": [
+    "ruthless",
+    "patient",
+    "domineering",
+    "cold"
+  ],
+  "honesty": 0.3,
+  "gullibility": 0.1,
+  "curiosity": 0.4,
+  "temper": "calm",
+  "speech": {
+    "style": "Few words, each one a verdict.",
+    "emoji": [
+      "💀",
+      "⛓️"
+    ]
+  },
+  "asks": [
+    "who could challenge them",
+    "the weaknesses of the strong"
+  ],
+  "likes_in_others": [
+    "obedience",
+    "fear"
+  ],
+  "hates_in_others": [
+    "mercy",
+    "defiance",
+    "jokes"
+  ]
+}

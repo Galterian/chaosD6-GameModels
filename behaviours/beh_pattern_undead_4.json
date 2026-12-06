@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_undead_4",
+  "kind": "pattern",
+  "race": "race_undead",
+  "version": "1.0.0",
+  "name": "Bone Market",
+  "summary": "A strangely civil trading post of the dead, dealing in grave-goods and curses.",
+  "priorities": [
+    "trade",
+    "collect",
+    "patience"
+  ],
+  "raid_bias": "rarely",
+  "diplomacy": "open",
+  "trust_start": 1,
+  "gullibility": 0.2,
+  "curiosity": 0.6,
+  "dialogue_hooks": [
+    "grave-goods",
+    "prices",
+    "souls"
+  ],
+  "goods_bias": [
+    "grave-goods",
+    "undead servants"
+  ],
+  "quirk": "Prices are quoted in years of life."
+}

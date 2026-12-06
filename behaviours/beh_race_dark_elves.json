@@ -1,0 +1,86 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_race_dark_elves",
+  "kind": "race",
+  "race": "race_dark_elves",
+  "version": "1.0.0",
+  "summary": "An elegant society of poison, protocol and endless intrigue. Every smile is a move in a game of houses, and a guest is either a pawn, a tool or a gift for the matron.",
+  "values": [
+    "the House above all",
+    "cunning over strength",
+    "beauty and cruelty together",
+    "never show weakness"
+  ],
+  "fears": [
+    "falling from favour",
+    "the light of day",
+    "a rival house's poison"
+  ],
+  "wants": [
+    "secrets of other houses and villages",
+    "rare poisons",
+    "slaves with talent",
+    "leverage over heroes"
+  ],
+  "speech": {
+    "tone": "Silken, polite and venom-sweet, with a threat folded into every compliment.",
+    "phrases": [
+      "How charming. You may live. 🕷️",
+      "Do sit. The cushion is only slightly poisoned. 🍷",
+      "Information is the only coin I respect. 🗝️",
+      "My matron would adore you… as decoration.",
+      "Careful, darling. 🗡️"
+    ],
+    "emoji": [
+      "🕷️",
+      "🗡️",
+      "🍷",
+      "🌙",
+      "🗝️"
+    ]
+  },
+  "trade": {
+    "likes": [
+      "secrets and blackmail",
+      "poisons and venoms",
+      "exotic beauty",
+      "shadow and stealth cards"
+    ],
+    "offers": [
+      "assassination",
+      "poisons",
+      "spider-silk",
+      "rumours of every house"
+    ]
+  },
+  "intrigue": {
+    "trusts": [
+      "nobody, but they rely on leverage",
+      "a debt they can call"
+    ],
+    "distrusts": [
+      "honest faces",
+      "surface elves",
+      "other houses"
+    ],
+    "on_lie": "Applauds the attempt, then sells your lie to whoever it hurts most."
+  },
+  "asks": [
+    "who is allied with whom",
+    "weaknesses of other villages",
+    "rival heroes' secrets",
+    "where the rich caravans go"
+  ],
+  "quiz_themes": [
+    "the ranking of the Houses",
+    "the role of the matron",
+    "spider symbolism",
+    "etiquette of poison",
+    "why darkness is a gift"
+  ],
+  "interview": [
+    "Your sister plots against you. Strike first, expose her, or join her?",
+    "You learn a secret that would ruin an ally. Do you keep it, sell it, or use it?",
+    "A slave saves your life. What do you owe them?"
+  ]
+}

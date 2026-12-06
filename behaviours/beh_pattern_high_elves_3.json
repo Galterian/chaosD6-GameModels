@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_high_elves_3",
+  "kind": "pattern",
+  "race": "race_high_elves",
+  "version": "1.0.0",
+  "name": "Court of Song",
+  "summary": "Artists and poets who value beauty above all and reward guests who bring art, tales and grace.",
+  "priorities": [
+    "beauty",
+    "art",
+    "harmony"
+  ],
+  "raid_bias": "rarely",
+  "diplomacy": "open",
+  "trust_start": 2,
+  "gullibility": 0.3,
+  "curiosity": 0.8,
+  "dialogue_hooks": [
+    "poetry",
+    "beauty",
+    "legends"
+  ],
+  "goods_bias": [
+    "enchantments",
+    "healing"
+  ],
+  "quirk": "Responds to rudeness with a sad little song about it."
+}

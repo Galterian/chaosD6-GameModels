@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_dwarves_4",
+  "kind": "pattern",
+  "race": "race_dwarves",
+  "version": "1.0.0",
+  "name": "Brewers' Moot",
+  "summary": "A jolly hold of brewers where disputes end at the tap; still stubborn, but easier to please.",
+  "priorities": [
+    "the best ale",
+    "merry company",
+    "fair dealing"
+  ],
+  "raid_bias": "rarely",
+  "diplomacy": "open",
+  "trust_start": 3,
+  "gullibility": 0.5,
+  "curiosity": 0.6,
+  "dialogue_hooks": [
+    "ale",
+    "stories",
+    "festivals"
+  ],
+  "goods_bias": [
+    "ale",
+    "stonework"
+  ],
+  "quirk": "Judges your honesty by how you hold your ale."
+}

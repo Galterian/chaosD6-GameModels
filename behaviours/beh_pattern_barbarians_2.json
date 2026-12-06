@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_barbarians_2",
+  "kind": "pattern",
+  "race": "race_barbarians",
+  "version": "1.0.0",
+  "name": "Hearthfire Steading",
+  "summary": "A farming clan that fights only when pushed; they value the harvest, the herds and a guest who brings news of weather and wolves.",
+  "priorities": [
+    "protect the herds",
+    "a full winter store",
+    "keep old feuds cold"
+  ],
+  "raid_bias": "den",
+  "diplomacy": "open",
+  "trust_start": 2,
+  "gullibility": 0.5,
+  "curiosity": 0.5,
+  "dialogue_hooks": [
+    "the harvest",
+    "wolves and weather",
+    "old feuds"
+  ],
+  "goods_bias": [
+    "smoked meat",
+    "hides"
+  ],
+  "quirk": "Measures time by how many feasts ago something happened."
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_undead_1",
+  "kind": "pattern",
+  "race": "race_undead",
+  "version": "1.0.0",
+  "name": "Necropolis",
+  "summary": "A city of the dead under a lich, ordered, silent and deeply bureaucratic.",
+  "priorities": [
+    "the lich's order",
+    "the eternal",
+    "collect souls"
+  ],
+  "raid_bias": "village",
+  "diplomacy": "wary",
+  "trust_start": -1,
+  "gullibility": 0.1,
+  "curiosity": 0.5,
+  "dialogue_hooks": [
+    "the master",
+    "souls",
+    "order"
+  ],
+  "goods_bias": [
+    "undead servants",
+    "necromantic secrets"
+  ],
+  "quirk": "Keeps a ledger of everyone who will die, with dates."
+}

@@ -1,0 +1,39 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_persona_04_hungry_opportunist",
+  "kind": "personality",
+  "version": "1.0.0",
+  "step": 4,
+  "alignment_pct": 20,
+  "name": "The Hungry Opportunist",
+  "summary": "Takes whatever is not nailed down and the nails too. Loyal only while it pays.",
+  "traits": [
+    "greedy",
+    "shrewd",
+    "restless",
+    "disloyal"
+  ],
+  "honesty": 0.3,
+  "gullibility": 0.4,
+  "curiosity": 0.7,
+  "temper": "touchy",
+  "speech": {
+    "style": "Fast, hungry talk about gain.",
+    "emoji": [
+      "💰",
+      "🐀"
+    ]
+  },
+  "asks": [
+    "what you carry",
+    "where the loot is"
+  ],
+  "likes_in_others": [
+    "cleverness",
+    "generosity to them"
+  ],
+  "hates_in_others": [
+    "sharing",
+    "rules"
+  ]
+}

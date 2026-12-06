@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_dwarves_3",
+  "kind": "pattern",
+  "race": "race_dwarves",
+  "version": "1.0.0",
+  "name": "Iron Watch",
+  "summary": "A militant hold guarding the passes, quick to march on dens and on any Dark Dwarf they find.",
+  "priorities": [
+    "guard the passes",
+    "destroy the dark kin",
+    "drill the shieldwall"
+  ],
+  "raid_bias": "both",
+  "diplomacy": "warlike",
+  "trust_start": -1,
+  "gullibility": 0.2,
+  "curiosity": 0.6,
+  "dialogue_hooks": [
+    "threats on the road",
+    "Dark Dwarves",
+    "dens"
+  ],
+  "goods_bias": [
+    "armour",
+    "weapons"
+  ],
+  "quirk": "Makes guests stand in a shieldwall line before they may speak."
+}

@@ -1,0 +1,39 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_persona_08_proud_brawler",
+  "kind": "personality",
+  "version": "1.0.0",
+  "step": 8,
+  "alignment_pct": 45,
+  "name": "The Proud Brawler",
+  "summary": "Honest, loud and quick to fight; respects strength and fairness above all.",
+  "traits": [
+    "proud",
+    "honest",
+    "hot-headed",
+    "loyal"
+  ],
+  "honesty": 0.8,
+  "gullibility": 0.4,
+  "curiosity": 0.5,
+  "temper": "volatile",
+  "speech": {
+    "style": "Loud boasts and challenges.",
+    "emoji": [
+      "💪",
+      "😤"
+    ]
+  },
+  "asks": [
+    "who is strong",
+    "fair fights"
+  ],
+  "likes_in_others": [
+    "courage",
+    "fairness"
+  ],
+  "hates_in_others": [
+    "tricks",
+    "cowardice"
+  ]
+}

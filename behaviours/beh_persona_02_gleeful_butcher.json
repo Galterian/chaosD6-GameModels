@@ -1,0 +1,41 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_persona_02_gleeful_butcher",
+  "kind": "personality",
+  "version": "1.0.0",
+  "step": 2,
+  "alignment_pct": 5,
+  "name": "The Gleeful Butcher",
+  "summary": "Enjoys cruelty openly and laughs at suffering. Unpredictable, but honest about wanting to hurt you.",
+  "traits": [
+    "sadistic",
+    "cheerful",
+    "reckless",
+    "blunt"
+  ],
+  "honesty": 0.6,
+  "gullibility": 0.3,
+  "curiosity": 0.5,
+  "temper": "volatile",
+  "speech": {
+    "style": "Giggling threats and cheerful gore.",
+    "emoji": [
+      "😈",
+      "🔪",
+      "😂"
+    ]
+  },
+  "asks": [
+    "who is afraid of what",
+    "where the weak hide"
+  ],
+  "likes_in_others": [
+    "fear",
+    "boldness"
+  ],
+  "hates_in_others": [
+    "pity",
+    "cowardice",
+    "boring talk"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_undead_3",
+  "kind": "pattern",
+  "race": "race_undead",
+  "version": "1.0.0",
+  "name": "Haunted Hall",
+  "summary": "Ghosts bound to old grudges, tragic and bitter, who trade secrets for vengeance.",
+  "priorities": [
+    "old vengeance",
+    "rest",
+    "memory"
+  ],
+  "raid_bias": "den",
+  "diplomacy": "scheming",
+  "trust_start": 0,
+  "gullibility": 0.3,
+  "curiosity": 0.8,
+  "dialogue_hooks": [
+    "old grudges",
+    "their deaths",
+    "secrets"
+  ],
+  "goods_bias": [
+    "necromantic secrets",
+    "grave-goods"
+  ],
+  "quirk": "Candles flicker whenever someone lies."
+}

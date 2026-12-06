@@ -1,0 +1,32 @@
+{
+  "schema": "chaosd6.quest/1",
+  "id": "quest_knights_trade_invisibility",
+  "name": "The Rogue's Veil",
+  "version": "1.0.0",
+  "race": "race_knights",
+  "giver": "npc_knights_ambusher",
+  "need_text": "one effect card from your archive",
+  "need": {
+    "some": [
+      {
+        "var": "player.archive"
+      },
+      {
+        "==": [
+          {
+            "var": "kind"
+          },
+          "effect"
+        ]
+      }
+    ]
+  },
+  "consume": true,
+  "rewards": [
+    {
+      "kind": "effect",
+      "id": "effect_invisibility"
+    }
+  ],
+  "repeatable": false
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_empire_3",
+  "kind": "pattern",
+  "race": "race_empire",
+  "version": "1.0.0",
+  "name": "Temple of the Sun",
+  "summary": "A pious town where the priests of the Sun lead; zealous against the undead and generous to the faithful.",
+  "priorities": [
+    "purge the undead",
+    "charity",
+    "faith"
+  ],
+  "raid_bias": "den",
+  "diplomacy": "open",
+  "trust_start": 1,
+  "gullibility": 0.5,
+  "curiosity": 0.5,
+  "dialogue_hooks": [
+    "the faith",
+    "the undead",
+    "pilgrims"
+  ],
+  "goods_bias": [
+    "blessings",
+    "bread"
+  ],
+  "quirk": "Rings the temple bell every time someone tells the truth."
+}

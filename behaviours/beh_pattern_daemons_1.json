@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_daemons_1",
+  "kind": "pattern",
+  "race": "race_daemons",
+  "version": "1.0.0",
+  "name": "Court of Contracts",
+  "summary": "A bureaucracy of fiends where every favour is notarised; they welcome strangers to sign, and enforce every clause.",
+  "priorities": [
+    "more signed pacts",
+    "perfect enforcement",
+    "climb the infernal ranks"
+  ],
+  "raid_bias": "rarely",
+  "diplomacy": "scheming",
+  "trust_start": 0,
+  "gullibility": 0.1,
+  "curiosity": 0.8,
+  "dialogue_hooks": [
+    "fine print",
+    "debts and favours",
+    "who signed what"
+  ],
+  "goods_bias": [
+    "infernal pacts",
+    "forbidden knowledge"
+  ],
+  "quirk": "Keeps a quill of bone at the gate; nobody passes without initialling something."
+}

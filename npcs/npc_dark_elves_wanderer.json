@@ -2,11 +2,11 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_dark_elves_wanderer",
   "name": "Dark Rider",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_dark_elves",
   "role": "wanderer",
   "home": null,
-  "persona": "Walks the wide circle around the villages of the Dark Elves.",
+  "persona": "Walks the wide circle around the villages of the Dark Elves. A rogue of the roads: it cloaks itself (Invisibility) from those it counts as foes.",
   "lines": {
     "greet": [
       "Fair road, friend."
@@ -32,12 +32,16 @@
     "life": 5,
     "actions_per_round": 2,
     "deck_effects": [
-      "effect_poison",
       "effect_invisibility",
+      "effect_poison",
       "effect_sleep",
-      "effect_shield"
+      "effect_shield",
+      "effect_invisibility"
     ],
-    "innate_effect": null
+    "innate_effect": null,
+    "classes": [
+      "class_rogue"
+    ]
   },
   "card": {
     "name": "Dark Rider",

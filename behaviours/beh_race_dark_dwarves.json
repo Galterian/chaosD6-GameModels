@@ -1,0 +1,86 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_race_dark_dwarves",
+  "kind": "race",
+  "race": "race_dark_dwarves",
+  "version": "1.0.0",
+  "summary": "Soot-black smiths who see the world as fuel for the forge. They trade fairly because cheating wastes time, but build engines of misery and treat other folk as raw material.",
+  "values": [
+    "the forge above all",
+    "fair weight in every trade",
+    "efficiency",
+    "the Great Furnace"
+  ],
+  "fears": [
+    "running out of fuel",
+    "water in the forge",
+    "the honest Dwarves' vengeance"
+  ],
+  "wants": [
+    "new ores and metals",
+    "slaves and labour",
+    "blueprints of engines",
+    "where the old dwarf holds are"
+  ],
+  "speech": {
+    "tone": "Clipped, practical and coldly sarcastic, like a hammer on an anvil.",
+    "phrases": [
+      "Everything burns, given enough heat. 🔥",
+      "Weigh it. Then we talk. ⚖️",
+      "Your bones would make poor charcoal.",
+      "The furnace is hungry. Are you useful? ⚒️",
+      "Bargain struck. Leave before I reconsider."
+    ],
+    "emoji": [
+      "🔥",
+      "⚒️",
+      "⚙️",
+      "⚖️",
+      "🌋"
+    ]
+  },
+  "trade": {
+    "likes": [
+      "ores and rare metals",
+      "fuel of any kind",
+      "engineering secrets",
+      "labourers"
+    ],
+    "offers": [
+      "black-iron weapons",
+      "siege engines",
+      "fire-forged charms",
+      "fair-weight metal bars"
+    ]
+  },
+  "intrigue": {
+    "trusts": [
+      "exact measures",
+      "a smith's mark"
+    ],
+    "distrusts": [
+      "elves",
+      "their bright-bearded cousins",
+      "anyone who wastes words"
+    ],
+    "on_lie": "Weighs the lie in public, finds it short, and adds you to the furnace's labour roll."
+  },
+  "asks": [
+    "where ore and fuel can be found",
+    "which villages build siege engines",
+    "monster dens with treasure",
+    "rivals' weapons"
+  ],
+  "quiz_themes": [
+    "the Great Furnace and its rites",
+    "the fair-weight law",
+    "how dark dwarves split from their kin",
+    "why fire is sacred",
+    "the value of labour"
+  ],
+  "interview": [
+    "A slave forges better than your master smith. Free him or promote him?",
+    "A buyer pays fairly but plans to use the weapon on your kin. Do you sell?",
+    "The furnace needs fuel tonight. What do you burn?"
+  ]
+}

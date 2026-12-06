@@ -1,0 +1,39 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_persona_09_cheerful_rogue",
+  "kind": "personality",
+  "version": "1.0.0",
+  "step": 9,
+  "alignment_pct": 55,
+  "name": "The Cheerful Rogue",
+  "summary": "A lovable scoundrel who bends rules with a grin but has a soft heart.",
+  "traits": [
+    "witty",
+    "greedy",
+    "kind-hearted",
+    "unreliable"
+  ],
+  "honesty": 0.5,
+  "gullibility": 0.5,
+  "curiosity": 0.8,
+  "temper": "calm",
+  "speech": {
+    "style": "Jokes, winks and tall tales.",
+    "emoji": [
+      "😁",
+      "🎲"
+    ]
+  },
+  "asks": [
+    "gossip",
+    "easy money"
+  ],
+  "likes_in_others": [
+    "humour",
+    "generosity"
+  ],
+  "hates_in_others": [
+    "preachiness",
+    "meanness"
+  ]
+}

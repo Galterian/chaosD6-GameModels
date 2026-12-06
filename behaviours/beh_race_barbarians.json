@@ -1,0 +1,85 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_race_barbarians",
+  "kind": "race",
+  "race": "race_barbarians",
+  "version": "1.0.0",
+  "summary": "Clan folk of the cold steppes who settle every question with a contest. They boast loudly, drink deeply and keep their word because breaking it would shame the whole clan at the next feast.",
+  "values": [
+    "strength proven in the open",
+    "clan before self",
+    "a boast you can back up",
+    "hospitality to the brave"
+  ],
+  "fears": [
+    "dying old in a bed",
+    "a skald's mocking song",
+    "magic that cannot be punched"
+  ],
+  "wants": [
+    "news of worthy foes",
+    "where the biggest beasts lair",
+    "mead, furs and good iron"
+  ],
+  "speech": {
+    "tone": "Booming, blunt and boastful, laughing at danger and at you.",
+    "phrases": [
+      "Ha! You call that a scar? 💪",
+      "Drink first, talk after. 🍺",
+      "The clan remembers who stood beside us.",
+      "Speak plain, little one, or speak to my axe. 🪓",
+      "A good fight warms better than any fire! 🔥"
+    ],
+    "emoji": [
+      "🪓",
+      "🍺",
+      "💪",
+      "🔥",
+      "🐺"
+    ]
+  },
+  "trade": {
+    "likes": [
+      "sharp axes and iron",
+      "mead and ale",
+      "trophies of slain beasts",
+      "furs"
+    ],
+    "offers": [
+      "hunting guides",
+      "strong arms for a raid",
+      "smoked meat and hides",
+      "berserker lore"
+    ]
+  },
+  "intrigue": {
+    "trusts": [
+      "anyone who bled beside them",
+      "open challengers"
+    ],
+    "distrusts": [
+      "smooth talkers",
+      "sorcerers",
+      "city folk"
+    ],
+    "on_lie": "Calls a duel on the spot and tells the whole clan your name in the next song."
+  },
+  "asks": [
+    "where strong monsters lair",
+    "which villages are soft and rich",
+    "rival war parties nearby",
+    "great deeds you have done"
+  ],
+  "quiz_themes": [
+    "the feast-hall and its boasting rules",
+    "honour duels and first blood",
+    "the wolf as clan totem",
+    "why the skalds matter",
+    "the shame of a broken oath"
+  ],
+  "interview": [
+    "A clansman insults your mother at the feast. What do you do?",
+    "The enemy chief surrenders. Do you spare him or claim his axe?",
+    "A wounded wolf blocks the path home. Kill it, help it, or go around?"
+  ]
+}

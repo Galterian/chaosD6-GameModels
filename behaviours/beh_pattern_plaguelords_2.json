@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_plaguelords_2",
+  "kind": "pattern",
+  "race": "race_plaguelords",
+  "version": "1.0.0",
+  "name": "Alchemist Bog",
+  "summary": "A village of mad alchemists more interested in experiments than conquest, trading cures and curses alike.",
+  "priorities": [
+    "experiments",
+    "discoveries",
+    "rare ingredients"
+  ],
+  "raid_bias": "den",
+  "diplomacy": "open",
+  "trust_start": 1,
+  "gullibility": 0.4,
+  "curiosity": 0.9,
+  "dialogue_hooks": [
+    "ingredients",
+    "experiments",
+    "symptoms"
+  ],
+  "goods_bias": [
+    "strange potions",
+    "cures"
+  ],
+  "quirk": "Takes a small sample of everyone who visits. Of what, nobody asks."
+}

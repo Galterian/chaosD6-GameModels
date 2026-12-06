@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_minotaurs_4",
+  "kind": "pattern",
+  "race": "race_minotaurs",
+  "version": "1.0.0",
+  "name": "Grazing Commons",
+  "summary": "A peaceful herd of farmers and herders, proud and slow to anger, friendly to honest travellers.",
+  "priorities": [
+    "the herd's safety",
+    "good pasture",
+    "fairness"
+  ],
+  "raid_bias": "den",
+  "diplomacy": "open",
+  "trust_start": 2,
+  "gullibility": 0.4,
+  "curiosity": 0.5,
+  "dialogue_hooks": [
+    "pasture",
+    "weather",
+    "predators"
+  ],
+  "goods_bias": [
+    "bull-hide",
+    "brute labour"
+  ],
+  "quirk": "Offers every guest a handful of grass as a greeting."
+}

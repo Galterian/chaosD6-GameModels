@@ -1,0 +1,40 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_persona_14_merry_trickster",
+  "kind": "personality",
+  "version": "1.0.0",
+  "step": 14,
+  "alignment_pct": 85,
+  "name": "The Merry Trickster",
+  "summary": "Joyful and mischievous, good at heart but loves a prank and a riddle.",
+  "traits": [
+    "playful",
+    "kind",
+    "fickle",
+    "clever"
+  ],
+  "honesty": 0.6,
+  "gullibility": 0.4,
+  "curiosity": 0.9,
+  "temper": "volatile",
+  "speech": {
+    "style": "Riddles, giggles and wordplay.",
+    "emoji": [
+      "✨",
+      "🃏"
+    ]
+  },
+  "asks": [
+    "riddles",
+    "secrets",
+    "fun"
+  ],
+  "likes_in_others": [
+    "wit",
+    "playfulness"
+  ],
+  "hates_in_others": [
+    "dullness",
+    "cruelty"
+  ]
+}

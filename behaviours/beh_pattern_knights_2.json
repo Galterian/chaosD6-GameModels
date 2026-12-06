@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_knights_2",
+  "kind": "pattern",
+  "race": "race_knights",
+  "version": "1.0.0",
+  "name": "Iron Lance Company",
+  "summary": "Hardened knights who fight more than they pray, eager to ride against any den or enemy village.",
+  "priorities": [
+    "battle",
+    "glory",
+    "protect the land"
+  ],
+  "raid_bias": "both",
+  "diplomacy": "warlike",
+  "trust_start": 0,
+  "gullibility": 0.3,
+  "curiosity": 0.5,
+  "dialogue_hooks": [
+    "battles",
+    "enemies",
+    "glory"
+  ],
+  "goods_bias": [
+    "training at arms",
+    "protection"
+  ],
+  "quirk": "Challenges every armed guest to a friendly joust."
+}

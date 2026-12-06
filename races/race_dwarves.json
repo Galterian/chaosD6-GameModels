@@ -2,9 +2,10 @@
   "schema": "chaosd6.race/1",
   "id": "race_dwarves",
   "name": "Dwarves",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "alignment": "good",
   "alignment_pct": 75,
+  "ruler_title": "Thane",
   "temper": "Stubborn, honest and slow to trust; a dwarf remembers a debt — and a grudge — for three generations.",
   "village": "vil_dwarves",
   "village_names": {
@@ -82,7 +83,7 @@
     "npc_dwarves_ram",
     "npc_dwarves_engineer",
     "npc_dwarves_trap_seeker",
-    "npc_dwarves_trap_seeker2"
+    "npc_dwarves_ambusher"
   ],
   "card": {
     "name": "Dwarves",

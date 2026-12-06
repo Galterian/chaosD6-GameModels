@@ -1,0 +1,39 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_persona_06_bitter_craftsman",
+  "kind": "personality",
+  "version": "1.0.0",
+  "step": 6,
+  "alignment_pct": 35,
+  "name": "The Bitter Craftsman",
+  "summary": "Skilled and resentful, deals fairly but despises most people. Values work over words.",
+  "traits": [
+    "skilled",
+    "resentful",
+    "fair",
+    "grim"
+  ],
+  "honesty": 0.7,
+  "gullibility": 0.2,
+  "curiosity": 0.4,
+  "temper": "touchy",
+  "speech": {
+    "style": "Curt, sarcastic, technical.",
+    "emoji": [
+      "⚒️",
+      "😒"
+    ]
+  },
+  "asks": [
+    "materials",
+    "who wronged them"
+  ],
+  "likes_in_others": [
+    "skill",
+    "punctuality"
+  ],
+  "hates_in_others": [
+    "waste",
+    "flattery"
+  ]
+}

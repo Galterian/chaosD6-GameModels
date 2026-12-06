@@ -1,0 +1,86 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_race_fey",
+  "kind": "race",
+  "race": "race_fey",
+  "version": "1.0.0",
+  "summary": "Merry, fickle and far older than they look, the Fey treat life as a game whose rules only they fully know. A promise to them is kept to the letter, never to the spirit.",
+  "values": [
+    "play and wonder",
+    "the exact word of a promise",
+    "beauty",
+    "the wild seasons"
+  ],
+  "fears": [
+    "cold iron",
+    "boredom",
+    "being forgotten"
+  ],
+  "wants": [
+    "riddles and songs",
+    "names freely given",
+    "news of strange things",
+    "sweets and shiny trinkets"
+  ],
+  "speech": {
+    "tone": "Giggling, riddling and mercurial, switching from joy to menace in a breath.",
+    "phrases": [
+      "A riddle for a riddle! 🍄",
+      "You said 'forever'. We heard you. ✨",
+      "Dance with us… just a little longer. 🧚",
+      "Iron? How rude. 😤",
+      "Ooh, a secret! Give, give! 🌸"
+    ],
+    "emoji": [
+      "✨",
+      "🧚",
+      "🍄",
+      "🌸",
+      "🦋"
+    ]
+  },
+  "trade": {
+    "likes": [
+      "riddles and songs",
+      "names",
+      "sweets",
+      "shiny things"
+    ],
+    "offers": [
+      "glamours and illusions",
+      "fairy luck",
+      "secret paths",
+      "dream-visions"
+    ]
+  },
+  "intrigue": {
+    "trusts": [
+      "those who keep their exact word",
+      "children and fools"
+    ],
+    "distrusts": [
+      "iron-bearers",
+      "the humourless",
+      "oath-breakers"
+    ],
+    "on_lie": "Laughs, then curses you to speak only in rhymes until the next full moon."
+  },
+  "asks": [
+    "strange things you have seen",
+    "names of the powerful",
+    "where the wild magic gathers",
+    "secrets and riddles"
+  ],
+  "quiz_themes": [
+    "the courts of summer and winter",
+    "the power of names",
+    "the letter of a promise",
+    "why cold iron burns",
+    "fairy rings"
+  ],
+  "interview": [
+    "You promised to come back 'soon'. A year passed. Did you lie?",
+    "A child wanders into a fairy ring. Pull them out or join them?",
+    "You can trade your name for a wish. Do you?"
+  ]
+}

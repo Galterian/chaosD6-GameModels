@@ -2,11 +2,11 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_empire_elephant_caravan",
   "name": "Caravan Elephant",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_empire",
   "role": "wanderer",
   "home": null,
-  "persona": "A trade caravan on its slow round between the villages.",
+  "persona": "A trade caravan on its slow round between the villages. A rogue of the roads: it cloaks itself (Invisibility) from those it counts as foes.",
   "lines": {
     "greet": [
       "*the elephant trumpets*",
@@ -33,12 +33,17 @@
     "life": 6,
     "actions_per_round": 2,
     "deck_effects": [
+      "effect_invisibility",
       "effect_earthquake",
       "effect_shield",
       "effect_super_force",
-      "effect_potion_brew"
+      "effect_potion_brew",
+      "effect_invisibility"
     ],
-    "innate_effect": null
+    "innate_effect": null,
+    "classes": [
+      "class_rogue"
+    ]
   },
   "card": {
     "name": "Caravan Elephant",

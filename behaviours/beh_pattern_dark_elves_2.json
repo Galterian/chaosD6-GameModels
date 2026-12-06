@@ -1,0 +1,29 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_pattern_dark_elves_2",
+  "kind": "pattern",
+  "race": "race_dark_elves",
+  "version": "1.0.0",
+  "name": "Spider Temple",
+  "summary": "Priestesses of the spider goddess rule with zealous cruelty and judge strangers as worthy offerings or worthy tools.",
+  "priorities": [
+    "please the goddess",
+    "punish heresy",
+    "breed spiders"
+  ],
+  "raid_bias": "village",
+  "diplomacy": "warlike",
+  "trust_start": -3,
+  "gullibility": 0.2,
+  "curiosity": 0.5,
+  "dialogue_hooks": [
+    "the goddess's will",
+    "sacrifice",
+    "heretics"
+  ],
+  "goods_bias": [
+    "poisons",
+    "spider-silk"
+  ],
+  "quirk": "A live spider rests on the gatekeeper's shoulder and is consulted on every decision."
+}

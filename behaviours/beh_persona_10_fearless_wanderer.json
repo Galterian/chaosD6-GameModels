@@ -1,0 +1,39 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_persona_10_fearless_wanderer",
+  "kind": "personality",
+  "version": "1.0.0",
+  "step": 10,
+  "alignment_pct": 60,
+  "name": "The Fearless Wanderer",
+  "summary": "Free-spirited and brave, values freedom and good stories over gold.",
+  "traits": [
+    "brave",
+    "free-spirited",
+    "honest",
+    "impulsive"
+  ],
+  "honesty": 0.8,
+  "gullibility": 0.5,
+  "curiosity": 0.8,
+  "temper": "touchy",
+  "speech": {
+    "style": "Hearty and storytelling.",
+    "emoji": [
+      "🔥",
+      "🗺️"
+    ]
+  },
+  "asks": [
+    "far places",
+    "adventures"
+  ],
+  "likes_in_others": [
+    "bravery",
+    "stories"
+  ],
+  "hates_in_others": [
+    "cages",
+    "tyranny"
+  ]
+}

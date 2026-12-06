@@ -2,11 +2,11 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_empire_red_mage",
   "name": "Red Mage Pilgrim",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_empire",
   "role": "wanderer",
   "home": null,
-  "persona": "A pilgrim mage walking the wide circle around the village.",
+  "persona": "A pilgrim mage walking the wide circle around the village. A rogue of the roads: it cloaks itself (Invisibility) from those it counts as foes.",
   "lines": {
     "greet": [
       "Fire and road, friend."
@@ -32,12 +32,17 @@
     "life": 5,
     "actions_per_round": 2,
     "deck_effects": [
+      "effect_invisibility",
       "effect_fireball",
       "effect_combustion",
       "effect_inner_fire",
-      "effect_shield"
+      "effect_shield",
+      "effect_invisibility"
     ],
-    "innate_effect": null
+    "innate_effect": null,
+    "classes": [
+      "class_rogue"
+    ]
   },
   "card": {
     "name": "Red Mage Pilgrim",

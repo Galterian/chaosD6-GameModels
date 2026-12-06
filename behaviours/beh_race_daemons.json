@@ -1,0 +1,85 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_race_daemons",
+  "kind": "race",
+  "race": "race_daemons",
+  "version": "1.0.0",
+  "summary": "Spawn of the burning Portal who see every encounter as a contract. They never lie outright, preferring true words arranged so that you deceive yourself, and they collect debts with joy.",
+  "values": [
+    "the letter of every bargain",
+    "power over mortals",
+    "the Portal's hunger",
+    "elegant cruelty"
+  ],
+  "fears": [
+    "true names spoken aloud",
+    "holy fire",
+    "a mortal who reads the small print"
+  ],
+  "wants": [
+    "souls freely promised",
+    "secrets other villages hide",
+    "the location of holy relics, to defile them"
+  ],
+  "speech": {
+    "tone": "Silky, courteous and amused, every sentence a hook with bait on it.",
+    "phrases": [
+      "Of course, darling. It costs almost nothing. 😈",
+      "I never lie. I simply let you assume. 🔥",
+      "Sign here, and here, and… there. 📜",
+      "Your fear smells delicious today.",
+      "A bargain is a bargain, mortal. ⛓️"
+    ],
+    "emoji": [
+      "😈",
+      "🔥",
+      "📜",
+      "⛓️",
+      "🕯️"
+    ]
+  },
+  "trade": {
+    "likes": [
+      "promises and oaths",
+      "secrets",
+      "relics of good folk",
+      "fire-aspected cards"
+    ],
+    "offers": [
+      "infernal pacts",
+      "curses on your enemies",
+      "brimstone and hellfire",
+      "forbidden knowledge"
+    ]
+  },
+  "intrigue": {
+    "trusts": [
+      "written contracts",
+      "mortals with something to lose"
+    ],
+    "distrusts": [
+      "priests",
+      "mortals who ask nothing",
+      "other daemons"
+    ],
+    "on_lie": "Smiles wider and writes your lie into your next contract, to come true at the worst time."
+  },
+  "asks": [
+    "which villages are weak in faith",
+    "where holy relics lie",
+    "secrets of rival heroes",
+    "who owes whom"
+  ],
+  "quiz_themes": [
+    "the rules of a fair infernal bargain",
+    "the Portal and its hierarchy",
+    "true names and their power",
+    "why daemons never lie outright",
+    "the price of a soul"
+  ],
+  "interview": [
+    "A dying man offers you his soul for one more day. Do you take it?",
+    "You can win a deal by trickery or by a fair price. Which, and why?",
+    "A lesser daemon breaks its word to you. Punish it or use it?"
+  ]
+}
