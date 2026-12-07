@@ -2,7 +2,7 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_empire_reeve",
   "name": "Reeve",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "race": "race_empire",
   "role": "quest_giver",
   "home": "bld_empire_archway",
@@ -43,7 +43,9 @@
     "quest_empire_barricade",
     "quest_empire_healing",
     "quest_empire_supply",
-    "quest_empire_couriers"
+    "quest_empire_couriers",
+    "quest_empire_epic_slay",
+    "quest_empire_epic_clean"
   ],
   "unit": {
     "stats": {

@@ -2,7 +2,7 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_minotaurs_quest_giver",
   "name": "Horn-King",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "race": "race_minotaurs",
   "role": "quest_giver",
   "home": "bld_minotaurs_keep",
@@ -40,7 +40,9 @@
   },
   "quests": [
     "quest_minotaurs_teach",
-    "quest_minotaurs_elders"
+    "quest_minotaurs_elders",
+    "quest_minotaurs_epic_slay",
+    "quest_minotaurs_epic_clean"
   ],
   "unit": {
     "stats": {

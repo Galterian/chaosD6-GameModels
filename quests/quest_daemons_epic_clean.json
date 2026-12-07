@@ -1,0 +1,35 @@
+{
+  "schema": "chaosd6.quest/1",
+  "id": "quest_daemons_epic_clean",
+  "name": "Epic deed: burn out the nest",
+  "version": "1.0.0",
+  "race": "race_daemons",
+  "giver": "npc_daemons_quest_giver",
+  "need_text": "the epic deed: clean out a whole Hive, Lair or Den",
+  "need": {
+    "some": [
+      {
+        "var": "player.deeds"
+      },
+      {
+        "==": [
+          {
+            "var": "kind"
+          },
+          "clean"
+        ]
+      }
+    ]
+  },
+  "consume": false,
+  "rewards": [
+    {
+      "kind": "reputation",
+      "value": 10
+    },
+    {
+      "kind": "epic"
+    }
+  ],
+  "repeatable": false
+}

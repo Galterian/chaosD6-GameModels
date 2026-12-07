@@ -1,0 +1,35 @@
+{
+  "schema": "chaosd6.quest/1",
+  "id": "quest_undead_epic_slay",
+  "name": "Epic deed: a rival's head",
+  "version": "1.0.0",
+  "race": "race_undead",
+  "giver": "npc_undead_quest_giver",
+  "need_text": "the epic deed: slay one of another village's people",
+  "need": {
+    "some": [
+      {
+        "var": "player.deeds"
+      },
+      {
+        "==": [
+          {
+            "var": "kind"
+          },
+          "slay"
+        ]
+      }
+    ]
+  },
+  "consume": false,
+  "rewards": [
+    {
+      "kind": "reputation",
+      "value": 10
+    },
+    {
+      "kind": "epic"
+    }
+  ],
+  "repeatable": false
+}

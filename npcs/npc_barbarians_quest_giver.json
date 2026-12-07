@@ -2,7 +2,7 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_barbarians_quest_giver",
   "name": "Chieftain",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "race": "race_barbarians",
   "role": "quest_giver",
   "home": "bld_barbarians_keep",
@@ -40,7 +40,9 @@
   },
   "quests": [
     "quest_barbarians_teach",
-    "quest_barbarians_elders"
+    "quest_barbarians_elders",
+    "quest_barbarians_epic_slay",
+    "quest_barbarians_epic_clean"
   ],
   "unit": {
     "stats": {
