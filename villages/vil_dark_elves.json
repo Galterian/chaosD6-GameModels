@@ -1,7 +1,7 @@
 {
   "schema": "chaosd6.village/1",
   "id": "vil_dark_elves",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "race": "race_dark_elves",
   "team": "{name} Village",
   "radius": 6,
@@ -90,6 +90,13 @@
       "at": [
         2,
         -4
+      ]
+    },
+    {
+      "building": "bld_dark_elves_hatchery",
+      "at": [
+        -2,
+        3
       ]
     }
   ],

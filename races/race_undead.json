@@ -2,7 +2,7 @@
   "schema": "chaosd6.race/1",
   "id": "race_undead",
   "name": "Undead",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "alignment": "evil",
   "alignment_pct": 0,
   "ruler_title": "Lich Lord",
@@ -59,7 +59,8 @@
     "bld_undead_workshop",
     "bld_undead_wizard",
     "bld_undead_merc",
-    "bld_undead_tower"
+    "bld_undead_tower",
+    "bld_undead_ossuary_night"
   ],
   "npcs": [
     "npc_undead_quest_giver",

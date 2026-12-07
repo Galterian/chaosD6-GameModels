@@ -1,0 +1,111 @@
+{
+  "schema": "chaosd6.building/1",
+  "id": "bld_dark_elves_hatchery",
+  "name": "The Spider-Queen's Hatchery",
+  "version": "1.0.0",
+  "race": "race_dark_elves",
+  "role": "city_heart_relic",
+  "placement": "near_city_center",
+  "bank": {
+    "stat": "world",
+    "value": 45
+  },
+  "blocks": true,
+  "produces": null,
+  "text": "Brood Hatching: three Spiders hatch on free hexes across the zone; every ally in 15 hexes gets +6 Matter on its next Attack (A).",
+  "relic": {
+    "element": "elem_souls",
+    "charge": {
+      "max_capacity": 45,
+      "current": 45,
+      "cost_per_use": 10,
+      "cooldown_turns": 10,
+      "regen_delay_turns": 50,
+      "regen_amount": 10
+    },
+    "zone": {
+      "radius": 15,
+      "activation_skill": "skill_dark_elves_brood_hatch",
+      "min_reputation": 70
+    },
+    "logic": {
+      "can_activate": {
+        "and": [
+          {
+            "cond": "relic_ready"
+          },
+          {
+            "cond": "relic_hero_welcome"
+          },
+          {
+            "cond": "relic_hero_near"
+          }
+        ]
+      },
+      "auto": {
+        "and": [
+          {
+            "cond": "relic_ready"
+          },
+          {
+            "cond": "relic_under_attack"
+          }
+        ]
+      },
+      "regen": {
+        "cond": "relic_regen_due"
+      },
+      "ally": {
+        "cond": "relic_friend"
+      },
+      "foe": {
+        "cond": "relic_hostile"
+      }
+    },
+    "ops": [
+      {
+        "op": "summon",
+        "unit": {
+          "name": "Spider",
+          "wbc3": "wbc3:Dark Elves/Spider",
+          "stats": {
+            "vitality": 5,
+            "world": 4,
+            "matter": 7,
+            "will": 4
+          },
+          "life": 2
+        },
+        "count": 3,
+        "turns": 10,
+        "near": "zone"
+      },
+      {
+        "op": "token",
+        "to": "allies",
+        "stat": "matter",
+        "value": 6,
+        "name": "Venom Fang",
+        "until": "next_attack"
+      }
+    ]
+  },
+  "card": {
+    "name": "The Spider-Queen's Hatchery",
+    "tags": [
+      "building",
+      "city_relic",
+      "radius_15",
+      "once_per_use"
+    ],
+    "resources": {
+      "source": "warlords3_battlecry",
+      "wbc3_name": "Spider Eggs",
+      "wbc3_race": "Neutral",
+      "sprites": {
+        "base": "assets/Sprites/Buildings/Neutral/Spider Eggs/Spider Eggs - base [BMEG].png",
+        "info": "assets/Sprites/Buildings/Neutral/Spider Eggs/Spider Eggs - info [BMEGi].png"
+      }
+    }
+  }
+}

@@ -2,7 +2,7 @@
   "schema": "chaosd6.race/1",
   "id": "race_swarm",
   "name": "Swarm",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "alignment": "evil",
   "alignment_pct": 20,
   "ruler_title": "Hive Mind",
@@ -59,7 +59,8 @@
     "bld_swarm_workshop",
     "bld_swarm_wizard",
     "bld_swarm_merc",
-    "bld_swarm_tower"
+    "bld_swarm_tower",
+    "bld_swarm_hive_dunekeep"
   ],
   "npcs": [
     "npc_swarm_quest_giver",

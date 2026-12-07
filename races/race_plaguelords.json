@@ -2,7 +2,7 @@
   "schema": "chaosd6.race/1",
   "id": "race_plaguelords",
   "name": "Plaguelords",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "alignment": "evil",
   "alignment_pct": 5,
   "ruler_title": "Plague Lord",
@@ -59,7 +59,8 @@
     "bld_plaguelords_workshop",
     "bld_plaguelords_wizard",
     "bld_plaguelords_merc",
-    "bld_plaguelords_tower"
+    "bld_plaguelords_tower",
+    "bld_plaguelords_cauldron"
   ],
   "npcs": [
     "npc_plaguelords_quest_giver",

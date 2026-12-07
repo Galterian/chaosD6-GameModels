@@ -1,0 +1,119 @@
+{
+  "schema": "chaosd6.building/1",
+  "id": "bld_knights_dancing_blade",
+  "name": "Shrine of the Dancing Blade",
+  "version": "1.0.0",
+  "race": "race_knights",
+  "role": "city_heart_relic",
+  "placement": "near_city_center",
+  "bank": {
+    "stat": "will",
+    "value": 45
+  },
+  "blocks": true,
+  "produces": null,
+  "text": "Summon Dancing Swords: two Dancing Swords (2 HP) rise on free hexes by the Shrine; every ally in 15 hexes gets +6 Matter against Shadow and Chaos foes (a permanent token).",
+  "relic": {
+    "element": "elem_concentration",
+    "charge": {
+      "max_capacity": 45,
+      "current": 45,
+      "cost_per_use": 10,
+      "cooldown_turns": 10,
+      "regen_delay_turns": 50,
+      "regen_amount": 10
+    },
+    "zone": {
+      "radius": 15,
+      "activation_skill": "skill_knights_dancing_blade",
+      "min_reputation": 70
+    },
+    "logic": {
+      "can_activate": {
+        "and": [
+          {
+            "cond": "relic_ready"
+          },
+          {
+            "cond": "relic_hero_welcome"
+          },
+          {
+            "cond": "relic_hero_near"
+          }
+        ]
+      },
+      "auto": {
+        "and": [
+          {
+            "cond": "relic_ready"
+          },
+          {
+            "cond": "relic_under_attack"
+          }
+        ]
+      },
+      "regen": {
+        "cond": "relic_regen_due"
+      },
+      "ally": {
+        "cond": "relic_friend"
+      },
+      "foe": {
+        "cond": "relic_hostile"
+      }
+    },
+    "ops": [
+      {
+        "op": "summon",
+        "unit": {
+          "name": "Dancing Sword",
+          "wbc3": "wbc3:Knights/Dancing Sword",
+          "stats": {
+            "vitality": 4,
+            "world": 4,
+            "matter": 8,
+            "will": 4
+          },
+          "life": 2
+        },
+        "count": 2,
+        "turns": 10,
+        "near": "relic"
+      },
+      {
+        "op": "token",
+        "to": "allies",
+        "stat": "matter",
+        "value": 6,
+        "name": "Blade of Dawn",
+        "vs": {
+          "<": [
+            {
+              "var": "target.alignment_pct"
+            },
+            40
+          ]
+        }
+      }
+    ]
+  },
+  "card": {
+    "name": "Shrine of the Dancing Blade",
+    "tags": [
+      "building",
+      "city_relic",
+      "radius_15",
+      "once_per_use"
+    ],
+    "resources": {
+      "source": "warlords3_battlecry",
+      "wbc3_name": "Shrine",
+      "wbc3_race": "Neutral",
+      "sprites": {
+        "base": "assets/Sprites/Buildings/Neutral/Shrine/Shrine - base [BMSH].png",
+        "construction": "assets/Sprites/Buildings/Neutral/Shrine/Shrine - construction [BMSHz].png",
+        "info": "assets/Sprites/Buildings/Neutral/Shrine/Shrine - info [BMSHi].png"
+      }
+    }
+  }
+}

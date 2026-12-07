@@ -1,0 +1,106 @@
+{
+  "schema": "chaosd6.building/1",
+  "id": "bld_swarm_hive_dunekeep",
+  "name": "The Hive Dunekeep",
+  "version": "1.0.0",
+  "race": "race_swarm",
+  "role": "city_heart_relic",
+  "placement": "near_city_center",
+  "bank": {
+    "stat": "world",
+    "value": 45
+  },
+  "blocks": true,
+  "produces": null,
+  "text": "Hive Jamming: every foe in 15 hexes may play at most one Empty Posture (EP) a turn for 3 turns; every ally gets +6 World and +6 Matter.",
+  "relic": {
+    "element": "elem_space",
+    "charge": {
+      "max_capacity": 45,
+      "current": 45,
+      "cost_per_use": 10,
+      "cooldown_turns": 10,
+      "regen_delay_turns": 50,
+      "regen_amount": 10
+    },
+    "zone": {
+      "radius": 15,
+      "activation_skill": "skill_swarm_ep_suppression",
+      "min_reputation": 70
+    },
+    "logic": {
+      "can_activate": {
+        "and": [
+          {
+            "cond": "relic_ready"
+          },
+          {
+            "cond": "relic_hero_welcome"
+          },
+          {
+            "cond": "relic_hero_near"
+          }
+        ]
+      },
+      "auto": {
+        "and": [
+          {
+            "cond": "relic_ready"
+          },
+          {
+            "cond": "relic_under_attack"
+          }
+        ]
+      },
+      "regen": {
+        "cond": "relic_regen_due"
+      },
+      "ally": {
+        "cond": "relic_friend"
+      },
+      "foe": {
+        "cond": "relic_hostile"
+      }
+    },
+    "ops": [
+      {
+        "op": "limit",
+        "to": "foes",
+        "card": "EP",
+        "max": 1
+      },
+      {
+        "op": "token",
+        "to": "allies",
+        "stat": "world",
+        "value": 6,
+        "name": "Hive Mind"
+      },
+      {
+        "op": "token",
+        "to": "allies",
+        "stat": "matter",
+        "value": 6,
+        "name": "Hive Mind"
+      }
+    ]
+  },
+  "card": {
+    "name": "The Hive Dunekeep",
+    "tags": [
+      "building",
+      "city_relic",
+      "radius_15",
+      "once_per_use"
+    ],
+    "resources": {
+      "source": "warlords3_battlecry",
+      "wbc3_name": "Dunekeep (level 4)",
+      "wbc3_race": "Swarm",
+      "sprites": {
+        "base": "assets/Sprites/Buildings/Swarm/Dunekeep (level 4)/Dunekeep (level 4) - base [BKR3].png",
+        "info": "assets/Sprites/Buildings/Swarm/Dunekeep (level 4)/Dunekeep (level 4) - info [BKR3i].png"
+      }
+    }
+  }
+}

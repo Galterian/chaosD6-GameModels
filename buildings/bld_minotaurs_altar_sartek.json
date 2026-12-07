@@ -1,0 +1,127 @@
+{
+  "schema": "chaosd6.building/1",
+  "id": "bld_minotaurs_altar_sartek",
+  "name": "Altar of Sartek and Sacred Pen",
+  "version": "1.0.0",
+  "race": "race_minotaurs",
+  "role": "city_heart_relic",
+  "placement": "near_city_center",
+  "bank": {
+    "stat": "vitality",
+    "value": 45
+  },
+  "blocks": true,
+  "produces": null,
+  "text": "Sartek's Blessing and Labyrinth Walls: every Minotaur in 15 hexes gets +6 Matter and +6 Vitality and wins its Attack ties; four quarter-circle barricade walls rise around the city, one per quadrant at a random range 9–15.",
+  "relic": {
+    "element": "elem_vitality",
+    "charge": {
+      "max_capacity": 45,
+      "current": 45,
+      "cost_per_use": 10,
+      "cooldown_turns": 10,
+      "regen_delay_turns": 50,
+      "regen_amount": 10
+    },
+    "zone": {
+      "radius": 15,
+      "activation_skill": "skill_minotaurs_sartek_labyrinth",
+      "min_reputation": 70
+    },
+    "logic": {
+      "can_activate": {
+        "and": [
+          {
+            "cond": "relic_ready"
+          },
+          {
+            "cond": "relic_hero_welcome"
+          },
+          {
+            "cond": "relic_hero_near"
+          }
+        ]
+      },
+      "auto": {
+        "and": [
+          {
+            "cond": "relic_ready"
+          },
+          {
+            "cond": "relic_under_attack"
+          }
+        ]
+      },
+      "regen": {
+        "cond": "relic_regen_due"
+      },
+      "ally": {
+        "and": [
+          {
+            "cond": "relic_friend"
+          },
+          {
+            "==": [
+              {
+                "var": "unit.race"
+              },
+              "race_minotaurs"
+            ]
+          }
+        ]
+      },
+      "foe": {
+        "cond": "relic_hostile"
+      }
+    },
+    "ops": [
+      {
+        "op": "token",
+        "to": "allies",
+        "stat": "matter",
+        "value": 6,
+        "name": "Sartek's Blessing"
+      },
+      {
+        "op": "token",
+        "to": "allies",
+        "stat": "vitality",
+        "value": 6,
+        "name": "Sartek's Blessing"
+      },
+      {
+        "op": "rider",
+        "to": "allies",
+        "kind": "attack_wins_ties",
+        "name": "Horns of Sartek"
+      },
+      {
+        "op": "walls",
+        "quadrants": 4,
+        "radius": [
+          9,
+          15
+        ],
+        "gap": 1
+      }
+    ]
+  },
+  "card": {
+    "name": "Altar of Sartek and Sacred Pen",
+    "tags": [
+      "building",
+      "city_relic",
+      "radius_15",
+      "once_per_use"
+    ],
+    "resources": {
+      "source": "warlords3_battlecry",
+      "wbc3_name": "Ziggurat (level 5)",
+      "wbc3_race": "Minotaurs",
+      "sprites": {
+        "base": "assets/Sprites/Buildings/Minotaurs/Ziggurat (level 5)/Ziggurat (level 5) - base [BKH4].png",
+        "info": "assets/Sprites/Buildings/Minotaurs/Ziggurat (level 5)/Ziggurat (level 5) - info [BKH4i].png"
+      }
+    }
+  }
+}

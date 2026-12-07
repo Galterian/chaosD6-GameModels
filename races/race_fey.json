@@ -2,7 +2,7 @@
   "schema": "chaosd6.race/1",
   "id": "race_fey",
   "name": "Fey",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "alignment": "good",
   "alignment_pct": 85,
   "ruler_title": "Monarch",
@@ -59,7 +59,8 @@
     "bld_fey_workshop",
     "bld_fey_wizard",
     "bld_fey_merc",
-    "bld_fey_tower"
+    "bld_fey_tower",
+    "bld_fey_prismatic_spire"
   ],
   "npcs": [
     "npc_fey_quest_giver",

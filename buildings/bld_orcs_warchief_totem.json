@@ -1,0 +1,100 @@
+{
+  "schema": "chaosd6.building/1",
+  "id": "bld_orcs_warchief_totem",
+  "name": "The Iron Warchief's Totem",
+  "version": "1.0.0",
+  "race": "race_orcs",
+  "role": "city_heart_relic",
+  "placement": "near_city_center",
+  "bank": {
+    "stat": "matter",
+    "value": 45
+  },
+  "blocks": true,
+  "produces": null,
+  "text": "Blood-Trophy Frenzy: every ally in 15 hexes gets +6 Matter and Blood-Trophy, kept until destroyed or purged: each enemy it kills gives it 1 HP.",
+  "relic": {
+    "element": "elem_earth",
+    "charge": {
+      "max_capacity": 45,
+      "current": 45,
+      "cost_per_use": 10,
+      "cooldown_turns": 10,
+      "regen_delay_turns": 50,
+      "regen_amount": 10
+    },
+    "zone": {
+      "radius": 15,
+      "activation_skill": "skill_orcs_blood_trophy",
+      "min_reputation": 70
+    },
+    "logic": {
+      "can_activate": {
+        "and": [
+          {
+            "cond": "relic_ready"
+          },
+          {
+            "cond": "relic_hero_welcome"
+          },
+          {
+            "cond": "relic_hero_near"
+          }
+        ]
+      },
+      "auto": {
+        "and": [
+          {
+            "cond": "relic_ready"
+          },
+          {
+            "cond": "relic_under_attack"
+          }
+        ]
+      },
+      "regen": {
+        "cond": "relic_regen_due"
+      },
+      "ally": {
+        "cond": "relic_friend"
+      },
+      "foe": {
+        "cond": "relic_hostile"
+      }
+    },
+    "ops": [
+      {
+        "op": "token",
+        "to": "allies",
+        "stat": "matter",
+        "value": 6,
+        "name": "Blood-Trophy Frenzy"
+      },
+      {
+        "op": "rider",
+        "to": "allies",
+        "kind": "on_kill_heal",
+        "value": 1,
+        "name": "Blood-Trophy"
+      }
+    ]
+  },
+  "card": {
+    "name": "The Iron Warchief's Totem",
+    "tags": [
+      "building",
+      "city_relic",
+      "radius_15",
+      "once_per_use"
+    ],
+    "resources": {
+      "source": "warlords3_battlecry",
+      "wbc3_name": "Circle of Power",
+      "wbc3_race": "Neutral",
+      "sprites": {
+        "base": "assets/Sprites/Buildings/Neutral/Circle of Power/Circle of Power - base [BMCP].png",
+        "info": "assets/Sprites/Buildings/Neutral/Circle of Power/Circle of Power - info [BMCPi].png"
+      }
+    }
+  }
+}

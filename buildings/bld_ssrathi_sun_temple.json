@@ -1,0 +1,100 @@
+{
+  "schema": "chaosd6.building/1",
+  "id": "bld_ssrathi_sun_temple",
+  "name": "Sun-Temple of Couatl",
+  "version": "1.0.0",
+  "race": "race_ssrathi",
+  "role": "city_heart_relic",
+  "placement": "near_city_center",
+  "bank": {
+    "stat": "matter",
+    "value": 45
+  },
+  "blocks": true,
+  "produces": null,
+  "text": "Couatl's Wrath (Chaos Scales): every foe in 15 hexes gets −6 on a random Pillar, every ally +6 on a random Pillar (each unit rolls its own, from the seed).",
+  "relic": {
+    "element": "elem_fire",
+    "charge": {
+      "max_capacity": 45,
+      "current": 45,
+      "cost_per_use": 10,
+      "cooldown_turns": 10,
+      "regen_delay_turns": 50,
+      "regen_amount": 10
+    },
+    "zone": {
+      "radius": 15,
+      "activation_skill": "skill_ssrathi_couatls_wrath",
+      "min_reputation": 70
+    },
+    "logic": {
+      "can_activate": {
+        "and": [
+          {
+            "cond": "relic_ready"
+          },
+          {
+            "cond": "relic_hero_welcome"
+          },
+          {
+            "cond": "relic_hero_near"
+          }
+        ]
+      },
+      "auto": {
+        "and": [
+          {
+            "cond": "relic_ready"
+          },
+          {
+            "cond": "relic_under_attack"
+          }
+        ]
+      },
+      "regen": {
+        "cond": "relic_regen_due"
+      },
+      "ally": {
+        "cond": "relic_friend"
+      },
+      "foe": {
+        "cond": "relic_hostile"
+      }
+    },
+    "ops": [
+      {
+        "op": "token",
+        "to": "foes",
+        "stat": "random",
+        "value": -6,
+        "name": "Couatl's Wrath"
+      },
+      {
+        "op": "token",
+        "to": "allies",
+        "stat": "random",
+        "value": 6,
+        "name": "Chaos Scales"
+      }
+    ]
+  },
+  "card": {
+    "name": "Sun-Temple of Couatl",
+    "tags": [
+      "building",
+      "city_relic",
+      "radius_15",
+      "once_per_use"
+    ],
+    "resources": {
+      "source": "warlords3_battlecry",
+      "wbc3_name": "Sun Temple (level 5)",
+      "wbc3_race": "Ssrathi",
+      "sprites": {
+        "base": "assets/Sprites/Buildings/Ssrathi/Sun Temple (level 5)/Sun Temple (level 5) - base [BKL4].png",
+        "info": "assets/Sprites/Buildings/Ssrathi/Sun Temple (level 5)/Sun Temple (level 5) - info [BKL4i].png"
+      }
+    }
+  }
+}

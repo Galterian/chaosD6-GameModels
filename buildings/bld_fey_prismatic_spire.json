@@ -1,0 +1,98 @@
+{
+  "schema": "chaosd6.building/1",
+  "id": "bld_fey_prismatic_spire",
+  "name": "Prismatic Crystal Spire",
+  "version": "1.0.0",
+  "race": "race_fey",
+  "role": "city_heart_relic",
+  "placement": "near_city_center",
+  "bank": {
+    "stat": "world",
+    "value": 45
+  },
+  "blocks": true,
+  "produces": null,
+  "text": "Spatial Banishment: every foe in 15 hexes is thrown 10 hexes away onto a free frontier hex (a cast in progress is interrupted) and gets −6 Will.",
+  "relic": {
+    "element": "elem_space",
+    "charge": {
+      "max_capacity": 45,
+      "current": 45,
+      "cost_per_use": 10,
+      "cooldown_turns": 10,
+      "regen_delay_turns": 50,
+      "regen_amount": 10
+    },
+    "zone": {
+      "radius": 15,
+      "activation_skill": "skill_fey_banishment",
+      "min_reputation": 70
+    },
+    "logic": {
+      "can_activate": {
+        "and": [
+          {
+            "cond": "relic_ready"
+          },
+          {
+            "cond": "relic_hero_welcome"
+          },
+          {
+            "cond": "relic_hero_near"
+          }
+        ]
+      },
+      "auto": {
+        "and": [
+          {
+            "cond": "relic_ready"
+          },
+          {
+            "cond": "relic_under_attack"
+          }
+        ]
+      },
+      "regen": {
+        "cond": "relic_regen_due"
+      },
+      "ally": {
+        "cond": "relic_friend"
+      },
+      "foe": {
+        "cond": "relic_hostile"
+      }
+    },
+    "ops": [
+      {
+        "op": "banish",
+        "to": "foes",
+        "range": 10
+      },
+      {
+        "op": "token",
+        "to": "foes",
+        "stat": "will",
+        "value": -6,
+        "name": "Unmoored"
+      }
+    ]
+  },
+  "card": {
+    "name": "Prismatic Crystal Spire",
+    "tags": [
+      "building",
+      "city_relic",
+      "radius_15",
+      "once_per_use"
+    ],
+    "resources": {
+      "source": "warlords3_battlecry",
+      "wbc3_name": "Crystal Mine (size 3)",
+      "wbc3_race": "Neutral",
+      "sprites": {
+        "base": "assets/Sprites/Buildings/Neutral/Crystal Mine (size 3)/Crystal Mine (size 3) - base [BRC2].png",
+        "info": "assets/Sprites/Buildings/Neutral/Crystal Mine (size 3)/Crystal Mine (size 3) - info [BRC2i].png"
+      }
+    }
+  }
+}

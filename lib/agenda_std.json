@@ -2,7 +2,7 @@
   "schema": "chaosd6.agenda-lib/1",
   "id": "agenda_std",
   "name": "Standard agendas",
-  "description": "Named JsonLogic conditions ({\"cond\": id}) and the role agendas villagers, wanderers and monsters extend. An agenda is an ordered rule list: the first rule whose `when` holds gives the unit its goal for this action. 2026-11-29: every village unit fights an enemy near; quest_guard (quest giver + guard), storyteller_healer; the gate unit / dragon leash from the wall (far_from_wall). 2026-11-29 (R6): condition `raiding` (ctx.raid: I march in my village's raid party) and rule `raid` → goal raid right after the fight in villager (smith, wizard, engineer), quest_guard (the leader), storyteller_healer and wanderer — they fight first, then march.",
+  "description": "Named JsonLogic conditions ({\"cond\": id}) and the role agendas villagers, wanderers and monsters extend. An agenda is an ordered rule list: the first rule whose `when` holds gives the unit its goal for this action. 2026-11-29: every village unit fights an enemy near; quest_guard (quest giver + guard), storyteller_healer; the gate unit / dragon leash from the wall (far_from_wall). 2026-11-29 (R6): condition `raiding` (ctx.raid: I march in my village's raid party) and rule `raid` → goal raid right after the fight in villager (smith, wizard, engineer), quest_guard (the leader), storyteller_healer and wanderer — they fight first, then march. 2026-12-07: the City-Heart Relic conditions relic_* (the relic logic of a city_heart_relic building, over { relic, zone, hero, village, unit, turn }). 2026-12-07: the City-Heart Relic conditions relic_* (the relic logic of a city_heart_relic building, over { relic, zone, hero, village, unit, turn }).",
   "conditions": {
     "hurt": {
       "<=": [
@@ -338,6 +338,179 @@
       "!!": [
         {
           "var": "raid"
+        }
+      ]
+    },
+    "relic_standing": {
+      "!": [
+        {
+          "var": "relic.broken"
+        }
+      ]
+    },
+    "relic_charged": {
+      ">=": [
+        {
+          "var": "relic.charge"
+        },
+        {
+          "var": "relic.cost_per_use"
+        }
+      ]
+    },
+    "relic_cooled": {
+      "or": [
+        {
+          "==": [
+            {
+              "var": "relic.last_used"
+            },
+            null
+          ]
+        },
+        {
+          ">=": [
+            {
+              "var": "turn"
+            },
+            {
+              "+": [
+                {
+                  "var": "relic.last_used"
+                },
+                {
+                  "var": "relic.cooldown_turns"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "relic_ready": {
+      "and": [
+        {
+          "cond": "relic_standing"
+        },
+        {
+          "cond": "relic_charged"
+        },
+        {
+          "cond": "relic_cooled"
+        }
+      ]
+    },
+    "relic_hero_welcome": {
+      ">=": [
+        {
+          "var": "hero.rep"
+        },
+        {
+          "var": "zone.min_reputation"
+        }
+      ]
+    },
+    "relic_hero_near": {
+      "<=": [
+        {
+          "var": "hero.dist"
+        },
+        {
+          "var": "zone.radius"
+        }
+      ]
+    },
+    "relic_under_attack": {
+      "and": [
+        {
+          "==": [
+            {
+              "var": "village.alarm"
+            },
+            1
+          ]
+        },
+        {
+          ">": [
+            {
+              "var": "village.foes_in_zone"
+            },
+            0
+          ]
+        }
+      ]
+    },
+    "relic_regen_due": {
+      "and": [
+        {
+          "cond": "relic_standing"
+        },
+        {
+          "<": [
+            {
+              "var": "relic.charge"
+            },
+            {
+              "var": "relic.max_capacity"
+            }
+          ]
+        },
+        {
+          ">=": [
+            {
+              "var": "turn"
+            },
+            {
+              "+": [
+                {
+                  "var": "relic.regen_from"
+                },
+                {
+                  "var": "relic.regen_delay_turns"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "relic_in_zone": {
+      "<=": [
+        {
+          "var": "unit.dist"
+        },
+        {
+          "var": "zone.radius"
+        }
+      ]
+    },
+    "relic_friend": {
+      "and": [
+        {
+          "cond": "relic_in_zone"
+        },
+        {
+          "==": [
+            {
+              "var": "unit.friendly"
+            },
+            1
+          ]
+        }
+      ]
+    },
+    "relic_hostile": {
+      "and": [
+        {
+          "cond": "relic_in_zone"
+        },
+        {
+          "==": [
+            {
+              "var": "unit.hostile"
+            },
+            1
+          ]
         }
       ]
     }

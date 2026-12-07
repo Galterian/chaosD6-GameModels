@@ -2,7 +2,7 @@
   "schema": "chaosd6.race/1",
   "id": "race_dwarves",
   "name": "Dwarves",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "alignment": "good",
   "alignment_pct": 75,
   "ruler_title": "Thane",
@@ -59,7 +59,8 @@
     "bld_dwarves_workshop",
     "bld_dwarves_wizard",
     "bld_dwarves_merc",
-    "bld_dwarves_tower"
+    "bld_dwarves_tower",
+    "bld_dwarves_runic_brewery"
   ],
   "npcs": [
     "npc_dwarves_quest_giver",

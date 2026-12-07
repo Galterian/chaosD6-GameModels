@@ -2,7 +2,7 @@
   "schema": "chaosd6.race/1",
   "id": "race_dark_elves",
   "name": "Dark Elves",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "alignment": "evil",
   "alignment_pct": 30,
   "ruler_title": "Sovereign",
@@ -59,7 +59,8 @@
     "bld_dark_elves_workshop",
     "bld_dark_elves_wizard",
     "bld_dark_elves_merc",
-    "bld_dark_elves_tower"
+    "bld_dark_elves_tower",
+    "bld_dark_elves_hatchery"
   ],
   "npcs": [
     "npc_dark_elves_quest_giver",

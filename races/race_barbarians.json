@@ -2,7 +2,7 @@
   "schema": "chaosd6.race/1",
   "id": "race_barbarians",
   "name": "Barbarians",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "alignment": "neutral",
   "alignment_pct": 60,
   "ruler_title": "Chieftain",
@@ -59,7 +59,8 @@
     "bld_barbarians_workshop",
     "bld_barbarians_wizard",
     "bld_barbarians_merc",
-    "bld_barbarians_tower"
+    "bld_barbarians_tower",
+    "bld_barbarians_great_hearth"
   ],
   "npcs": [
     "npc_barbarians_quest_giver",

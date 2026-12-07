@@ -1,7 +1,7 @@
 {
   "schema": "chaosd6.village/1",
   "id": "vil_knights",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "race": "race_knights",
   "team": "{name} Village",
   "radius": 6,
@@ -90,6 +90,13 @@
       "at": [
         2,
         -4
+      ]
+    },
+    {
+      "building": "bld_knights_dancing_blade",
+      "at": [
+        -2,
+        3
       ]
     }
   ],

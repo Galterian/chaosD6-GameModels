@@ -1,0 +1,97 @@
+{
+  "schema": "chaosd6.building/1",
+  "id": "bld_high_elves_silver_moon",
+  "name": "Tower of the Silver Moon",
+  "version": "1.0.0",
+  "race": "race_high_elves",
+  "role": "city_heart_relic",
+  "placement": "near_city_center",
+  "bank": {
+    "stat": "will",
+    "value": 45
+  },
+  "blocks": true,
+  "produces": null,
+  "text": "Rites of Purification and Light Darkness: every ally in 15 hexes is cleansed of all penalties, locks and burns and gets Light Darkness cast twice (∀), kept as a permanent.",
+  "relic": {
+    "element": "elem_harmony",
+    "charge": {
+      "max_capacity": 45,
+      "current": 45,
+      "cost_per_use": 10,
+      "cooldown_turns": 10,
+      "regen_delay_turns": 50,
+      "regen_amount": 10
+    },
+    "zone": {
+      "radius": 15,
+      "activation_skill": "skill_high_elves_purification",
+      "min_reputation": 70
+    },
+    "logic": {
+      "can_activate": {
+        "and": [
+          {
+            "cond": "relic_ready"
+          },
+          {
+            "cond": "relic_hero_welcome"
+          },
+          {
+            "cond": "relic_hero_near"
+          }
+        ]
+      },
+      "auto": {
+        "and": [
+          {
+            "cond": "relic_ready"
+          },
+          {
+            "cond": "relic_under_attack"
+          }
+        ]
+      },
+      "regen": {
+        "cond": "relic_regen_due"
+      },
+      "ally": {
+        "cond": "relic_friend"
+      },
+      "foe": {
+        "cond": "relic_hostile"
+      }
+    },
+    "ops": [
+      {
+        "op": "cleanse",
+        "to": "allies"
+      },
+      {
+        "op": "cast",
+        "to": "allies",
+        "effect": "effect_light_darkness",
+        "every": true,
+        "permanent": true
+      }
+    ]
+  },
+  "card": {
+    "name": "Tower of the Silver Moon",
+    "tags": [
+      "building",
+      "city_relic",
+      "radius_15",
+      "once_per_use"
+    ],
+    "resources": {
+      "source": "warlords3_battlecry",
+      "wbc3_name": "White Tower (level 3)",
+      "wbc3_race": "High Elves",
+      "sprites": {
+        "base": "assets/Sprites/Buildings/High Elves/White Tower (level 3)/White Tower (level 3) - base [BKE2].png",
+        "info": "assets/Sprites/Buildings/High Elves/White Tower (level 3)/White Tower (level 3) - info [BKE2i].png"
+      }
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "schema": "chaosd6.building/1",
+  "id": "bld_barbarians_great_hearth",
+  "name": "The Pillager's Great Hearth",
+  "version": "1.0.0",
+  "race": "race_barbarians",
+  "role": "city_heart_relic",
+  "placement": "near_city_center",
+  "bank": {
+    "stat": "matter",
+    "value": 45
+  },
+  "blocks": true,
+  "produces": null,
+  "text": "Inner Fire: every ally in 15 hexes gets Inner Fire, +6 Matter (an Attack surge) that stays until destroyed or purged, never discarded.",
+  "relic": {
+    "element": "elem_fire",
+    "charge": {
+      "max_capacity": 45,
+      "current": 45,
+      "cost_per_use": 10,
+      "cooldown_turns": 10,
+      "regen_delay_turns": 50,
+      "regen_amount": 10
+    },
+    "zone": {
+      "radius": 15,
+      "activation_skill": "skill_barbarians_inner_fire",
+      "min_reputation": 70
+    },
+    "logic": {
+      "can_activate": {
+        "and": [
+          {
+            "cond": "relic_ready"
+          },
+          {
+            "cond": "relic_hero_welcome"
+          },
+          {
+            "cond": "relic_hero_near"
+          }
+        ]
+      },
+      "auto": {
+        "and": [
+          {
+            "cond": "relic_ready"
+          },
+          {
+            "cond": "relic_under_attack"
+          }
+        ]
+      },
+      "regen": {
+        "cond": "relic_regen_due"
+      },
+      "ally": {
+        "cond": "relic_friend"
+      },
+      "foe": {
+        "cond": "relic_hostile"
+      }
+    },
+    "ops": [
+      {
+        "op": "token",
+        "to": "allies",
+        "stat": "matter",
+        "value": 6,
+        "name": "Inner Fire"
+      }
+    ]
+  },
+  "card": {
+    "name": "The Pillager's Great Hearth",
+    "tags": [
+      "building",
+      "city_relic",
+      "radius_15",
+      "once_per_use"
+    ],
+    "resources": {
+      "source": "warlords3_battlecry",
+      "wbc3_name": "Elemental Temple",
+      "wbc3_race": "Neutral",
+      "sprites": {
+        "base": "assets/Sprites/Buildings/Neutral/Elemental Temple/Elemental Temple - base [BTEL].png",
+        "construction": "assets/Sprites/Buildings/Neutral/Elemental Temple/Elemental Temple - construction [BTELz].png",
+        "info": "assets/Sprites/Buildings/Neutral/Elemental Temple/Elemental Temple - info [BTELi].png"
+      }
+    }
+  }
+}

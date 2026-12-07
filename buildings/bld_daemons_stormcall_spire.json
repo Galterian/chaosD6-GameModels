@@ -1,0 +1,112 @@
+{
+  "schema": "chaosd6.building/1",
+  "id": "bld_daemons_stormcall_spire",
+  "name": "The Stormcall Spire",
+  "version": "1.0.0",
+  "race": "race_daemons",
+  "role": "city_heart_relic",
+  "placement": "near_city_center",
+  "bank": {
+    "stat": "matter",
+    "value": 45
+  },
+  "blocks": true,
+  "produces": null,
+  "text": "Lightning Strike: a Lightning bolt falls on one foe in 15 hexes the activator chooses — it gets −6 Matter and −6 Vitality; every ally in the zone gets +6 Will.",
+  "relic": {
+    "element": "elem_air",
+    "charge": {
+      "max_capacity": 45,
+      "current": 45,
+      "cost_per_use": 10,
+      "cooldown_turns": 10,
+      "regen_delay_turns": 50,
+      "regen_amount": 10
+    },
+    "zone": {
+      "radius": 15,
+      "activation_skill": "skill_daemons_lightning_strike",
+      "min_reputation": 70
+    },
+    "logic": {
+      "can_activate": {
+        "and": [
+          {
+            "cond": "relic_ready"
+          },
+          {
+            "cond": "relic_hero_welcome"
+          },
+          {
+            "cond": "relic_hero_near"
+          }
+        ]
+      },
+      "auto": {
+        "and": [
+          {
+            "cond": "relic_ready"
+          },
+          {
+            "cond": "relic_under_attack"
+          }
+        ]
+      },
+      "regen": {
+        "cond": "relic_regen_due"
+      },
+      "ally": {
+        "cond": "relic_friend"
+      },
+      "foe": {
+        "cond": "relic_hostile"
+      }
+    },
+    "ops": [
+      {
+        "op": "bolt",
+        "to": "chosen_foe",
+        "effect": "effect_lightning"
+      },
+      {
+        "op": "token",
+        "to": "target",
+        "stat": "matter",
+        "value": -6,
+        "name": "Stormstruck"
+      },
+      {
+        "op": "token",
+        "to": "target",
+        "stat": "vitality",
+        "value": -6,
+        "name": "Stormstruck"
+      },
+      {
+        "op": "token",
+        "to": "allies",
+        "stat": "will",
+        "value": 6,
+        "name": "Stormcaller"
+      }
+    ]
+  },
+  "card": {
+    "name": "The Stormcall Spire",
+    "tags": [
+      "building",
+      "city_relic",
+      "radius_15",
+      "once_per_use"
+    ],
+    "resources": {
+      "source": "warlords3_battlecry",
+      "wbc3_name": "Doomspire (level 4)",
+      "wbc3_race": "Daemons",
+      "sprites": {
+        "base": "assets/Sprites/Buildings/Daemons/Doomspire (level 4)/Doomspire (level 4) - base [BKV3].png",
+        "info": "assets/Sprites/Buildings/Daemons/Doomspire (level 4)/Doomspire (level 4) - info [BKV3i].png"
+      }
+    }
+  }
+}

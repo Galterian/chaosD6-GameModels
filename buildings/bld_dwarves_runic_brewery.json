@@ -1,0 +1,101 @@
+{
+  "schema": "chaosd6.building/1",
+  "id": "bld_dwarves_runic_brewery",
+  "name": "The Great Runic Brewery",
+  "version": "1.0.0",
+  "race": "race_dwarves",
+  "role": "city_heart_relic",
+  "placement": "near_city_center",
+  "bank": {
+    "stat": "matter",
+    "value": 45
+  },
+  "blocks": true,
+  "produces": null,
+  "text": "Dwarven Brew: every ally in 15 hexes gets Dwarven Brew, +6 Matter (Attack delta damage and Block reflection) that stays until destroyed or purged, never discarded; every foe in the zone gets −6 Matter.",
+  "relic": {
+    "element": "elem_earth",
+    "charge": {
+      "max_capacity": 45,
+      "current": 45,
+      "cost_per_use": 10,
+      "cooldown_turns": 10,
+      "regen_delay_turns": 50,
+      "regen_amount": 10
+    },
+    "zone": {
+      "radius": 15,
+      "activation_skill": "skill_dwarves_brew",
+      "min_reputation": 70
+    },
+    "logic": {
+      "can_activate": {
+        "and": [
+          {
+            "cond": "relic_ready"
+          },
+          {
+            "cond": "relic_hero_welcome"
+          },
+          {
+            "cond": "relic_hero_near"
+          }
+        ]
+      },
+      "auto": {
+        "and": [
+          {
+            "cond": "relic_ready"
+          },
+          {
+            "cond": "relic_under_attack"
+          }
+        ]
+      },
+      "regen": {
+        "cond": "relic_regen_due"
+      },
+      "ally": {
+        "cond": "relic_friend"
+      },
+      "foe": {
+        "cond": "relic_hostile"
+      }
+    },
+    "ops": [
+      {
+        "op": "token",
+        "to": "allies",
+        "stat": "matter",
+        "value": 6,
+        "name": "Dwarven Brew"
+      },
+      {
+        "op": "token",
+        "to": "foes",
+        "stat": "matter",
+        "value": -6,
+        "name": "Hangover"
+      }
+    ]
+  },
+  "card": {
+    "name": "The Great Runic Brewery",
+    "tags": [
+      "building",
+      "city_relic",
+      "radius_15",
+      "once_per_use"
+    ],
+    "resources": {
+      "source": "warlords3_battlecry",
+      "wbc3_name": "Shop (FG - unknown, large hall)",
+      "wbc3_race": "Neutral",
+      "sprites": {
+        "base": "assets/Sprites/Buildings/Neutral/Shop (FG - unknown, large hall)/Shop (FG - unknown, large hall) - base [BSFG].png",
+        "construction": "assets/Sprites/Buildings/Neutral/Shop (FG - unknown, large hall)/Shop (FG - unknown, large hall) - construction [BSFGz].png",
+        "info": "assets/Sprites/Buildings/Neutral/Shop (FG - unknown, large hall)/Shop (FG - unknown, large hall) - info [BSFGi].png"
+      }
+    }
+  }
+}

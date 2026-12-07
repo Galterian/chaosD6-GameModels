@@ -2,7 +2,7 @@
   "schema": "chaosd6.race/1",
   "id": "race_minotaurs",
   "name": "Minotaurs",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "alignment": "neutral",
   "alignment_pct": 45,
   "ruler_title": "Herd King",
@@ -59,7 +59,8 @@
     "bld_minotaurs_workshop",
     "bld_minotaurs_wizard",
     "bld_minotaurs_merc",
-    "bld_minotaurs_tower"
+    "bld_minotaurs_tower",
+    "bld_minotaurs_altar_sartek"
   ],
   "npcs": [
     "npc_minotaurs_quest_giver",

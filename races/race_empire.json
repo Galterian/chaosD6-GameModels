@@ -2,7 +2,7 @@
   "schema": "chaosd6.race/1",
   "id": "race_empire",
   "name": "Empire",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "alignment": "good",
   "temper": "Practical, loud and loyal to the Lion Throne; they pay for help in bread, steel and favours.",
   "village": "vil_empire",
@@ -60,7 +60,8 @@
     "bld_empire_library",
     "bld_empire_quartermaster",
     "bld_empire_tower",
-    "bld_empire_ministry"
+    "bld_empire_ministry",
+    "bld_empire_qm_exchange"
   ],
   "npcs": [
     "npc_empire_reeve",

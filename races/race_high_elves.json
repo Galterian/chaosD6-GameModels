@@ -2,7 +2,7 @@
   "schema": "chaosd6.race/1",
   "id": "race_high_elves",
   "name": "High Elves",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "alignment": "good",
   "temper": "Proud, patient and old; they measure time in moons and trust short-lived folk only after a deed.",
   "village": "vil_high_elves",
@@ -60,7 +60,8 @@
     "bld_high_elves_merchant",
     "bld_high_elves_dragonstone",
     "bld_high_elves_tower",
-    "bld_high_elves_ministry"
+    "bld_high_elves_ministry",
+    "bld_high_elves_silver_moon"
   ],
   "npcs": [
     "npc_high_elves_elder",

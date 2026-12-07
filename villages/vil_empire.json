@@ -1,7 +1,7 @@
 {
   "schema": "chaosd6.village/1",
   "id": "vil_empire",
-  "version": "1.10.0",
+  "version": "1.11.0",
   "race": "race_empire",
   "team": "{name} Village",
   "radius": 6,
@@ -76,6 +76,13 @@
       "at": [
         4,
         -2
+      ]
+    },
+    {
+      "building": "bld_empire_qm_exchange",
+      "at": [
+        -3,
+        1
       ]
     }
   ],

@@ -1,0 +1,105 @@
+{
+  "schema": "chaosd6.building/1",
+  "id": "bld_wood_elves_heartwood_well",
+  "name": "Heartwood Healing Well",
+  "version": "1.0.0",
+  "race": "race_wood_elves",
+  "role": "city_heart_relic",
+  "placement": "near_city_center",
+  "bank": {
+    "stat": "vitality",
+    "value": 45
+  },
+  "blocks": true,
+  "produces": null,
+  "text": "Elcor's Balm: every ally in 15 hexes gets 1 HP back and +6 Vitality; every foe in the zone gets −6 Vitality (permanent tokens).",
+  "relic": {
+    "element": "elem_vitality",
+    "charge": {
+      "max_capacity": 45,
+      "current": 45,
+      "cost_per_use": 10,
+      "cooldown_turns": 10,
+      "regen_delay_turns": 50,
+      "regen_amount": 10
+    },
+    "zone": {
+      "radius": 15,
+      "activation_skill": "skill_wood_elves_elcors_balm",
+      "min_reputation": 70
+    },
+    "logic": {
+      "can_activate": {
+        "and": [
+          {
+            "cond": "relic_ready"
+          },
+          {
+            "cond": "relic_hero_welcome"
+          },
+          {
+            "cond": "relic_hero_near"
+          }
+        ]
+      },
+      "auto": {
+        "and": [
+          {
+            "cond": "relic_ready"
+          },
+          {
+            "cond": "relic_under_attack"
+          }
+        ]
+      },
+      "regen": {
+        "cond": "relic_regen_due"
+      },
+      "ally": {
+        "cond": "relic_friend"
+      },
+      "foe": {
+        "cond": "relic_hostile"
+      }
+    },
+    "ops": [
+      {
+        "op": "heal",
+        "to": "allies",
+        "value": 1
+      },
+      {
+        "op": "token",
+        "to": "allies",
+        "stat": "vitality",
+        "value": 6,
+        "name": "Elcor's Balm"
+      },
+      {
+        "op": "token",
+        "to": "foes",
+        "stat": "vitality",
+        "value": -6,
+        "name": "Withering"
+      }
+    ]
+  },
+  "card": {
+    "name": "Heartwood Healing Well",
+    "tags": [
+      "building",
+      "city_relic",
+      "radius_15",
+      "once_per_use"
+    ],
+    "resources": {
+      "source": "warlords3_battlecry",
+      "wbc3_name": "Haven (level 5)",
+      "wbc3_race": "Wood Elves",
+      "sprites": {
+        "base": "assets/Sprites/Buildings/Wood Elves/Haven (level 5)/Haven (level 5) - base [BKW4].png",
+        "info": "assets/Sprites/Buildings/Wood Elves/Haven (level 5)/Haven (level 5) - info [BKW4i].png"
+      }
+    }
+  }
+}

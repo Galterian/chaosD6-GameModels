@@ -1,0 +1,93 @@
+{
+  "schema": "chaosd6.building/1",
+  "id": "bld_plaguelords_cauldron",
+  "name": "Cauldron of Contagion",
+  "version": "1.0.0",
+  "race": "race_plaguelords",
+  "role": "city_heart_relic",
+  "placement": "near_city_center",
+  "bank": {
+    "stat": "matter",
+    "value": 45
+  },
+  "blocks": true,
+  "produces": null,
+  "text": "Contagion Reflection: every ally in 15 hexes gets a Contagion aura, kept until destroyed or purged: all combat damage it takes is reflected back to the attacker (reflected damage is never reflected again).",
+  "relic": {
+    "element": "elem_water",
+    "charge": {
+      "max_capacity": 45,
+      "current": 45,
+      "cost_per_use": 10,
+      "cooldown_turns": 10,
+      "regen_delay_turns": 50,
+      "regen_amount": 10
+    },
+    "zone": {
+      "radius": 15,
+      "activation_skill": "skill_plaguelords_reflection",
+      "min_reputation": 70
+    },
+    "logic": {
+      "can_activate": {
+        "and": [
+          {
+            "cond": "relic_ready"
+          },
+          {
+            "cond": "relic_hero_welcome"
+          },
+          {
+            "cond": "relic_hero_near"
+          }
+        ]
+      },
+      "auto": {
+        "and": [
+          {
+            "cond": "relic_ready"
+          },
+          {
+            "cond": "relic_under_attack"
+          }
+        ]
+      },
+      "regen": {
+        "cond": "relic_regen_due"
+      },
+      "ally": {
+        "cond": "relic_friend"
+      },
+      "foe": {
+        "cond": "relic_hostile"
+      }
+    },
+    "ops": [
+      {
+        "op": "rider",
+        "to": "allies",
+        "kind": "reflect",
+        "value": 1,
+        "name": "Contagion"
+      }
+    ]
+  },
+  "card": {
+    "name": "Cauldron of Contagion",
+    "tags": [
+      "building",
+      "city_relic",
+      "radius_15",
+      "once_per_use"
+    ],
+    "resources": {
+      "source": "warlords3_battlecry",
+      "wbc3_name": "Hall of Plague (level 4)",
+      "wbc3_race": "Plaguelords",
+      "sprites": {
+        "base": "assets/Sprites/Buildings/Plaguelords/Hall of Plague (level 4)/Hall of Plague (level 4) - base [BKG3].png",
+        "info": "assets/Sprites/Buildings/Plaguelords/Hall of Plague (level 4)/Hall of Plague (level 4) - info [BKG3i].png"
+      }
+    }
+  }
+}
