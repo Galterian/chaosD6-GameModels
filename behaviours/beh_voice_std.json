@@ -2,9 +2,9 @@
   "schema": "chaosd6.behaviour/1",
   "id": "beh_voice_std",
   "kind": "voice",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Voices",
-  "summary": "How a unit sounds (text to speech): its race model's and its personality's voice blocks and its temper, summed. shade = [pitch Hz, rate %, volume %] added to the voice's base; votes = [[style, weight] …] for the speaking style (angry, coward, sneaky, wise, young, old, sexy, funny, noble, beast, plain). Context: { race: the race model, persona: the personality, temper: calm | touchy | volatile }. The speaking unit evaluates it once and publishes the result, so every device hears the same voice.",
+  "summary": "How a unit sounds (text to speech). logic over { race model, personality, temper }: shade [pitch Hz, rate %, volume %], votes [[style, weight]] (angry coward sneaky wise young old sexy funny noble beast dim plain), accents. styles.<style>: arc [[words %, rate, pitch, volume]] says the line in pieces; fx (trem flicker, vib quaver, drive growl, muffle, echo) plays on the listener. units: fx by unit type. The speaking unit resolves it once and publishes it.",
   "temper": {
     "calm": {
       "pitch": -4,
@@ -28,6 +28,305 @@
       "says": "clipped and higher"
     }
   },
+  "styles": {
+    "angry": {
+      "arc": [
+        [
+          60,
+          0,
+          0,
+          0
+        ],
+        [
+          40,
+          -16,
+          -12,
+          8
+        ]
+      ],
+      "fx": {
+        "drive": 0.12
+      }
+    },
+    "coward": {
+      "arc": [
+        [
+          35,
+          14,
+          4,
+          0
+        ],
+        [
+          30,
+          -12,
+          8,
+          -6
+        ],
+        [
+          35,
+          22,
+          12,
+          0
+        ]
+      ],
+      "fx": {
+        "trem": [
+          7,
+          0.35
+        ]
+      }
+    },
+    "sneaky": {
+      "arc": [
+        [
+          55,
+          0,
+          0,
+          0
+        ],
+        [
+          45,
+          -18,
+          -8,
+          -16
+        ]
+      ],
+      "fx": {}
+    },
+    "wise": {
+      "arc": [
+        [
+          70,
+          0,
+          0,
+          0
+        ],
+        [
+          30,
+          -14,
+          -4,
+          0
+        ]
+      ],
+      "fx": {
+        "echo": [
+          0.12,
+          0.18
+        ]
+      }
+    },
+    "young": {
+      "arc": [
+        [
+          50,
+          0,
+          0,
+          0
+        ],
+        [
+          50,
+          12,
+          6,
+          0
+        ]
+      ],
+      "fx": {}
+    },
+    "old": {
+      "arc": [
+        [
+          50,
+          0,
+          0,
+          0
+        ],
+        [
+          50,
+          -12,
+          -4,
+          -4
+        ]
+      ],
+      "fx": {
+        "vib": [
+          5,
+          28
+        ]
+      }
+    },
+    "sexy": {
+      "arc": [
+        [
+          60,
+          0,
+          0,
+          0
+        ],
+        [
+          40,
+          -16,
+          -6,
+          -8
+        ]
+      ],
+      "fx": {}
+    },
+    "funny": {
+      "arc": [
+        [
+          40,
+          10,
+          8,
+          0
+        ],
+        [
+          30,
+          -14,
+          -6,
+          0
+        ],
+        [
+          30,
+          20,
+          12,
+          0
+        ]
+      ],
+      "fx": {}
+    },
+    "noble": {
+      "arc": [
+        [
+          100,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fx": {}
+    },
+    "beast": {
+      "arc": [
+        [
+          50,
+          0,
+          0,
+          0
+        ],
+        [
+          50,
+          -12,
+          -10,
+          6
+        ]
+      ],
+      "fx": {
+        "drive": 0.35,
+        "muffle": 2600
+      }
+    },
+    "dim": {
+      "arc": [
+        [
+          50,
+          -6,
+          0,
+          0
+        ],
+        [
+          50,
+          -18,
+          -3,
+          0
+        ]
+      ],
+      "fx": {}
+    },
+    "plain": {
+      "arc": [
+        [
+          100,
+          0,
+          0,
+          0
+        ]
+      ],
+      "fx": {}
+    }
+  },
+  "units": [
+    {
+      "match": "wraith|ghost|spectre|specter|spirit|banshee|wisp|phantom|wight|shade|apparition|revenant",
+      "fx": {
+        "trem": [
+          9,
+          0.45
+        ],
+        "vib": [
+          6,
+          35
+        ],
+        "echo": [
+          0.22,
+          0.35
+        ]
+      }
+    },
+    {
+      "match": "golem|elemental|gargoyle|construct|statue|colossus|treant",
+      "fx": {
+        "muffle": 1500,
+        "drive": 0.25,
+        "echo": [
+          0.08,
+          0.2
+        ]
+      }
+    },
+    {
+      "match": "skeleton|lich|liche|zombie|mummy|ghoul|bone",
+      "fx": {
+        "vib": [
+          4,
+          22
+        ],
+        "drive": 0.15
+      }
+    },
+    {
+      "match": "daemon|demon|balor|balora|devil|fiend|hellbore",
+      "fx": {
+        "drive": 0.4,
+        "echo": [
+          0.15,
+          0.3
+        ]
+      }
+    },
+    {
+      "match": "dragon|wyvern|wyrm|hydra",
+      "fx": {
+        "drive": 0.3,
+        "echo": [
+          0.18,
+          0.25
+        ]
+      }
+    },
+    {
+      "match": "pixie|sprite|faerie|fairy|sylph|nymph",
+      "fx": {
+        "trem": [
+          11,
+          0.18
+        ],
+        "echo": [
+          0.06,
+          0.15
+        ]
+      }
+    }
+  ],
   "logic": {
     "shade": [
       {
