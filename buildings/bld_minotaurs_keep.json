@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_minotaurs_keep",
   "name": "Ziggurat",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_minotaurs",
   "role": "keep",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Minotaurs/Ziggurat (level 1)/Ziggurat (level 1) - info [BKH0i].png"
       }
     }
-  }
+  },
+  "footprint": 19,
+  "sprite_px": [
+    392,
+    289
+  ],
+  "sprite_body": [
+    15,
+    1,
+    384,
+    289
+  ]
 }

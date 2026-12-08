@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_ssrathi_workshop",
   "name": "Engine Court",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_ssrathi",
   "role": "producer",
   "bank": {
@@ -26,5 +26,16 @@
         "info": "assets/Sprites/Buildings/Ssrathi/Sun Temple (level 4)/Sun Temple (level 4) - info [BKL3i].png"
       }
     }
-  }
+  },
+  "footprint": 3,
+  "sprite_px": [
+    216,
+    177
+  ],
+  "sprite_body": [
+    34,
+    1,
+    214,
+    176
+  ]
 }

@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_knights_smithy",
   "name": "Smithy",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_knights",
   "role": "producer",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Knights/Smithy/Smithy - info [BPSMi].png"
       }
     }
-  }
+  },
+  "footprint": 7,
+  "sprite_px": [
+    248,
+    192
+  ],
+  "sprite_body": [
+    2,
+    0,
+    244,
+    192
+  ]
 }

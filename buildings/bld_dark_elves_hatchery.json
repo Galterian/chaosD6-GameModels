@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_dark_elves_hatchery",
   "name": "The Spider-Queen's Hatchery",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_dark_elves",
   "role": "city_heart_relic",
   "placement": "near_city_center",
@@ -107,5 +107,16 @@
         "info": "assets/Sprites/Buildings/Neutral/Spider Eggs/Spider Eggs - info [BMEGi].png"
       }
     }
-  }
+  },
+  "footprint": 1,
+  "sprite_px": [
+    48,
+    44
+  ],
+  "sprite_body": [
+    4,
+    0,
+    44,
+    44
+  ]
 }

@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_empire_granary",
   "name": "Granary",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_empire",
   "role": "house",
   "bank": {
@@ -28,5 +28,16 @@
         "info": "assets/Sprites/Buildings/Empire/Granary/Granary - info [BPGRi].png"
       }
     }
-  }
+  },
+  "footprint": 1,
+  "sprite_px": [
+    168,
+    155
+  ],
+  "sprite_body": [
+    61,
+    8,
+    166,
+    155
+  ]
 }

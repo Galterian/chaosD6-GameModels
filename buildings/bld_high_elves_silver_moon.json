@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_high_elves_silver_moon",
   "name": "Tower of the Silver Moon",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_high_elves",
   "role": "city_heart_relic",
   "placement": "near_city_center",
@@ -93,5 +93,16 @@
         "info": "assets/Sprites/Buildings/High Elves/White Tower (level 3)/White Tower (level 3) - info [BKE2i].png"
       }
     }
-  }
+  },
+  "footprint": 3,
+  "sprite_px": [
+    248,
+    254
+  ],
+  "sprite_body": [
+    116,
+    1,
+    241,
+    254
+  ]
 }

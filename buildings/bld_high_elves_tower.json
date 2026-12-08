@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_high_elves_tower",
   "name": "Elven Spire",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_high_elves",
   "role": "tower",
   "bank": {
@@ -28,5 +28,16 @@
         "info": "assets/Sprites/Buildings/Shared/Tower (High Elf)/Tower (High Elf) - info [BWTMi].png"
       }
     }
-  }
+  },
+  "footprint": 1,
+  "sprite_px": [
+    208,
+    210
+  ],
+  "sprite_body": [
+    113,
+    1,
+    207,
+    209
+  ]
 }

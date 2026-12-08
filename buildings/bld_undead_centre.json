@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_undead_centre",
   "name": "Altar of Shadows",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_undead",
   "role": "centre",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Undead/Altar of Shadows/Altar of Shadows - info [BPASi].png"
       }
     }
-  }
+  },
+  "footprint": 3,
+  "sprite_px": [
+    216,
+    187
+  ],
+  "sprite_body": [
+    74,
+    0,
+    211,
+    187
+  ]
 }

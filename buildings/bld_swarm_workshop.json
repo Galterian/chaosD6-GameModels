@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_swarm_workshop",
   "name": "Engine Hive",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_swarm",
   "role": "producer",
   "bank": {
@@ -26,5 +26,16 @@
         "info": "assets/Sprites/Buildings/Swarm/Hive (level 4)/Hive (level 4) - info [BAH3i].png"
       }
     }
-  }
+  },
+  "footprint": 7,
+  "sprite_px": [
+    288,
+    257
+  ],
+  "sprite_body": [
+    28,
+    1,
+    286,
+    257
+  ]
 }

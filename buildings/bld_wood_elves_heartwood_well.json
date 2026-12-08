@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_wood_elves_heartwood_well",
   "name": "Heartwood Healing Well",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_wood_elves",
   "role": "city_heart_relic",
   "placement": "near_city_center",
@@ -101,5 +101,16 @@
         "info": "assets/Sprites/Buildings/Wood Elves/Haven (level 5)/Haven (level 5) - info [BKW4i].png"
       }
     }
-  }
+  },
+  "footprint": 7,
+  "sprite_px": [
+    400,
+    307
+  ],
+  "sprite_body": [
+    76,
+    5,
+    398,
+    307
+  ]
 }

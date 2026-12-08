@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_knights_centre",
   "name": "Shrine of the Sword",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_knights",
   "role": "centre",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Knights/Shrine of the Sword/Shrine of the Sword - info [BPSSi].png"
       }
     }
-  }
+  },
+  "footprint": 1,
+  "sprite_px": [
+    184,
+    166
+  ],
+  "sprite_body": [
+    67,
+    1,
+    177,
+    166
+  ]
 }

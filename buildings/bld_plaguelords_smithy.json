@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_plaguelords_smithy",
   "name": "Fire Cave",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_plaguelords",
   "role": "producer",
   "bank": {
@@ -26,5 +26,16 @@
         "info": "assets/Sprites/Buildings/Plaguelords/Fire Cave/Fire Cave - info [BPFCi].png"
       }
     }
-  }
+  },
+  "footprint": 7,
+  "sprite_px": [
+    248,
+    206
+  ],
+  "sprite_body": [
+    19,
+    2,
+    243,
+    206
+  ]
 }

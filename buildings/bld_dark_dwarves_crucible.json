@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_dark_dwarves_crucible",
   "name": "The Ancestral Crucible",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_dark_dwarves",
   "role": "city_heart_relic",
   "placement": "near_city_center",
@@ -109,5 +109,16 @@
         "info": "assets/Sprites/Buildings/Dark Dwarves/Furnace (level 5)/Furnace (level 5) - info [BKA4i].png"
       }
     }
-  }
+  },
+  "footprint": 19,
+  "sprite_px": [
+    392,
+    254
+  ],
+  "sprite_body": [
+    36,
+    0,
+    383,
+    254
+  ]
 }

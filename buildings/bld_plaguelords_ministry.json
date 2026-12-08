@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_plaguelords_ministry",
   "name": "Ministry of Foreign Affairs",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_plaguelords",
   "role": "ministry",
   "bank": {
@@ -26,5 +26,16 @@
         "info": "assets/Sprites/Buildings/Plaguelords/Hall of Plague (level 2)/Hall of Plague (level 2) - info [BKG1i].png"
       }
     }
-  }
+  },
+  "footprint": 7,
+  "sprite_px": [
+    376,
+    293
+  ],
+  "sprite_body": [
+    44,
+    1,
+    372,
+    293
+  ]
 }

@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_ssrathi_ministry",
   "name": "Ministry of Foreign Affairs",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_ssrathi",
   "role": "ministry",
   "bank": {
@@ -26,5 +26,16 @@
         "info": "assets/Sprites/Buildings/Ssrathi/Sun Temple (level 2)/Sun Temple (level 2) - info [BKL1i].png"
       }
     }
-  }
+  },
+  "footprint": 3,
+  "sprite_px": [
+    192,
+    150
+  ],
+  "sprite_body": [
+    12,
+    1,
+    192,
+    149
+  ]
 }

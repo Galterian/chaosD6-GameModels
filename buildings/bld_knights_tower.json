@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_knights_tower",
   "name": "Watchtower",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_knights",
   "role": "tower",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Shared/Tower (Knights)/Tower (Knights) - info [BWTCi].png"
       }
     }
-  }
+  },
+  "footprint": 1,
+  "sprite_px": [
+    200,
+    197
+  ],
+  "sprite_body": [
+    104,
+    1,
+    199,
+    196
+  ]
 }

@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_undead_workshop",
   "name": "Bone Works",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_undead",
   "role": "producer",
   "bank": {
@@ -26,5 +26,16 @@
         "info": "assets/Sprites/Buildings/Undead/Deathkeep (level 4)/Deathkeep (level 4) - info [BKU3i].png"
       }
     }
-  }
+  },
+  "footprint": 7,
+  "sprite_px": [
+    376,
+    288
+  ],
+  "sprite_body": [
+    68,
+    1,
+    374,
+    287
+  ]
 }

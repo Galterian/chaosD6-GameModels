@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_orcs_temple",
   "name": "Shaman's Hut",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_orcs",
   "role": "temple",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Orcs/Shaman's Hut/Shaman's Hut - info [BASMi].png"
       }
     }
-  }
+  },
+  "footprint": 3,
+  "sprite_px": [
+    240,
+    200
+  ],
+  "sprite_body": [
+    31,
+    1,
+    234,
+    200
+  ]
 }

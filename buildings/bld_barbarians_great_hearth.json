@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_barbarians_great_hearth",
   "name": "The Pillager's Great Hearth",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_barbarians",
   "role": "city_heart_relic",
   "placement": "near_city_center",
@@ -90,5 +90,16 @@
         "info": "assets/Sprites/Buildings/Neutral/Elemental Temple/Elemental Temple - info [BTELi].png"
       }
     }
-  }
+  },
+  "footprint": 3,
+  "sprite_px": [
+    304,
+    337
+  ],
+  "sprite_body": [
+    105,
+    0,
+    304,
+    337
+  ]
 }

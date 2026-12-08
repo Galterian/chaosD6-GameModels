@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_barbarians_keep",
   "name": "Longhall",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_barbarians",
   "role": "keep",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Barbarians/Fortress (level 1)/Fortress (level 1) - info [BKB0i].png"
       }
     }
-  }
+  },
+  "footprint": 7,
+  "sprite_px": [
+    296,
+    235
+  ],
+  "sprite_body": [
+    52,
+    1,
+    291,
+    234
+  ]
 }

@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_dwarves_keep",
   "name": "Thane's Hall",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_dwarves",
   "role": "keep",
   "bank": {
@@ -26,5 +26,16 @@
         "info": "assets/Sprites/Buildings/Dwarves/Citadel (level 2)/Citadel (level 2) - info [BKD1i].png"
       }
     }
-  }
+  },
+  "footprint": 7,
+  "sprite_px": [
+    280,
+    195
+  ],
+  "sprite_body": [
+    33,
+    0,
+    276,
+    195
+  ]
 }

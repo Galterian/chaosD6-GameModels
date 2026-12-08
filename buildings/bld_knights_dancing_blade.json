@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_knights_dancing_blade",
   "name": "Shrine of the Dancing Blade",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_knights",
   "role": "city_heart_relic",
   "placement": "near_city_center",
@@ -115,5 +115,16 @@
         "info": "assets/Sprites/Buildings/Neutral/Shrine/Shrine - info [BMSHi].png"
       }
     }
-  }
+  },
+  "footprint": 3,
+  "sprite_px": [
+    148,
+    147
+  ],
+  "sprite_body": [
+    31,
+    0,
+    145,
+    147
+  ]
 }

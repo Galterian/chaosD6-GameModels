@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_undead_tower",
   "name": "Watchtower",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_undead",
   "role": "tower",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Shared/Tower (Undead)/Tower (Undead) - info [BWTUi].png"
       }
     }
-  }
+  },
+  "footprint": 1,
+  "sprite_px": [
+    232,
+    218
+  ],
+  "sprite_body": [
+    123,
+    0,
+    227,
+    217
+  ]
 }

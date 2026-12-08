@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_fey_keep",
   "name": "Dreamhold",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_fey",
   "role": "keep",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Fey/Dreamhold (level 1)/Dreamhold (level 1) - info [BKF0i].png"
       }
     }
-  }
+  },
+  "footprint": 3,
+  "sprite_px": [
+    288,
+    277
+  ],
+  "sprite_body": [
+    115,
+    4,
+    280,
+    277
+  ]
 }

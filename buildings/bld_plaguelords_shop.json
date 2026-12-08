@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_plaguelords_shop",
   "name": "Casket",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_plaguelords",
   "role": "shop",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Plaguelords/Casket/Casket - info [BPPPi].png"
       }
     }
-  }
+  },
+  "footprint": 1,
+  "sprite_px": [
+    120,
+    103
+  ],
+  "sprite_body": [
+    4,
+    0,
+    115,
+    103
+  ]
 }

@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_dwarves_tower",
   "name": "Watchtower",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_dwarves",
   "role": "tower",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Shared/Tower (Dwarf)/Tower (Dwarf) - info [BWTDi].png"
       }
     }
-  }
+  },
+  "footprint": 1,
+  "sprite_px": [
+    224,
+    207
+  ],
+  "sprite_body": [
+    128,
+    1,
+    219,
+    207
+  ]
 }

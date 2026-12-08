@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_minotaurs_centre",
   "name": "Altar of Sartek",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_minotaurs",
   "role": "centre",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Minotaurs/Altar of Sartek/Altar of Sartek - info [BPDAi].png"
       }
     }
-  }
+  },
+  "footprint": 3,
+  "sprite_px": [
+    200,
+    150
+  ],
+  "sprite_body": [
+    1,
+    1,
+    195,
+    149
+  ]
 }

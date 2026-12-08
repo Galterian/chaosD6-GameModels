@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_fey_barracks",
   "name": "Unicorn Grove",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_fey",
   "role": "producer",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Fey/Unicorn Grove/Unicorn Grove - info [BAUGi].png"
       }
     }
-  }
+  },
+  "footprint": 1,
+  "sprite_px": [
+    120,
+    118
+  ],
+  "sprite_body": [
+    12,
+    3,
+    113,
+    118
+  ]
 }

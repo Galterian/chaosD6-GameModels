@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_plaguelords_cauldron",
   "name": "Cauldron of Contagion",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_plaguelords",
   "role": "city_heart_relic",
   "placement": "near_city_center",
@@ -89,5 +89,16 @@
         "info": "assets/Sprites/Buildings/Plaguelords/Hall of Plague (level 4)/Hall of Plague (level 4) - info [BKG3i].png"
       }
     }
-  }
+  },
+  "footprint": 19,
+  "sprite_px": [
+    392,
+    333
+  ],
+  "sprite_body": [
+    44,
+    0,
+    384,
+    333
+  ]
 }

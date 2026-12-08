@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_minotaurs_merc",
   "name": "Gnoll Pen",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_minotaurs",
   "role": "house",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Minotaurs/Pen/Pen - info [BAPNi].png"
       }
     }
-  }
+  },
+  "footprint": 7,
+  "sprite_px": [
+    248,
+    171
+  ],
+  "sprite_body": [
+    16,
+    0,
+    240,
+    171
+  ]
 }

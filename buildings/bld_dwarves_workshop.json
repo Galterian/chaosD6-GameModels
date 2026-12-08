@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_dwarves_workshop",
   "name": "Workshop",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_dwarves",
   "role": "producer",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Dwarves/Workshop/Workshop - info [BPWSi].png"
       }
     }
-  }
+  },
+  "footprint": 7,
+  "sprite_px": [
+    256,
+    185
+  ],
+  "sprite_body": [
+    38,
+    0,
+    252,
+    184
+  ]
 }

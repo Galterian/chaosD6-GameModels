@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_daemons_keep",
   "name": "Doomspire",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_daemons",
   "role": "keep",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Daemons/Doomspire (level 1)/Doomspire (level 1) - info [BKV0i].png"
       }
     }
-  }
+  },
+  "footprint": 19,
+  "sprite_px": [
+    440,
+    354
+  ],
+  "sprite_body": [
+    6,
+    1,
+    437,
+    354
+  ]
 }

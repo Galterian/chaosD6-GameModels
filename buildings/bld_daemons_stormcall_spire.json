@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_daemons_stormcall_spire",
   "name": "The Stormcall Spire",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_daemons",
   "role": "city_heart_relic",
   "placement": "near_city_center",
@@ -108,5 +108,16 @@
         "info": "assets/Sprites/Buildings/Daemons/Doomspire (level 4)/Doomspire (level 4) - info [BKV3i].png"
       }
     }
-  }
+  },
+  "footprint": 19,
+  "sprite_px": [
+    480,
+    376
+  ],
+  "sprite_body": [
+    44,
+    0,
+    474,
+    376
+  ]
 }

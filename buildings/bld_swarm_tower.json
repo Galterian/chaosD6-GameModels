@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_swarm_tower",
   "name": "Watchtower",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_swarm",
   "role": "tower",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Shared/Tower (Swarm)/Tower (Swarm) - info [BWTEi].png"
       }
     }
-  }
+  },
+  "footprint": 1,
+  "sprite_px": [
+    200,
+    213
+  ],
+  "sprite_body": [
+    87,
+    0,
+    195,
+    212
+  ]
 }

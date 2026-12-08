@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_high_elves_white_tower",
   "name": "White Tower",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "race": "race_high_elves",
   "role": "keep",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/High Elves/White Tower (level 1)/White Tower (level 1) - info [BKE0i].png"
       }
     }
-  }
+  },
+  "footprint": 3,
+  "sprite_px": [
+    192,
+    177
+  ],
+  "sprite_body": [
+    64,
+    0,
+    189,
+    177
+  ]
 }

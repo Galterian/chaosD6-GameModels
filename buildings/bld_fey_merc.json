@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_fey_merc",
   "name": "Banshee Hall",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_fey",
   "role": "house",
   "bank": {
@@ -26,5 +26,16 @@
         "info": "assets/Sprites/Buildings/Fey/Dreamhold (level 5)/Dreamhold (level 5) - info [BKF4i].png"
       }
     }
-  }
+  },
+  "footprint": 3,
+  "sprite_px": [
+    360,
+    364
+  ],
+  "sprite_body": [
+    190,
+    4,
+    360,
+    364
+  ]
 }

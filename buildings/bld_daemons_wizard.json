@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_daemons_wizard",
   "name": "Lightning Spire",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_daemons",
   "role": "lore",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Daemons/Lightning Spire (level 1)/Lightning Spire (level 1) - info [BWL0i].png"
       }
     }
-  }
+  },
+  "footprint": 1,
+  "sprite_px": [
+    192,
+    182
+  ],
+  "sprite_body": [
+    84,
+    2,
+    187,
+    181
+  ]
 }

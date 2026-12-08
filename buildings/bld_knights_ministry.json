@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_knights_ministry",
   "name": "Ministry of Foreign Affairs",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_knights",
   "role": "ministry",
   "bank": {
@@ -26,5 +26,16 @@
         "info": "assets/Sprites/Buildings/Knights/Keep (level 2)/Keep (level 2) - info [BKK1i].png"
       }
     }
-  }
+  },
+  "footprint": 7,
+  "sprite_px": [
+    288,
+    249
+  ],
+  "sprite_body": [
+    22,
+    1,
+    282,
+    248
+  ]
 }

@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_knights_lore",
   "name": "Hall of Heralds",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_knights",
   "role": "lore",
   "bank": {
@@ -26,5 +26,16 @@
         "info": "assets/Sprites/Buildings/Knights/Keep (level 3)/Keep (level 3) - info [BKK2i].png"
       }
     }
-  }
+  },
+  "footprint": 7,
+  "sprite_px": [
+    296,
+    255
+  ],
+  "sprite_body": [
+    33,
+    1,
+    296,
+    254
+  ]
 }

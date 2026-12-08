@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_fey_prismatic_spire",
   "name": "Prismatic Crystal Spire",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_fey",
   "role": "city_heart_relic",
   "placement": "near_city_center",
@@ -94,5 +94,16 @@
         "info": "assets/Sprites/Buildings/Neutral/Crystal Mine (size 3)/Crystal Mine (size 3) - info [BRC2i].png"
       }
     }
-  }
+  },
+  "footprint": 3,
+  "sprite_px": [
+    176,
+    114
+  ],
+  "sprite_body": [
+    26,
+    0,
+    174,
+    111
+  ]
 }

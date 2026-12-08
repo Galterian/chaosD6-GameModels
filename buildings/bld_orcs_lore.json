@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_orcs_lore",
   "name": "Goblin Tower",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_orcs",
   "role": "lore",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Orcs/Goblin Tower/Goblin Tower - info [BAGTi].png"
       }
     }
-  }
+  },
+  "footprint": 3,
+  "sprite_px": [
+    216,
+    195
+  ],
+  "sprite_body": [
+    69,
+    1,
+    214,
+    195
+  ]
 }

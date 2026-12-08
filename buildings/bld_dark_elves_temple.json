@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_dark_elves_temple",
   "name": "Tomb",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_dark_elves",
   "role": "temple",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Dark Elves/Tomb/Tomb - info [BPTOi].png"
       }
     }
-  }
+  },
+  "footprint": 7,
+  "sprite_px": [
+    224,
+    171
+  ],
+  "sprite_body": [
+    2,
+    0,
+    223,
+    170
+  ]
 }

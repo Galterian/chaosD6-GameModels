@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_dark_dwarves_keep",
   "name": "Furnace",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_dark_dwarves",
   "role": "keep",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Dark Dwarves/Furnace (level 1)/Furnace (level 1) - info [BKA0i].png"
       }
     }
-  }
+  },
+  "footprint": 19,
+  "sprite_px": [
+    392,
+    218
+  ],
+  "sprite_body": [
+    36,
+    0,
+    383,
+    218
+  ]
 }

@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_empire_blacksmith",
   "name": "Blacksmith",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "race": "race_empire",
   "role": "producer",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Empire/Blacksmith/Blacksmith - info [BPBSi].png"
       }
     }
-  }
+  },
+  "footprint": 3,
+  "sprite_px": [
+    224,
+    163
+  ],
+  "sprite_body": [
+    29,
+    0,
+    217,
+    163
+  ]
 }

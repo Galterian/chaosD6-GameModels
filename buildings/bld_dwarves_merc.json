@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_dwarves_merc",
   "name": "Berserker Hall",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_dwarves",
   "role": "house",
   "bank": {
@@ -26,5 +26,16 @@
         "info": "assets/Sprites/Buildings/Dwarves/Citadel (level 5)/Citadel (level 5) - info [BKD4i].png"
       }
     }
-  }
+  },
+  "footprint": 7,
+  "sprite_px": [
+    280,
+    236
+  ],
+  "sprite_body": [
+    33,
+    0,
+    277,
+    236
+  ]
 }

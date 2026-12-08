@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_dwarves_wizard",
   "name": "Rune Hall",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_dwarves",
   "role": "lore",
   "bank": {
@@ -26,5 +26,16 @@
         "info": "assets/Sprites/Buildings/Dwarves/Citadel (level 4)/Citadel (level 4) - info [BKD3i].png"
       }
     }
-  }
+  },
+  "footprint": 7,
+  "sprite_px": [
+    280,
+    227
+  ],
+  "sprite_body": [
+    33,
+    0,
+    277,
+    227
+  ]
 }

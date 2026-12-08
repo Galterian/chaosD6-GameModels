@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_plaguelords_keep",
   "name": "Hall of Plague",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_plaguelords",
   "role": "keep",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Plaguelords/Hall of Plague (level 1)/Hall of Plague (level 1) - info [BKG0i].png"
       }
     }
-  }
+  },
+  "footprint": 7,
+  "sprite_px": [
+    352,
+    289
+  ],
+  "sprite_body": [
+    44,
+    1,
+    348,
+    289
+  ]
 }

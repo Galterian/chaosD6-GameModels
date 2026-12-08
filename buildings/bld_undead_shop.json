@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_undead_shop",
   "name": "Cage Market",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_undead",
   "role": "shop",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Undead/Cage/Cage - info [BPCGi].png"
       }
     }
-  }
+  },
+  "footprint": 3,
+  "sprite_px": [
+    200,
+    168
+  ],
+  "sprite_body": [
+    17,
+    1,
+    197,
+    165
+  ]
 }

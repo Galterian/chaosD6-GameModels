@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_plaguelords_temple",
   "name": "Cess Pool",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_plaguelords",
   "role": "temple",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Plaguelords/Cess Pool/Cess Pool - info [BACPi].png"
       }
     }
-  }
+  },
+  "footprint": 3,
+  "sprite_px": [
+    224,
+    211
+  ],
+  "sprite_body": [
+    72,
+    0,
+    220,
+    210
+  ]
 }

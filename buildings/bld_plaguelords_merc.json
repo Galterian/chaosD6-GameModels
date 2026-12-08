@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_plaguelords_merc",
   "name": "Hydra Cave",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_plaguelords",
   "role": "house",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Plaguelords/Hydra Cave/Hydra Cave - info [BPHCi].png"
       }
     }
-  }
+  },
+  "footprint": 7,
+  "sprite_px": [
+    248,
+    192
+  ],
+  "sprite_body": [
+    19,
+    2,
+    243,
+    192
+  ]
 }

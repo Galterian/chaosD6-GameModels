@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_dwarves_centre",
   "name": "Citadel",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_dwarves",
   "role": "centre",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Dwarves/Citadel (level 1)/Citadel (level 1) - info [BKD0i].png"
       }
     }
-  }
+  },
+  "footprint": 7,
+  "sprite_px": [
+    264,
+    186
+  ],
+  "sprite_body": [
+    49,
+    1,
+    261,
+    186
+  ]
 }

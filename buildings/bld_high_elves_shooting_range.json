@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_high_elves_shooting_range",
   "name": "Shooting Range",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "race": "race_high_elves",
   "role": "producer",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/High Elves/Shooting Range/Shooting Range - info [BASRi].png"
       }
     }
-  }
+  },
+  "footprint": 3,
+  "sprite_px": [
+    240,
+    184
+  ],
+  "sprite_body": [
+    32,
+    0,
+    238,
+    184
+  ]
 }

@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_daemons_barracks",
   "name": "Pit",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_daemons",
   "role": "producer",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Daemons/Pit/Pit - info [BAPIi].png"
       }
     }
-  }
+  },
+  "footprint": 7,
+  "sprite_px": [
+    272,
+    181
+  ],
+  "sprite_body": [
+    22,
+    1,
+    270,
+    180
+  ]
 }

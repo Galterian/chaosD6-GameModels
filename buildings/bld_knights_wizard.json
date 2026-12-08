@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_knights_wizard",
   "name": "Seer's Tower",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_knights",
   "role": "lore",
   "bank": {
@@ -26,5 +26,16 @@
         "info": "assets/Sprites/Buildings/Knights/Keep (level 4)/Keep (level 4) - info [BKK3i].png"
       }
     }
-  }
+  },
+  "footprint": 7,
+  "sprite_px": [
+    336,
+    255
+  ],
+  "sprite_body": [
+    73,
+    1,
+    336,
+    254
+  ]
 }

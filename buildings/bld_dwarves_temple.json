@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_dwarves_temple",
   "name": "Brewery",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_dwarves",
   "role": "temple",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Dwarves/Brewery/Brewery - info [BPBRi].png"
       }
     }
-  }
+  },
+  "footprint": 3,
+  "sprite_px": [
+    240,
+    194
+  ],
+  "sprite_body": [
+    28,
+    0,
+    232,
+    193
+  ]
 }

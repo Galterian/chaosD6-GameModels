@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_dark_elves_centre",
   "name": "Tree of Pain",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_dark_elves",
   "role": "centre",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Dark Elves/Tree of Pain/Tree of Pain - info [BATPi].png"
       }
     }
-  }
+  },
+  "footprint": 7,
+  "sprite_px": [
+    360,
+    321
+  ],
+  "sprite_body": [
+    122,
+    0,
+    353,
+    320
+  ]
 }

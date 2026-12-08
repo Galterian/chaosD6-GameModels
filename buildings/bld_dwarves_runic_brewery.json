@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_dwarves_runic_brewery",
   "name": "The Great Runic Brewery",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_dwarves",
   "role": "city_heart_relic",
   "placement": "near_city_center",
@@ -97,5 +97,16 @@
         "info": "assets/Sprites/Buildings/Neutral/Shop (FG - unknown, large hall)/Shop (FG - unknown, large hall) - info [BSFGi].png"
       }
     }
-  }
+  },
+  "footprint": 3,
+  "sprite_px": [
+    224,
+    169
+  ],
+  "sprite_body": [
+    28,
+    1,
+    221,
+    169
+  ]
 }

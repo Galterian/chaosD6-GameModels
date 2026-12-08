@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_fey_wizard",
   "name": "Orb of Wonder",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_fey",
   "role": "lore",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Fey/Orb of Wonder/Orb of Wonder - info [BPOWi].png"
       }
     }
-  }
+  },
+  "footprint": 1,
+  "sprite_px": [
+    72,
+    61
+  ],
+  "sprite_body": [
+    29,
+    0,
+    64,
+    61
+  ]
 }

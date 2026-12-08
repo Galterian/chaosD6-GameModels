@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_barbarians_barracks",
   "name": "War Camp",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_barbarians",
   "role": "producer",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Barbarians/Camp/Camp - info [BACAi].png"
       }
     }
-  }
+  },
+  "footprint": 3,
+  "sprite_px": [
+    232,
+    176
+  ],
+  "sprite_body": [
+    24,
+    1,
+    224,
+    176
+  ]
 }

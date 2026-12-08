@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_plaguelords_centre",
   "name": "Plague Shrine",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_plaguelords",
   "role": "centre",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Plaguelords/Plague Shrine/Plague Shrine - info [BPPSi].png"
       }
     }
-  }
+  },
+  "footprint": 3,
+  "sprite_px": [
+    208,
+    187
+  ],
+  "sprite_body": [
+    45,
+    1,
+    208,
+    186
+  ]
 }

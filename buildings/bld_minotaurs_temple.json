@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_minotaurs_temple",
   "name": "Henge",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_minotaurs",
   "role": "temple",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Minotaurs/Henge/Henge - info [BPHGi].png"
       }
     }
-  }
+  },
+  "footprint": 7,
+  "sprite_px": [
+    336,
+    254
+  ],
+  "sprite_body": [
+    14,
+    1,
+    335,
+    254
+  ]
 }

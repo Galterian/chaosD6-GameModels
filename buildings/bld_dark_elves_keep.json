@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_dark_elves_keep",
   "name": "Dark Tower",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_dark_elves",
   "role": "keep",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Dark Elves/Dark Tower (level 1)/Dark Tower (level 1) - info [BKT0i].png"
       }
     }
-  }
+  },
+  "footprint": 19,
+  "sprite_px": [
+    368,
+    264
+  ],
+  "sprite_body": [
+    0,
+    0,
+    362,
+    263
+  ]
 }

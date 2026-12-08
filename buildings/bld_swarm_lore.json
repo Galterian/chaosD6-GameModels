@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_swarm_lore",
   "name": "Burial Hall",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_swarm",
   "role": "lore",
   "bank": {
@@ -27,5 +27,16 @@
         "info": "assets/Sprites/Buildings/Swarm/Burial Hall/Burial Hall - info [BABCi].png"
       }
     }
-  }
+  },
+  "footprint": 3,
+  "sprite_px": [
+    224,
+    159
+  ],
+  "sprite_body": [
+    25,
+    0,
+    219,
+    159
+  ]
 }

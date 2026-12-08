@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_minotaurs_altar_sartek",
   "name": "Altar of Sartek and Sacred Pen",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_minotaurs",
   "role": "city_heart_relic",
   "placement": "near_city_center",
@@ -123,5 +123,16 @@
         "info": "assets/Sprites/Buildings/Minotaurs/Ziggurat (level 5)/Ziggurat (level 5) - info [BKH4i].png"
       }
     }
-  }
+  },
+  "footprint": 19,
+  "sprite_px": [
+    392,
+    382
+  ],
+  "sprite_body": [
+    15,
+    1,
+    384,
+    382
+  ]
 }

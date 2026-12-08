@@ -2,7 +2,7 @@
   "schema": "chaosd6.building/1",
   "id": "bld_dark_dwarves_ministry",
   "name": "Ministry of Foreign Affairs",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_dark_dwarves",
   "role": "ministry",
   "bank": {
@@ -26,5 +26,16 @@
         "info": "assets/Sprites/Buildings/Dark Dwarves/Furnace (level 2)/Furnace (level 2) - info [BKA1i].png"
       }
     }
-  }
+  },
+  "footprint": 19,
+  "sprite_px": [
+    392,
+    254
+  ],
+  "sprite_body": [
+    36,
+    0,
+    383,
+    254
+  ]
 }
