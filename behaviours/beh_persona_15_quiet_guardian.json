@@ -2,7 +2,7 @@
   "schema": "chaosd6.behaviour/1",
   "id": "beh_persona_15_quiet_guardian",
   "kind": "personality",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "step": 15,
   "alignment_pct": 95,
   "name": "The Quiet Guardian",
@@ -35,5 +35,13 @@
   "hates_in_others": [
     "despoilers",
     "loudness"
-  ]
+  ],
+  "voice": {
+    "styles": [
+      "noble"
+    ],
+    "pitch": 0,
+    "rate": -4,
+    "volume": 0
+  }
 }

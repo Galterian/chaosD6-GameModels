@@ -3,7 +3,7 @@
   "id": "beh_race_fey",
   "kind": "race",
   "race": "race_fey",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "summary": "Merry, fickle and far older than they look, the Fey treat life as a game whose rules only they fully know. A promise to them is kept to the letter, never to the spirit.",
   "values": [
     "play and wonder",
@@ -82,5 +82,15 @@
     "You promised to come back 'soon'. A year passed. Did you lie?",
     "A child wanders into a fairy ring. Pull them out or join them?",
     "You can trade your name for a wish. Do you?"
-  ]
+  ],
+  "voice": {
+    "style": "funny",
+    "pitch": 12,
+    "rate": 8,
+    "volume": 0,
+    "accents": [
+      "en-IE",
+      "en-GB"
+    ]
+  }
 }

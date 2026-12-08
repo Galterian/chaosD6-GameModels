@@ -2,7 +2,7 @@
   "schema": "chaosd6.behaviour/1",
   "id": "beh_persona_05_smiling_schemer",
   "kind": "personality",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "step": 5,
   "alignment_pct": 30,
   "name": "The Smiling Schemer",
@@ -36,5 +36,13 @@
   "hates_in_others": [
     "blunt honesty",
     "clumsiness"
-  ]
+  ],
+  "voice": {
+    "styles": [
+      "sneaky"
+    ],
+    "pitch": -3,
+    "rate": -6,
+    "volume": -15
+  }
 }

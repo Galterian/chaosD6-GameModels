@@ -3,7 +3,7 @@
   "id": "beh_race_minotaurs",
   "kind": "race",
   "race": "race_minotaurs",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "summary": "Proud bull-folk of the arena who honour a fair fight above gold. They are blunt, competitive and loyal to the herd, and they never forgive an unfair blow.",
   "values": [
     "a fair fight",
@@ -82,5 +82,15 @@
     "Your rival trips before the arena bout. Wait for him to rise or strike?",
     "A herd-brother cheated to win. Expose him or protect him?",
     "You are lost in the labyrinth with a stranger. Lead, follow or leave them?"
-  ]
+  ],
+  "voice": {
+    "style": "angry",
+    "pitch": -8,
+    "rate": -6,
+    "volume": 0,
+    "accents": [
+      "en-US",
+      "en-ZA"
+    ]
+  }
 }

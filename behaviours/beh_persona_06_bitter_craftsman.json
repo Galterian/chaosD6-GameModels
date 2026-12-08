@@ -2,7 +2,7 @@
   "schema": "chaosd6.behaviour/1",
   "id": "beh_persona_06_bitter_craftsman",
   "kind": "personality",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "step": 6,
   "alignment_pct": 35,
   "name": "The Bitter Craftsman",
@@ -35,5 +35,13 @@
   "hates_in_others": [
     "waste",
     "flattery"
-  ]
+  ],
+  "voice": {
+    "styles": [
+      "angry"
+    ],
+    "pitch": -4,
+    "rate": -6,
+    "volume": -5
+  }
 }

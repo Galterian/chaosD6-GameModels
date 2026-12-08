@@ -2,7 +2,7 @@
   "schema": "chaosd6.behaviour/1",
   "id": "beh_persona_13_earnest_champion",
   "kind": "personality",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "step": 13,
   "alignment_pct": 80,
   "name": "The Earnest Champion",
@@ -35,5 +35,14 @@
   "hates_in_others": [
     "cruelty",
     "lies"
-  ]
+  ],
+  "voice": {
+    "styles": [
+      "noble",
+      "young"
+    ],
+    "pitch": 0,
+    "rate": 0,
+    "volume": 0
+  }
 }

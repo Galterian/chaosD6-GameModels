@@ -2,7 +2,7 @@
   "schema": "chaosd6.behaviour/1",
   "id": "beh_persona_12_stubborn_elder",
   "kind": "personality",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "step": 12,
   "alignment_pct": 75,
   "name": "The Stubborn Elder",
@@ -35,5 +35,14 @@
   "hates_in_others": [
     "haste",
     "rudeness"
-  ]
+  ],
+  "voice": {
+    "styles": [
+      "wise",
+      "noble"
+    ],
+    "pitch": 0,
+    "rate": -4,
+    "volume": 0
+  }
 }

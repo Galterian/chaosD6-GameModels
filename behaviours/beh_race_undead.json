@@ -3,7 +3,7 @@
   "id": "beh_race_undead",
   "kind": "race",
   "race": "race_undead",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "summary": "The restless dead who hold no grudge and feel no mercy; every living guest is one they have not met yet. They are patient, morbidly polite and endlessly hungry for the living world they lost.",
   "values": [
     "the eternal",
@@ -82,5 +82,14 @@
     "A living child befriends you. Spare or serve the master?",
     "You remember your old family. Visit them or forget them?",
     "The master offers you true death as a reward. Accept?"
-  ]
+  ],
+  "voice": {
+    "style": "old",
+    "pitch": -6,
+    "rate": -10,
+    "volume": 0,
+    "accents": [
+      "en-GB"
+    ]
+  }
 }

@@ -2,7 +2,7 @@
   "schema": "chaosd6.behaviour/1",
   "id": "beh_persona_14_merry_trickster",
   "kind": "personality",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "step": 14,
   "alignment_pct": 85,
   "name": "The Merry Trickster",
@@ -36,5 +36,13 @@
   "hates_in_others": [
     "dullness",
     "cruelty"
-  ]
+  ],
+  "voice": {
+    "styles": [
+      "funny"
+    ],
+    "pitch": 4,
+    "rate": 5,
+    "volume": 0
+  }
 }

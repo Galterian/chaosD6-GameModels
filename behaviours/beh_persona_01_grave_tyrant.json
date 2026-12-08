@@ -2,7 +2,7 @@
   "schema": "chaosd6.behaviour/1",
   "id": "beh_persona_01_grave_tyrant",
   "kind": "personality",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "step": 1,
   "alignment_pct": 0,
   "name": "The Grave Tyrant",
@@ -36,5 +36,14 @@
     "mercy",
     "defiance",
     "jokes"
-  ]
+  ],
+  "voice": {
+    "styles": [
+      "angry",
+      "angry"
+    ],
+    "pitch": -6,
+    "rate": -12,
+    "volume": 0
+  }
 }

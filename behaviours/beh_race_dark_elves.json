@@ -3,7 +3,7 @@
   "id": "beh_race_dark_elves",
   "kind": "race",
   "race": "race_dark_elves",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "summary": "An elegant society of poison, protocol and endless intrigue. Every smile is a move in a game of houses, and a guest is either a pawn, a tool or a gift for the matron.",
   "values": [
     "the House above all",
@@ -82,5 +82,14 @@
     "Your sister plots against you. Strike first, expose her, or join her?",
     "You learn a secret that would ruin an ally. Do you keep it, sell it, or use it?",
     "A slave saves your life. What do you owe them?"
-  ]
+  ],
+  "voice": {
+    "style": "sneaky",
+    "pitch": 0,
+    "rate": -4,
+    "volume": 0,
+    "accents": [
+      "en-GB"
+    ]
+  }
 }

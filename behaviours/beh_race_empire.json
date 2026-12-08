@@ -3,7 +3,7 @@
   "id": "beh_race_empire",
   "kind": "race",
   "race": "race_empire",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "summary": "Practical, loud and loyal to the Lion Throne, the Empire runs on bread, steel and favours. They value order, a fair wage and a good story, and every village thinks it is the Emperor's favourite.",
   "values": [
     "loyalty to the Lion Throne",
@@ -83,5 +83,15 @@
     "Your captain orders you to burn a rebel farm with children inside. What do you do?",
     "A merchant offers a bribe to skip the toll. Take it, report it, or bargain?",
     "A deserter saves your patrol. Arrest him or hide him?"
-  ]
+  ],
+  "voice": {
+    "style": "noble",
+    "pitch": 0,
+    "rate": 0,
+    "volume": 0,
+    "accents": [
+      "en-GB",
+      "en-US"
+    ]
+  }
 }

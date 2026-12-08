@@ -2,7 +2,7 @@
   "schema": "chaosd6.behaviour/1",
   "id": "beh_persona_10_fearless_wanderer",
   "kind": "personality",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "step": 10,
   "alignment_pct": 60,
   "name": "The Fearless Wanderer",
@@ -35,5 +35,13 @@
   "hates_in_others": [
     "cages",
     "tyranny"
-  ]
+  ],
+  "voice": {
+    "styles": [
+      "young"
+    ],
+    "pitch": 0,
+    "rate": 0,
+    "volume": 0
+  }
 }

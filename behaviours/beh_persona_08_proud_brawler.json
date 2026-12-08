@@ -2,7 +2,7 @@
   "schema": "chaosd6.behaviour/1",
   "id": "beh_persona_08_proud_brawler",
   "kind": "personality",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "step": 8,
   "alignment_pct": 45,
   "name": "The Proud Brawler",
@@ -35,5 +35,14 @@
   "hates_in_others": [
     "tricks",
     "cowardice"
-  ]
+  ],
+  "voice": {
+    "styles": [
+      "angry",
+      "noble"
+    ],
+    "pitch": -2,
+    "rate": -2,
+    "volume": 5
+  }
 }

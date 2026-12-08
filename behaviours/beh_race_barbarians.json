@@ -3,7 +3,7 @@
   "id": "beh_race_barbarians",
   "kind": "race",
   "race": "race_barbarians",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "summary": "Clan folk of the cold steppes who settle every question with a contest. They boast loudly, drink deeply and keep their word because breaking it would shame the whole clan at the next feast.",
   "values": [
     "strength proven in the open",
@@ -81,5 +81,16 @@
     "A clansman insults your mother at the feast. What do you do?",
     "The enemy chief surrenders. Do you spare him or claim his axe?",
     "A wounded wolf blocks the path home. Kill it, help it, or go around?"
-  ]
+  ],
+  "voice": {
+    "style": "angry",
+    "pitch": -3,
+    "rate": 4,
+    "volume": 0,
+    "accents": [
+      "en-AU",
+      "en-NZ",
+      "en-GB"
+    ]
+  }
 }

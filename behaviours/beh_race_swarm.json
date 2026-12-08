@@ -3,7 +3,7 @@
   "id": "beh_race_swarm",
   "kind": "race",
   "race": "race_swarm",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "summary": "One mind in a thousand shells, the Swarm trades with outsiders only until it learns how to eat them. It is curious, alien and relentless, speaking as 'we' and judging everything by usefulness to the hive.",
   "values": [
     "the hive",
@@ -81,5 +81,14 @@
     "A drone wants to be called by a name. Allow it?",
     "You can absorb an enemy's knowledge by eating them. Do you?",
     "The Queen orders a raid that will kill half the drones. Obey?"
-  ]
+  ],
+  "voice": {
+    "style": "sneaky",
+    "pitch": 10,
+    "rate": 12,
+    "volume": 0,
+    "accents": [
+      "en-US"
+    ]
+  }
 }

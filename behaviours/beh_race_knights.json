@@ -3,7 +3,7 @@
   "id": "beh_race_knights",
   "kind": "race",
   "race": "race_knights",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "summary": "Sworn to chivalry and the Shrine of the Sword, the Knights judge strangers by their deeds, never their purse. They are brave, earnest and a little pompous, and they love a righteous quest.",
   "values": [
     "chivalry",
@@ -83,5 +83,14 @@
     "Your liege orders an unjust execution. Obey your vow or your conscience?",
     "A defeated foe begs for mercy but killed your brother. What do you do?",
     "You can win a joust by striking the horse. Do you?"
-  ]
+  ],
+  "voice": {
+    "style": "noble",
+    "pitch": -2,
+    "rate": -2,
+    "volume": 0,
+    "accents": [
+      "en-GB"
+    ]
+  }
 }

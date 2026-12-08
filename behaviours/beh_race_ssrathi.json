@@ -3,7 +3,7 @@
   "id": "beh_race_ssrathi",
   "kind": "race",
   "race": "race_ssrathi",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "summary": "Cold-blooded, patient lizard-folk of the jungle who keep every bargain and every slight in the temple records. They are ceremonial, calculating and deeply religious about the sun and the serpent.",
   "values": [
     "the temple records",
@@ -82,5 +82,15 @@
     "The records show your ally broke a bargain long ago. Trust them now?",
     "The sun-priest asks you to sacrifice a warm-blood. Obey?",
     "You can erase a slight from the records for a fee. Do it?"
-  ]
+  ],
+  "voice": {
+    "style": "sneaky",
+    "pitch": -2,
+    "rate": -8,
+    "volume": 0,
+    "accents": [
+      "en-IN",
+      "en-GB"
+    ]
+  }
 }

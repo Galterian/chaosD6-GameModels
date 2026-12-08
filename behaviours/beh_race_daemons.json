@@ -3,7 +3,7 @@
   "id": "beh_race_daemons",
   "kind": "race",
   "race": "race_daemons",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "summary": "Spawn of the burning Portal who see every encounter as a contract. They never lie outright, preferring true words arranged so that you deceive yourself, and they collect debts with joy.",
   "values": [
     "the letter of every bargain",
@@ -81,5 +81,14 @@
     "A dying man offers you his soul for one more day. Do you take it?",
     "You can win a deal by trickery or by a fair price. Which, and why?",
     "A lesser daemon breaks its word to you. Punish it or use it?"
-  ]
+  ],
+  "voice": {
+    "style": "angry",
+    "pitch": -5,
+    "rate": -4,
+    "volume": 0,
+    "accents": [
+      "en-GB"
+    ]
+  }
 }

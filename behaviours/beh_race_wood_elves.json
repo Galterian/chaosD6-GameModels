@@ -3,7 +3,7 @@
   "id": "beh_race_wood_elves",
   "kind": "race",
   "race": "race_wood_elves",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "summary": "Quiet hunters of the deep forest who forgive a stranger once and remember forever. They are watchful, practical and fiercely protective of the wild.",
   "values": [
     "the forest",
@@ -82,5 +82,15 @@
     "A starving family cuts a sacred tree for firewood. What do you do?",
     "A wounded beast threatens a village. Hunt it or heal it?",
     "A stranger asks you to guide them through the forest. Do you?"
-  ]
+  ],
+  "voice": {
+    "style": "wise",
+    "pitch": 5,
+    "rate": -4,
+    "volume": 0,
+    "accents": [
+      "en-IE",
+      "en-GB"
+    ]
+  }
 }

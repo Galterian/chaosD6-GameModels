@@ -2,7 +2,7 @@
   "schema": "chaosd6.behaviour/1",
   "id": "beh_persona_02_gleeful_butcher",
   "kind": "personality",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "step": 2,
   "alignment_pct": 5,
   "name": "The Gleeful Butcher",
@@ -37,5 +37,14 @@
     "pity",
     "cowardice",
     "boring talk"
-  ]
+  ],
+  "voice": {
+    "styles": [
+      "angry",
+      "funny"
+    ],
+    "pitch": 0,
+    "rate": -1,
+    "volume": -5
+  }
 }

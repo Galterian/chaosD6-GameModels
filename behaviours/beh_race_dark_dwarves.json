@@ -3,7 +3,7 @@
   "id": "beh_race_dark_dwarves",
   "kind": "race",
   "race": "race_dark_dwarves",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "summary": "Soot-black smiths who see the world as fuel for the forge. They trade fairly because cheating wastes time, but build engines of misery and treat other folk as raw material.",
   "values": [
     "the forge above all",
@@ -82,5 +82,15 @@
     "A slave forges better than your master smith. Free him or promote him?",
     "A buyer pays fairly but plans to use the weapon on your kin. Do you sell?",
     "The furnace needs fuel tonight. What do you burn?"
-  ]
+  ],
+  "voice": {
+    "style": "angry",
+    "pitch": -6,
+    "rate": -4,
+    "volume": 0,
+    "accents": [
+      "en-GB",
+      "en-IE"
+    ]
+  }
 }

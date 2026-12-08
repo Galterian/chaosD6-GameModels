@@ -2,7 +2,7 @@
   "schema": "chaosd6.behaviour/1",
   "id": "beh_persona_16_weary_saint",
   "kind": "personality",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "step": 16,
   "alignment_pct": 100,
   "name": "The Weary Saint",
@@ -13,7 +13,7 @@
     "serene",
     "perceptive"
   ],
-  "honesty": 1.0,
+  "honesty": 1,
   "gullibility": 0.1,
   "curiosity": 0.6,
   "temper": "calm",
@@ -35,5 +35,13 @@
   "hates_in_others": [
     "cruelty",
     "deceit"
-  ]
+  ],
+  "voice": {
+    "styles": [
+      "wise"
+    ],
+    "pitch": 0,
+    "rate": -4,
+    "volume": 0
+  }
 }

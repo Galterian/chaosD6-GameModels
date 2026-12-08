@@ -2,7 +2,7 @@
   "schema": "chaosd6.behaviour/1",
   "id": "beh_persona_09_cheerful_rogue",
   "kind": "personality",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "step": 9,
   "alignment_pct": 55,
   "name": "The Cheerful Rogue",
@@ -35,5 +35,13 @@
   "hates_in_others": [
     "preachiness",
     "meanness"
-  ]
+  ],
+  "voice": {
+    "styles": [
+      "funny"
+    ],
+    "pitch": 6,
+    "rate": 11,
+    "volume": 0
+  }
 }

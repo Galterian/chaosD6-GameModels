@@ -3,7 +3,7 @@
   "id": "beh_race_orcs",
   "kind": "race",
   "race": "race_orcs",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "summary": "Rough, greedy and honest about it, orcs will sell you anything, including the truth, if the price is right. They respect strength and loot, laugh at pretence and fight each other when there is no one else.",
   "values": [
     "loot",
@@ -82,5 +82,15 @@
     "Your boss is weak but kind. Challenge him or follow him?",
     "You find loot that belongs to your mate. Keep it or give it back?",
     "An elf pays you to guard him. Do you keep the deal?"
-  ]
+  ],
+  "voice": {
+    "style": "angry",
+    "pitch": -5,
+    "rate": 2,
+    "volume": 0,
+    "accents": [
+      "en-ZA",
+      "en-AU"
+    ]
+  }
 }

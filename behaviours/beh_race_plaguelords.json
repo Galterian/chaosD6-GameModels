@@ -3,7 +3,7 @@
   "id": "beh_race_plaguelords",
   "kind": "race",
   "race": "race_plaguelords",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "summary": "Worshippers of rot and change who see every living thing as a cure that has not yet spoiled. They are curious, patient and horrifyingly cheerful about disease.",
   "values": [
     "change through decay",
@@ -82,5 +82,15 @@
     "A village begs you for a cure you made the plague for. Help them or test more?",
     "Your experiment could kill you or perfect your plague. Do you try it?",
     "A healer offers peace if you stop spreading disease. Accept?"
-  ]
+  ],
+  "voice": {
+    "style": "old",
+    "pitch": -5,
+    "rate": -8,
+    "volume": 0,
+    "accents": [
+      "en-GB",
+      "en-IE"
+    ]
+  }
 }

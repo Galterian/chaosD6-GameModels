@@ -1,0 +1,195 @@
+{
+  "schema": "chaosd6.behaviour/1",
+  "id": "beh_voice_std",
+  "kind": "voice",
+  "version": "1.0.0",
+  "name": "Voices",
+  "summary": "How a unit sounds (text to speech): its race model's and its personality's voice blocks and its temper, summed. shade = [pitch Hz, rate %, volume %] added to the voice's base; votes = [[style, weight] …] for the speaking style (angry, coward, sneaky, wise, young, old, sexy, funny, noble, beast, plain). Context: { race: the race model, persona: the personality, temper: calm | touchy | volatile }. The speaking unit evaluates it once and publishes the result, so every device hears the same voice.",
+  "temper": {
+    "calm": {
+      "pitch": -4,
+      "rate": -12,
+      "style": "wise",
+      "weight": 1,
+      "says": "slow and low"
+    },
+    "volatile": {
+      "pitch": 6,
+      "rate": 16,
+      "style": "angry",
+      "weight": 1,
+      "says": "rushes and rises"
+    },
+    "touchy": {
+      "pitch": 8,
+      "rate": 6,
+      "style": "angry",
+      "weight": 0.5,
+      "says": "clipped and higher"
+    }
+  },
+  "logic": {
+    "shade": [
+      {
+        "+": [
+          {
+            "var": [
+              "race.voice.pitch",
+              0
+            ]
+          },
+          {
+            "var": [
+              "persona.voice.pitch",
+              0
+            ]
+          },
+          {
+            "var": [
+              {
+                "cat": [
+                  "std.temper.",
+                  {
+                    "var": "temper"
+                  },
+                  ".pitch"
+                ]
+              },
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "+": [
+          {
+            "var": [
+              "race.voice.rate",
+              0
+            ]
+          },
+          {
+            "var": [
+              "persona.voice.rate",
+              0
+            ]
+          },
+          {
+            "var": [
+              {
+                "cat": [
+                  "std.temper.",
+                  {
+                    "var": "temper"
+                  },
+                  ".rate"
+                ]
+              },
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "+": [
+          {
+            "var": [
+              "race.voice.volume",
+              0
+            ]
+          },
+          {
+            "var": [
+              "persona.voice.volume",
+              0
+            ]
+          }
+        ]
+      }
+    ],
+    "votes": {
+      "merge": [
+        {
+          "map": [
+            {
+              "var": [
+                "persona.voice.styles",
+                []
+              ]
+            },
+            [
+              {
+                "var": ""
+              },
+              2.5
+            ]
+          ]
+        },
+        {
+          "if": [
+            {
+              "var": "race.voice.style"
+            },
+            [
+              [
+                {
+                  "var": "race.voice.style"
+                },
+                1
+              ]
+            ],
+            []
+          ]
+        },
+        {
+          "if": [
+            {
+              "var": {
+                "cat": [
+                  "std.temper.",
+                  {
+                    "var": "temper"
+                  },
+                  ".style"
+                ]
+              }
+            },
+            [
+              [
+                {
+                  "var": {
+                    "cat": [
+                      "std.temper.",
+                      {
+                        "var": "temper"
+                      },
+                      ".style"
+                    ]
+                  }
+                },
+                {
+                  "var": {
+                    "cat": [
+                      "std.temper.",
+                      {
+                        "var": "temper"
+                      },
+                      ".weight"
+                    ]
+                  }
+                }
+              ]
+            ],
+            []
+          ]
+        }
+      ]
+    },
+    "accents": {
+      "var": [
+        "race.voice.accents",
+        []
+      ]
+    }
+  }
+}

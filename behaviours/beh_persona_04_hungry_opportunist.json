@@ -2,7 +2,7 @@
   "schema": "chaosd6.behaviour/1",
   "id": "beh_persona_04_hungry_opportunist",
   "kind": "personality",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "step": 4,
   "alignment_pct": 20,
   "name": "The Hungry Opportunist",
@@ -35,5 +35,14 @@
   "hates_in_others": [
     "sharing",
     "rules"
-  ]
+  ],
+  "voice": {
+    "styles": [
+      "sneaky",
+      "noble"
+    ],
+    "pitch": -1,
+    "rate": 0,
+    "volume": -15
+  }
 }
