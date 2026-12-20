@@ -1,0 +1,73 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_1_20",
+  "name": "Hunger for Fame",
+  "version": "1.0.0",
+  "tier": 1,
+  "theme": "fame",
+  "text": "I want my face on a banner. Any banner. I am not picky.",
+  "agendas": [
+    {
+      "id": "ag_1_20_a",
+      "kind": "kill",
+      "goal": {
+        "target": "monster",
+        "count": 3
+      },
+      "ask": "Heroes kill monsters. Three, for a start. You do the killing, I do the posing.",
+      "done": "Three monsters! Painters, where are you?",
+      "comic": "The NPC posing dramatically behind the hero."
+    },
+    {
+      "id": "ag_1_20_b",
+      "kind": "raid",
+      "goal": {
+        "target": "den"
+      },
+      "ask": "A raid makes a name. March with ours and shout my name at the end.",
+      "done": "They shouted it! Spelled it wrong, but they shouted.",
+      "comic": "A crowd cheering a misspelled name on a sign."
+    },
+    {
+      "id": "ag_1_20_c",
+      "kind": "visit_village",
+      "goal": {
+        "which": "other_race"
+      },
+      "ask": "Fame must travel. Go to {target} and tell them about me. Exaggerate.",
+      "done": "They have heard of me! Or of someone who sounds like me.",
+      "comic": "Villagers gossiping, one pointing at a crude drawing of the NPC."
+    },
+    {
+      "id": "ag_1_20_d",
+      "kind": "find",
+      "goal": {
+        "kind": "charge",
+        "category": "special"
+      },
+      "ask": "A famous one needs a famous move. Get a Smith's special charge.",
+      "done": "Watch this! Wait, do not watch. Watch now!",
+      "comic": "The NPC tripping mid-move, the hero catching them."
+    },
+    {
+      "id": "ag_1_20_e",
+      "kind": "decide",
+      "goal": {
+        "question": "A bard offers to write my song — but only if I let them lie a little. Do I?"
+      },
+      "ask": "Fame or truth? Why not both? You decide.",
+      "done": "My song, my way. Thanks to you.",
+      "comic": "A bard with a lute, a long list of 'heroic deeds' unrolling.",
+      "answers": [
+        {
+          "text": "Truth only — your deeds are enough.",
+          "leans": "honest"
+        },
+        {
+          "text": "Let them lie — fame loves a good lie.",
+          "leans": "vain"
+        }
+      ]
+    }
+  ]
+}

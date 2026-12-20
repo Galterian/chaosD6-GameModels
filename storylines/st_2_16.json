@@ -1,0 +1,74 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_2_16",
+  "name": "The Mercenary Contract",
+  "version": "1.0.0",
+  "tier": 2,
+  "theme": "mercenary",
+  "text": "Our mercenary signed a contract with {target}. Now {village} needs them back.",
+  "agendas": [
+    {
+      "id": "ag_2_16_a",
+      "kind": "visit_village",
+      "goal": {
+        "which": "other_race"
+      },
+      "ask": "Go to {target} and find our mercenary.",
+      "done": "Found them. Eating our enemy's food. Typical.",
+      "comic": "A mercenary feasting at a foreign table."
+    },
+    {
+      "id": "ag_2_16_b",
+      "kind": "find",
+      "goal": {
+        "kind": "charge",
+        "category": "weapon"
+      },
+      "ask": "Mercenaries go where the weapons are. Bring a charged weapon to lure them back.",
+      "done": "They looked at the weapon. They looked at us. They are coming.",
+      "comic": "A mercenary drooling at a weapon."
+    },
+    {
+      "id": "ag_2_16_c",
+      "kind": "escort",
+      "goal": {
+        "who": "mercenary",
+        "to": "home"
+      },
+      "ask": "Walk our mercenary home before {target} notices.",
+      "done": "Home! The contract can sue us.",
+      "comic": "A mercenary sneaking away, a contract flapping behind."
+    },
+    {
+      "id": "ag_2_16_d",
+      "kind": "kill",
+      "goal": {
+        "target": "npc",
+        "count": 1
+      },
+      "ask": "{target} sends a bounty hunter after our mercenary. Deal with it.",
+      "done": "The hunter hunts no more.",
+      "comic": "A bounty hunter's poster crossed out."
+    },
+    {
+      "id": "ag_2_16_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Do we pay {target} for breaking the contract?"
+      },
+      "ask": "Honour or coin? Your choice.",
+      "done": "It is settled.",
+      "comic": "Two leaders arguing over a torn contract.",
+      "answers": [
+        {
+          "text": "Pay — keep our name clean.",
+          "leans": "honour"
+        },
+        {
+          "text": "Refuse — they stole our mercenary first.",
+          "leans": "pride"
+        }
+      ]
+    }
+  ]
+}

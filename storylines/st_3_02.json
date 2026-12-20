@@ -1,0 +1,73 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_3_02",
+  "name": "The War of Banners",
+  "version": "1.0.0",
+  "tier": 3,
+  "theme": "war",
+  "text": "{target} insulted our banner. The banner wants blood. So do I.",
+  "agendas": [
+    {
+      "id": "ag_3_02_a",
+      "kind": "visit_village",
+      "goal": {
+        "which": "other_race"
+      },
+      "ask": "Find {target} and plant our banner within sight of their walls.",
+      "done": "Our banner stands. They are furious.",
+      "comic": "Our banner on a hill, foreign guards shaking fists."
+    },
+    {
+      "id": "ag_3_02_b",
+      "kind": "diplomacy",
+      "goal": {
+        "act": "sabotage",
+        "with": "rival_village"
+      },
+      "ask": "Do a spy mission for our diplomat. Weaken them before we strike.",
+      "done": "Their alliances are cracking.",
+      "comic": "A cracked alliance seal."
+    },
+    {
+      "id": "ag_3_02_c",
+      "kind": "diplomacy",
+      "goal": {
+        "act": "war",
+        "with": "rival_village"
+      },
+      "ask": "Now push {village} and {target} to open war.",
+      "done": "War is declared. Drums in the hills.",
+      "comic": "War drums on a hilltop."
+    },
+    {
+      "id": "ag_3_02_d",
+      "kind": "raid",
+      "goal": {
+        "target": "village"
+      },
+      "ask": "March in our raid on {target}.",
+      "done": "Their GateKeeper fell. Our banner flies on their gate.",
+      "comic": "Our banner on their gate."
+    },
+    {
+      "id": "ag_3_02_e",
+      "kind": "decide",
+      "goal": {
+        "question": "The war is won. Do we take their land, or leave them humbled?"
+      },
+      "ask": "Victory. What now?",
+      "done": "History will remember your choice.",
+      "comic": "A defeated village, its people waiting.",
+      "answers": [
+        {
+          "text": "Leave them — humbled is enough.",
+          "leans": "mercy"
+        },
+        {
+          "text": "Take it — to the victor the spoils.",
+          "leans": "conquest"
+        }
+      ]
+    }
+  ]
+}

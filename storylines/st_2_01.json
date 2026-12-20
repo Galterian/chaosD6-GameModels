@@ -1,0 +1,75 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_2_01",
+  "name": "The Walls Must Hold",
+  "version": "1.0.0",
+  "tier": 2,
+  "theme": "defence",
+  "text": "{village}'s walls are old and the beasts are getting bolder every season.",
+  "agendas": [
+    {
+      "id": "ag_2_01_a",
+      "kind": "kill",
+      "goal": {
+        "target": "monster",
+        "count": 2
+      },
+      "ask": "Two beasts scratched at our wall last night. Find them before they come back with friends.",
+      "done": "Two fewer claws at our wall. The guards can blink again.",
+      "comic": "Deep claw marks on a village wall, the guard pointing at them."
+    },
+    {
+      "id": "ag_2_01_b",
+      "kind": "destroy",
+      "goal": {
+        "target": "den",
+        "where": "map"
+      },
+      "ask": "Their den is near. Break it and the scratching stops for good.",
+      "done": "The den is broken. The nights are quiet.",
+      "comic": "A collapsed den entrance, dust settling."
+    },
+    {
+      "id": "ag_2_01_c",
+      "kind": "visit_place",
+      "goal": {
+        "place": "tower",
+        "where": "other_village"
+      },
+      "ask": "Other villages build towers that throw stones. Look at one and tell our builder how.",
+      "done": "Our builder is drawing towers on everything now. Even on bread.",
+      "comic": "A builder sketching a tower on a loaf of bread."
+    },
+    {
+      "id": "ag_2_01_d",
+      "kind": "escort",
+      "goal": {
+        "who": "mercenary",
+        "to": "home"
+      },
+      "ask": "Our mercenary wandered off with a hero. Bring them back to the wall — we need every arm.",
+      "done": "The mercenary is back on the wall, complaining about the pay.",
+      "comic": "A grumpy mercenary on the wall, counting coins."
+    },
+    {
+      "id": "ag_2_01_e",
+      "kind": "decide",
+      "goal": {
+        "question": "The elders want to spend our stores on a new wall — or on fighters. Which?"
+      },
+      "ask": "Stone or swords? Our builder and our captain both glare at me. You choose.",
+      "done": "The village will build as you said. Let us hope you are right.",
+      "comic": "A builder and a captain glaring at each other, the elder between them.",
+      "answers": [
+        {
+          "text": "Stone — walls do not get tired.",
+          "leans": "stone"
+        },
+        {
+          "text": "Swords — walls do not fight back.",
+          "leans": "steel"
+        }
+      ]
+    }
+  ]
+}

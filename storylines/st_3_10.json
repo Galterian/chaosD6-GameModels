@@ -1,0 +1,74 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_3_10",
+  "name": "The Great Hunt",
+  "version": "1.0.0",
+  "tier": 3,
+  "theme": "hunt",
+  "text": "A great beast roams the land. Whoever slays it rules the stories.",
+  "agendas": [
+    {
+      "id": "ag_3_10_a",
+      "kind": "visit_place",
+      "goal": {
+        "place": "den",
+        "where": "map"
+      },
+      "ask": "Find the great beast's lair.",
+      "done": "Its lair is the size of a village.",
+      "comic": "A huge lair entrance, the hero tiny before it."
+    },
+    {
+      "id": "ag_3_10_b",
+      "kind": "kill",
+      "goal": {
+        "target": "den_guardian",
+        "count": 3
+      },
+      "ask": "Its guardians must fall first. Three.",
+      "done": "Three down. The beast roars.",
+      "comic": "Three guardians down, a roar shaking the trees."
+    },
+    {
+      "id": "ag_3_10_c",
+      "kind": "find",
+      "goal": {
+        "kind": "charge",
+        "category": "weapon"
+      },
+      "ask": "A charged weapon for the final blow.",
+      "done": "The weapon hums. It knows its purpose.",
+      "comic": "A gleaming weapon raised."
+    },
+    {
+      "id": "ag_3_10_d",
+      "kind": "raid",
+      "goal": {
+        "target": "den"
+      },
+      "ask": "March in our raid on the lair.",
+      "done": "The lair is broken. The beast is no more.",
+      "comic": "The raid party cheering over a broken lair."
+    },
+    {
+      "id": "ag_3_10_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Whose name goes in the stories — the village's, or the hero's?"
+      },
+      "ask": "Stories need a name. Whose?",
+      "done": "The bards are already singing.",
+      "comic": "A bard composing, looking at the hero.",
+      "answers": [
+        {
+          "text": "The village — we hunted together.",
+          "leans": "together"
+        },
+        {
+          "text": "The hero — the blow was yours.",
+          "leans": "hero"
+        }
+      ]
+    }
+  ]
+}

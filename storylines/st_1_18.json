@@ -1,0 +1,74 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_1_18",
+  "name": "The Wedding Gift",
+  "version": "1.0.0",
+  "tier": 1,
+  "theme": "celebration",
+  "text": "My sister marries next moon. Our gifts are a chair and a smaller chair. I need better.",
+  "agendas": [
+    {
+      "id": "ag_1_18_a",
+      "kind": "find",
+      "goal": {
+        "kind": "effect"
+      },
+      "ask": "A spell card makes a magical gift. Find me any spell card, a pretty one.",
+      "done": "It glows! My sister will cry. Good tears.",
+      "comic": "A glowing card tied with a ribbon."
+    },
+    {
+      "id": "ag_1_18_b",
+      "kind": "visit_place",
+      "goal": {
+        "place": "shop",
+        "where": "other_village"
+      },
+      "ask": "Foreign silk is the fashion. Visit another village's shop and bring the colours back.",
+      "done": "Purple and gold! The chair will look royal.",
+      "comic": "A bolt of purple silk unrolling over a chair."
+    },
+    {
+      "id": "ag_1_18_c",
+      "kind": "kill",
+      "goal": {
+        "target": "monster",
+        "count": 1
+      },
+      "ask": "A monster's feather for the bride's crown. A fierce monster, for a fierce bride.",
+      "done": "A crown fit for a queen. Or my sister.",
+      "comic": "A feathered crown, slightly too big."
+    },
+    {
+      "id": "ag_1_18_d",
+      "kind": "escort",
+      "goal": {
+        "who": "healer",
+        "to": "other_village"
+      },
+      "ask": "Our healer must fetch the blessing herbs from another village. Walk with them.",
+      "done": "The herbs are here. The wedding will smell lovely.",
+      "comic": "The healer with an armful of herbs, sneezing."
+    },
+    {
+      "id": "ag_1_18_e",
+      "kind": "decide",
+      "goal": {
+        "question": "The groom's family wants the wedding in their village. Do we agree?"
+      },
+      "ask": "My mother says no. My sister says yes. You say...?",
+      "done": "Wherever it happens, you are invited. You were always invited.",
+      "comic": "Two mothers glaring at each other across a table.",
+      "answers": [
+        {
+          "text": "Agree — let the families meet.",
+          "leans": "peace"
+        },
+        {
+          "text": "Refuse — the wedding stays at home.",
+          "leans": "tradition"
+        }
+      ]
+    }
+  ]
+}

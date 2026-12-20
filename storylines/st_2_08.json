@@ -1,0 +1,74 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_2_08",
+  "name": "The Spy Among Us",
+  "version": "1.0.0",
+  "tier": 2,
+  "theme": "intrigue",
+  "text": "Someone in {village} sells our secrets to {target}.",
+  "agendas": [
+    {
+      "id": "ag_2_08_a",
+      "kind": "visit_village",
+      "goal": {
+        "which": "other_race"
+      },
+      "ask": "Visit {target} and listen. Who knows our secrets there?",
+      "done": "They know our gate words! Someone talks.",
+      "comic": "A villager whispering into a foreign ear."
+    },
+    {
+      "id": "ag_2_08_b",
+      "kind": "find",
+      "goal": {
+        "kind": "effect",
+        "id": "effect_vision"
+      },
+      "ask": "A Vision card shows who meets whom at night.",
+      "done": "I saw them. The baker! The bread was always too good.",
+      "comic": "A baker sneaking out with a loaf full of scrolls."
+    },
+    {
+      "id": "ag_2_08_c",
+      "kind": "kill",
+      "goal": {
+        "target": "npc",
+        "count": 1
+      },
+      "ask": "The spy's handler waits outside our walls. Remove the handler.",
+      "done": "The handler is gone. The baker is alone.",
+      "comic": "A cloaked figure falling, scrolls scattering."
+    },
+    {
+      "id": "ag_2_08_d",
+      "kind": "diplomacy",
+      "goal": {
+        "act": "sabotage",
+        "with": "rival_village"
+      },
+      "ask": "Now we feed them lies. Do a spy mission for our diplomat.",
+      "done": "They swallowed every lie. Delicious.",
+      "comic": "A false map handed to an eager enemy."
+    },
+    {
+      "id": "ag_2_08_e",
+      "kind": "decide",
+      "goal": {
+        "question": "What do we do with the baker?"
+      },
+      "ask": "The baker begs. The bread is still good. What now?",
+      "done": "Justice is done — and we still have bread.",
+      "comic": "The baker kneeling, holding out a loaf.",
+      "answers": [
+        {
+          "text": "Forgive — and watch them.",
+          "leans": "mercy"
+        },
+        {
+          "text": "Banish — a traitor once is a traitor always.",
+          "leans": "justice"
+        }
+      ]
+    }
+  ]
+}

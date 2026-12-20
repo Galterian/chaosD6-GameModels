@@ -1,0 +1,75 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_2_10",
+  "name": "Siege Training",
+  "version": "1.0.0",
+  "tier": 2,
+  "theme": "engineering",
+  "text": "Our engineer built a catapult. It threw itself. We need practice.",
+  "agendas": [
+    {
+      "id": "ag_2_10_a",
+      "kind": "find",
+      "goal": {
+        "kind": "skill",
+        "id": "skill_ranged_weapon"
+      },
+      "ask": "Ranged Weapon — teach our crew how to aim.",
+      "done": "They aim now. Mostly forward.",
+      "comic": "A catapult crew pointing in five directions."
+    },
+    {
+      "id": "ag_2_10_b",
+      "kind": "visit_place",
+      "goal": {
+        "place": "keep",
+        "where": "other_village"
+      },
+      "ask": "Look at another village's keep. Our engineer needs to see a real target.",
+      "done": "That keep is thick. We need a bigger catapult.",
+      "comic": "The engineer measuring a keep with outstretched arms."
+    },
+    {
+      "id": "ag_2_10_c",
+      "kind": "destroy",
+      "goal": {
+        "target": "wall",
+        "where": "map"
+      },
+      "ask": "Practise on a wall — any wall far from friends.",
+      "done": "The wall fell. Our engineer cried with joy.",
+      "comic": "A wall collapsing, the engineer jumping with joy."
+    },
+    {
+      "id": "ag_2_10_d",
+      "kind": "escort",
+      "goal": {
+        "who": "mercenary",
+        "to": "other_village"
+      },
+      "ask": "Walk our mercenary to another village to learn siege tactics.",
+      "done": "The mercenary came back with three new curses and a plan.",
+      "comic": "A mercenary drawing battle plans in the dirt."
+    },
+    {
+      "id": "ag_2_10_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Do we sell our siege engines to other villages?"
+      },
+      "ask": "Selling engines makes coin — and enemies. Your call.",
+      "done": "Then that is our trade now.",
+      "comic": "A row of catapults with price tags.",
+      "answers": [
+        {
+          "text": "Sell — coin builds walls.",
+          "leans": "trade"
+        },
+        {
+          "text": "Keep them — engines are for us.",
+          "leans": "guard"
+        }
+      ]
+    }
+  ]
+}

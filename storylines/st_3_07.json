@@ -1,0 +1,74 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_3_07",
+  "name": "Turn the Ally",
+  "version": "1.0.0",
+  "tier": 3,
+  "theme": "betrayal",
+  "text": "{target} is strong because of its ally. Take the ally away and {target} is nothing.",
+  "agendas": [
+    {
+      "id": "ag_3_07_a",
+      "kind": "visit_village",
+      "goal": {
+        "which": "ally"
+      },
+      "ask": "Find {target}'s ally. Learn what binds them.",
+      "done": "Trade and an old marriage. Both can break.",
+      "comic": "Two villages linked by a rope, frayed."
+    },
+    {
+      "id": "ag_3_07_b",
+      "kind": "diplomacy",
+      "goal": {
+        "act": "sabotage",
+        "with": "rival_village"
+      },
+      "ask": "Do a spy mission. Plant doubt between them.",
+      "done": "Doubt grows like weeds.",
+      "comic": "Weeds growing between two village gates."
+    },
+    {
+      "id": "ag_3_07_c",
+      "kind": "diplomacy",
+      "goal": {
+        "act": "turn_ally",
+        "with": "rival_village"
+      },
+      "ask": "Turn {target}'s ally against it.",
+      "done": "Their ally turned. {target} stands alone.",
+      "comic": "One village turning its back on another."
+    },
+    {
+      "id": "ag_3_07_d",
+      "kind": "kill",
+      "goal": {
+        "target": "npc",
+        "count": 1
+      },
+      "ask": "{target}'s envoy tries to mend it. Stop the envoy.",
+      "done": "No more mending. The rift stays.",
+      "comic": "An envoy's scroll torn in two."
+    },
+    {
+      "id": "ag_3_07_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Their old ally now wants to ally with us. Accept?"
+      },
+      "ask": "A turncoat ally? Useful, but...",
+      "done": "So it shall be.",
+      "comic": "A foreign leader offering a hand, eyes shifty.",
+      "answers": [
+        {
+          "text": "Accept — enemies of our enemy.",
+          "leans": "practical"
+        },
+        {
+          "text": "Refuse — they betrayed once.",
+          "leans": "wary"
+        }
+      ]
+    }
+  ]
+}

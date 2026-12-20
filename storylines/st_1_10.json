@@ -1,0 +1,73 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_1_10",
+  "name": "The Rival",
+  "version": "1.0.0",
+  "tier": 1,
+  "theme": "rivalry",
+  "text": "There is someone in {target} who thinks they are better than me. At everything.",
+  "agendas": [
+    {
+      "id": "ag_1_10_a",
+      "kind": "visit_village",
+      "goal": {
+        "which": "other_race"
+      },
+      "ask": "Visit {target} and tell my rival I said hello. Smugly.",
+      "done": "They turned red! I wish I had seen it.",
+      "comic": "A rival with steaming ears, the hero grinning."
+    },
+    {
+      "id": "ag_1_10_b",
+      "kind": "kill",
+      "goal": {
+        "target": "monster",
+        "count": 3
+      },
+      "ask": "My rival killed two monsters last moon. We kill three.",
+      "done": "Three! Their two looks very small now.",
+      "comic": "A trophy board: '2' crossed out, '3' painted in large letters."
+    },
+    {
+      "id": "ag_1_10_c",
+      "kind": "find",
+      "goal": {
+        "kind": "charge",
+        "category": "weapon"
+      },
+      "ask": "My rival's sword is enchanted. Find me a charged weapon and we will see.",
+      "done": "Now we are equals. No — better.",
+      "comic": "The NPC posing heroically with a gleaming weapon."
+    },
+    {
+      "id": "ag_1_10_d",
+      "kind": "raid",
+      "goal": {
+        "target": "den"
+      },
+      "ask": "Rivals are judged by raids. March with ours and make my name louder than theirs.",
+      "done": "The bards sing my name now. Off-key, but loud.",
+      "comic": "A bard singing badly, the NPC beaming."
+    },
+    {
+      "id": "ag_1_10_e",
+      "kind": "decide",
+      "goal": {
+        "question": "My rival is hurt and asks for help. Do I help?"
+      },
+      "ask": "Honestly I did not expect this. What would you do?",
+      "done": "Funny how rivals become something else. Thank you.",
+      "comic": "The rival lying wounded, extending a hand.",
+      "answers": [
+        {
+          "text": "Help — a rival is worth more alive.",
+          "leans": "honour"
+        },
+        {
+          "text": "Walk past — they would do the same.",
+          "leans": "pride"
+        }
+      ]
+    }
+  ]
+}

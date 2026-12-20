@@ -1,0 +1,75 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_2_20",
+  "name": "The Bandit Camp",
+  "version": "1.0.0",
+  "tier": 2,
+  "theme": "bandits",
+  "text": "Bandits camp near {village} and steal our goats. The goats are confused.",
+  "agendas": [
+    {
+      "id": "ag_2_20_a",
+      "kind": "visit_place",
+      "goal": {
+        "place": "dungeon",
+        "where": "map"
+      },
+      "ask": "Find the bandit camp.",
+      "done": "Found it. Goat bones everywhere. Poor goats.",
+      "comic": "A bandit camp, goats tied up and confused."
+    },
+    {
+      "id": "ag_2_20_b",
+      "kind": "destroy",
+      "goal": {
+        "target": "trap",
+        "where": "map"
+      },
+      "ask": "The bandits trap the path to their camp. Clear a trap.",
+      "done": "The path is open. The bandits are not ready.",
+      "comic": "A trap sprung harmlessly on a stick."
+    },
+    {
+      "id": "ag_2_20_c",
+      "kind": "kill",
+      "goal": {
+        "target": "npc",
+        "count": 3
+      },
+      "ask": "Three bandits guard the goats. Free the goats.",
+      "done": "The goats are free! They ran in every direction.",
+      "comic": "Goats running wildly, bandits chasing."
+    },
+    {
+      "id": "ag_2_20_d",
+      "kind": "escort",
+      "goal": {
+        "who": "mercenary",
+        "to": "home"
+      },
+      "ask": "Our mercenary must guard the goats now. Bring them back.",
+      "done": "The mercenary guards goats. Not happy, but paid.",
+      "comic": "A mercenary with a goat on their head."
+    },
+    {
+      "id": "ag_2_20_e",
+      "kind": "decide",
+      "goal": {
+        "question": "The bandit leader offers to work for {village}. Accept?"
+      },
+      "ask": "A bandit as a guard? Strange, but useful. You decide.",
+      "done": "So it is.",
+      "comic": "The bandit leader kneeling, holding out a sword.",
+      "answers": [
+        {
+          "text": "Accept — a reformed bandit knows the roads.",
+          "leans": "chance"
+        },
+        {
+          "text": "Refuse — once a thief...",
+          "leans": "wary"
+        }
+      ]
+    }
+  ]
+}

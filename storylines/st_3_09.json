@@ -1,0 +1,75 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_3_09",
+  "name": "The Holy Cause",
+  "version": "1.0.0",
+  "tier": 3,
+  "theme": "faith",
+  "text": "Our gods demand that their temple be rebuilt in a foreign land.",
+  "agendas": [
+    {
+      "id": "ag_3_09_a",
+      "kind": "visit_place",
+      "goal": {
+        "place": "temple",
+        "where": "other_village"
+      },
+      "ask": "Find a foreign temple. Pray there for our gods.",
+      "done": "The foreign gods did not mind. Polite gods.",
+      "comic": "Two gods' statues nodding politely."
+    },
+    {
+      "id": "ag_3_09_b",
+      "kind": "visit_place",
+      "goal": {
+        "place": "shrine",
+        "where": "map"
+      },
+      "ask": "The old shrine of our gods stands lost. Find it.",
+      "done": "The shrine! Covered in moss and memories.",
+      "comic": "A mossy shrine, sunlight on it."
+    },
+    {
+      "id": "ag_3_09_c",
+      "kind": "kill",
+      "goal": {
+        "target": "monster",
+        "count": 2
+      },
+      "ask": "Beasts defile the shrine. Two of them.",
+      "done": "The shrine is clean.",
+      "comic": "A shrine glowing, beasts gone."
+    },
+    {
+      "id": "ag_3_09_d",
+      "kind": "diplomacy",
+      "goal": {
+        "act": "envoy",
+        "with": "found_village"
+      },
+      "ask": "Lead our diplomat to the village nearest the shrine to ask leave to rebuild.",
+      "done": "They allow it. Our gods are pleased.",
+      "comic": "A foreign leader nodding, our priest bowing."
+    },
+    {
+      "id": "ag_3_09_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Do we convert the locals, or let them keep their faith?"
+      },
+      "ask": "Our gods are generous. Are we?",
+      "done": "So it shall be.",
+      "comic": "Locals watching our priest.",
+      "answers": [
+        {
+          "text": "Let them keep it — faith is free.",
+          "leans": "tolerant"
+        },
+        {
+          "text": "Convert them — share the light.",
+          "leans": "zealous"
+        }
+      ]
+    }
+  ]
+}

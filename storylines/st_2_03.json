@@ -1,0 +1,75 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_2_03",
+  "name": "The Plague",
+  "version": "1.0.0",
+  "tier": 2,
+  "theme": "sickness",
+  "text": "A coughing sickness has taken {village}. Even the dogs sneeze.",
+  "agendas": [
+    {
+      "id": "ag_2_03_a",
+      "kind": "find",
+      "goal": {
+        "kind": "effect",
+        "id": "effect_turn_life"
+      },
+      "ask": "The old cure is a Turn Life card. Find one for our healer.",
+      "done": "Turn Life! The coughing slows already.",
+      "comic": "The healer holding a glowing card over a coughing child."
+    },
+    {
+      "id": "ag_2_03_b",
+      "kind": "escort",
+      "goal": {
+        "who": "healer",
+        "to": "other_village"
+      },
+      "ask": "Our healer needs herbs from another village. Walk them there and back.",
+      "done": "The herbs are here. The village smells of mint now.",
+      "comic": "The healer with an armful of herbs."
+    },
+    {
+      "id": "ag_2_03_c",
+      "kind": "visit_place",
+      "goal": {
+        "place": "lore",
+        "where": "other_village"
+      },
+      "ask": "Their lore house may know where the sickness came from. Read it.",
+      "done": "It came from a cursed well. Of course it did.",
+      "comic": "A book showing a skull floating in a well."
+    },
+    {
+      "id": "ag_2_03_d",
+      "kind": "kill",
+      "goal": {
+        "target": "monster",
+        "count": 1
+      },
+      "ask": "A plague beast poisons the water. Kill it.",
+      "done": "The well runs clean. The dogs stopped sneezing.",
+      "comic": "A slimy beast falling into the well, the water clearing."
+    },
+    {
+      "id": "ag_2_03_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Do we close our gates until the sickness passes?"
+      },
+      "ask": "Close the gates and starve, or open them and spread it. You choose.",
+      "done": "The elders will do as you said. Pray it is right.",
+      "comic": "A gate half open, worried faces peeking out.",
+      "answers": [
+        {
+          "text": "Close them — protect the others.",
+          "leans": "careful"
+        },
+        {
+          "text": "Keep them open — trade keeps us alive.",
+          "leans": "brave"
+        }
+      ]
+    }
+  ]
+}

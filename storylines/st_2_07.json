@@ -1,0 +1,73 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_2_07",
+  "name": "The Beast at the Gate",
+  "version": "1.0.0",
+  "tier": 2,
+  "theme": "monster",
+  "text": "A beast sleeps every night right outside our gate. It snores. Loudly.",
+  "agendas": [
+    {
+      "id": "ag_2_07_a",
+      "kind": "visit_place",
+      "goal": {
+        "place": "den",
+        "where": "map"
+      },
+      "ask": "Find where the beast goes by day.",
+      "done": "Its den is close. Too close.",
+      "comic": "A sleepy beast trudging home at dawn."
+    },
+    {
+      "id": "ag_2_07_b",
+      "kind": "kill",
+      "goal": {
+        "target": "den_guardian",
+        "count": 2
+      },
+      "ask": "Its den mates guard it. Two of them must fall.",
+      "done": "Two fewer guardians. The beast is alone.",
+      "comic": "Two guardians falling, the big beast looking worried."
+    },
+    {
+      "id": "ag_2_07_c",
+      "kind": "raid",
+      "goal": {
+        "target": "den"
+      },
+      "ask": "Join our raid on its den. We end this together.",
+      "done": "The den is ours. The snoring has stopped.",
+      "comic": "The raid party cheering on top of a broken den."
+    },
+    {
+      "id": "ag_2_07_d",
+      "kind": "find",
+      "goal": {
+        "kind": "creature"
+      },
+      "ask": "A beast card could keep the creature on our side. Find one.",
+      "done": "A tamed beast! It still snores.",
+      "comic": "A beast curled at the gate, now wearing a collar."
+    },
+    {
+      "id": "ag_2_07_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Do we kill the beast, or tame it to guard our gate?"
+      },
+      "ask": "It sleeps there now, waiting. Your call.",
+      "done": "Decided. The gate has a new story.",
+      "comic": "A sleeping beast, a spear and a collar on either side.",
+      "answers": [
+        {
+          "text": "Tame it — the best guard is a big one.",
+          "leans": "tame"
+        },
+        {
+          "text": "Kill it — beasts do not stay tamed.",
+          "leans": "safe"
+        }
+      ]
+    }
+  ]
+}

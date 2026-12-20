@@ -1,0 +1,76 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_3_11",
+  "name": "The Trade Empire",
+  "version": "1.0.0",
+  "tier": 3,
+  "theme": "commerce",
+  "text": "{village} wants to be the market of the world.",
+  "agendas": [
+    {
+      "id": "ag_3_11_a",
+      "kind": "escort",
+      "goal": {
+        "who": "trader",
+        "to": "other_village"
+      },
+      "ask": "Walk our trader to a new market.",
+      "done": "New market, new coin.",
+      "comic": "A trader opening a stall in a foreign square."
+    },
+    {
+      "id": "ag_3_11_b",
+      "kind": "diplomacy",
+      "goal": {
+        "act": "trade_pact",
+        "with": "found_village",
+        "min": 60
+      },
+      "ask": "Make a trade pact with {target}.",
+      "done": "A pact! Goods flow both ways.",
+      "comic": "Goods flowing on a road between two villages."
+    },
+    {
+      "id": "ag_3_11_c",
+      "kind": "destroy",
+      "goal": {
+        "target": "trap",
+        "where": "map"
+      },
+      "ask": "Clear a trap on the trade road.",
+      "done": "The road is safe. Coins jingle.",
+      "comic": "A cart rolling past a cleared trap."
+    },
+    {
+      "id": "ag_3_11_d",
+      "kind": "kill",
+      "goal": {
+        "target": "npc",
+        "count": 2
+      },
+      "ask": "Two bandits tax the roads. Remove them.",
+      "done": "No more tax. Profit!",
+      "comic": "Bandits fleeing, coins scattering."
+    },
+    {
+      "id": "ag_3_11_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Do we put a tax on goods passing through {village}?"
+      },
+      "ask": "A tax makes us rich — and hated. Your call.",
+      "done": "So the market will run.",
+      "comic": "A tax collector at the gate, merchants grumbling.",
+      "answers": [
+        {
+          "text": "No tax — free trade brings more.",
+          "leans": "free"
+        },
+        {
+          "text": "Tax — the road is ours.",
+          "leans": "rich"
+        }
+      ]
+    }
+  ]
+}

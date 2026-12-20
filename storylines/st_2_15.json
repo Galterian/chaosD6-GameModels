@@ -1,0 +1,75 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_2_15",
+  "name": "The Dragon's Egg",
+  "version": "1.0.0",
+  "tier": 2,
+  "theme": "dragon",
+  "text": "Our dragon laid an egg. Now it is nervous, and so are we.",
+  "agendas": [
+    {
+      "id": "ag_2_15_a",
+      "kind": "kill",
+      "goal": {
+        "target": "monster",
+        "count": 2
+      },
+      "ask": "Egg thieves prowl. Kill two of them.",
+      "done": "The dragon purred. It sounds like thunder.",
+      "comic": "The dragon curled around an egg, purring."
+    },
+    {
+      "id": "ag_2_15_b",
+      "kind": "visit_place",
+      "goal": {
+        "place": "lore",
+        "where": "other_village"
+      },
+      "ask": "Find out how dragons hatch. A lore house abroad may know.",
+      "done": "Heat, patience and singing. Lots of singing.",
+      "comic": "A page with a dragon and musical notes."
+    },
+    {
+      "id": "ag_2_15_c",
+      "kind": "find",
+      "goal": {
+        "kind": "effect",
+        "id": "effect_shield"
+      },
+      "ask": "A Shield card to guard the egg.",
+      "done": "Shielded. Even the dragon cannot crack it.",
+      "comic": "A shimmering shield around the egg."
+    },
+    {
+      "id": "ag_2_15_d",
+      "kind": "escort",
+      "goal": {
+        "who": "healer",
+        "to": "home"
+      },
+      "ask": "Our healer must be home for the hatching. Bring them.",
+      "done": "The healer is here. The egg is wobbling!",
+      "comic": "The healer and the dragon staring at a wobbling egg."
+    },
+    {
+      "id": "ag_2_15_e",
+      "kind": "decide",
+      "goal": {
+        "question": "The hatchling: does it stay with {village}, or go wild?"
+      },
+      "ask": "The baby dragon looks at you. What do you say?",
+      "done": "The baby dragon sneezed. That means yes.",
+      "comic": "A tiny dragon on the hero's shoulder.",
+      "answers": [
+        {
+          "text": "Stay — {village} is its home.",
+          "leans": "home"
+        },
+        {
+          "text": "Wild — dragons belong to the sky.",
+          "leans": "free"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_3_12",
+  "name": "The Relic of the Founders",
+  "version": "1.0.0",
+  "tier": 3,
+  "theme": "relic",
+  "text": "The founders' relic was split into pieces and scattered.",
+  "agendas": [
+    {
+      "id": "ag_3_12_a",
+      "kind": "visit_place",
+      "goal": {
+        "place": "relic",
+        "where": "other_village"
+      },
+      "ask": "Another village's relic holds a shard of ours. Visit it.",
+      "done": "A shard glows inside their relic. It knows us.",
+      "comic": "A glowing shard inside a foreign relic."
+    },
+    {
+      "id": "ag_3_12_b",
+      "kind": "visit_place",
+      "goal": {
+        "place": "ruin",
+        "where": "map"
+      },
+      "ask": "A second shard lies in a ruin.",
+      "done": "Found it under a fallen pillar.",
+      "comic": "The hero lifting a shard from rubble."
+    },
+    {
+      "id": "ag_3_12_c",
+      "kind": "kill",
+      "goal": {
+        "target": "den_guardian",
+        "count": 1
+      },
+      "ask": "A den guardian swallowed the third shard.",
+      "done": "The shard is free. Slimy, but free.",
+      "comic": "A slimy shard in the hero's hand."
+    },
+    {
+      "id": "ag_3_12_d",
+      "kind": "visit_place",
+      "goal": {
+        "place": "relic",
+        "where": "own_village"
+      },
+      "ask": "Bring the shards to our own relic.",
+      "done": "The relic shines whole again!",
+      "comic": "The village relic blazing with light."
+    },
+    {
+      "id": "ag_3_12_e",
+      "kind": "decide",
+      "goal": {
+        "question": "The relic can empower one: our village or our allies. Which?"
+      },
+      "ask": "The relic awaits. Choose its blessing.",
+      "done": "The relic has chosen through you.",
+      "comic": "Light streaming from the relic in two directions.",
+      "answers": [
+        {
+          "text": "Our village — the founders' gift.",
+          "leans": "home"
+        },
+        {
+          "text": "Our allies — strength shared.",
+          "leans": "allies"
+        }
+      ]
+    }
+  ]
+}

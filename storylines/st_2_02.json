@@ -1,0 +1,66 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_2_02",
+  "name": "The Trade Road",
+  "version": "1.0.0",
+  "tier": 2,
+  "theme": "trade",
+  "text": "Our goods rot in {village} because no road leads anywhere safe.",
+  "agendas": [
+    {
+      "id": "ag_2_02_a",
+      "kind": "visit_village",
+      "goal": {
+        "which": "other_race"
+      },
+      "ask": "Find a village that will buy from us — {target}. A long walk, but a good market.",
+      "done": "{target} wants our goods. Finally, someone with taste.",
+      "comic": "A merchant's map with a new road drawn in bright ink."
+    },
+    {
+      "id": "ag_2_02_b",
+      "kind": "destroy",
+      "goal": {
+        "target": "trap",
+        "where": "map"
+      },
+      "ask": "Bandit traps line the road. Clear one so our carts can roll.",
+      "done": "The road is clear. The carts squeak with joy.",
+      "comic": "A trader's cart rolling past a sprung trap."
+    },
+    {
+      "id": "ag_2_02_c",
+      "kind": "escort",
+      "goal": {
+        "who": "trader",
+        "to": "other_village"
+      },
+      "ask": "Walk our trader to {target}. Keep them alive and keep the cart full.",
+      "done": "Sold everything! Even the cart wheel, by accident.",
+      "comic": "A trader holding a fat coin purse, cart with three wheels."
+    },
+    {
+      "id": "ag_2_02_d",
+      "kind": "kill",
+      "goal": {
+        "target": "npc",
+        "count": 1
+      },
+      "ask": "A bandit chief taxes the road. Remove the tax.",
+      "done": "No more tax. The road is free.",
+      "comic": "A bandit chief's hat on a signpost."
+    },
+    {
+      "id": "ag_2_02_e",
+      "kind": "diplomacy",
+      "goal": {
+        "act": "trade_pact",
+        "with": "found_village",
+        "min": 60
+      },
+      "ask": "Make it official: lift our standing with {target} until they sign a trade pact.",
+      "done": "A pact! Our goods will travel. So will our gossip.",
+      "comic": "Two leaders shaking hands over a pile of goods."
+    }
+  ]
+}

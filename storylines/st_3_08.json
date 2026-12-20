@@ -1,0 +1,74 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_3_08",
+  "name": "The Great Library",
+  "version": "1.0.0",
+  "tier": 3,
+  "theme": "knowledge",
+  "text": "{village} dreams of a library that holds every secret of every race.",
+  "agendas": [
+    {
+      "id": "ag_3_08_a",
+      "kind": "visit_place",
+      "goal": {
+        "place": "lore",
+        "where": "other_village"
+      },
+      "ask": "Copy the secrets of a foreign lore house.",
+      "done": "Their secrets are ours now. Shh.",
+      "comic": "The hero copying a book by candlelight."
+    },
+    {
+      "id": "ag_3_08_b",
+      "kind": "find",
+      "goal": {
+        "kind": "skill"
+      },
+      "ask": "Every skill is knowledge. Bring a skill card for the library.",
+      "done": "A skill on the shelf. Students line up.",
+      "comic": "Students lining up in front of a shelf."
+    },
+    {
+      "id": "ag_3_08_c",
+      "kind": "find",
+      "goal": {
+        "kind": "effect"
+      },
+      "ask": "And a spell card. Magic belongs in a library.",
+      "done": "The shelf glows. Magic, catalogued.",
+      "comic": "A glowing card on a library shelf."
+    },
+    {
+      "id": "ag_3_08_d",
+      "kind": "diplomacy",
+      "goal": {
+        "act": "trade_pact",
+        "with": "found_village",
+        "min": 60
+      },
+      "ask": "A trade pact with {target} brings their scholars to us.",
+      "done": "Scholars arrive with carts of books.",
+      "comic": "Carts of books rolling into the village."
+    },
+    {
+      "id": "ag_3_08_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Is the library open to everyone, or only to {village}?"
+      },
+      "ask": "Knowledge for all, or for us?",
+      "done": "The library doors will be as you say.",
+      "comic": "Great library doors, half open.",
+      "answers": [
+        {
+          "text": "Open to all — knowledge grows when shared.",
+          "leans": "open"
+        },
+        {
+          "text": "Only us — knowledge is power.",
+          "leans": "guarded"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_1_14",
+  "name": "The First Kill",
+  "version": "1.0.0",
+  "tier": 1,
+  "theme": "hunt",
+  "text": "I have trained with spears for years. I have hit a bush, a fence and my cousin. Never a beast.",
+  "agendas": [
+    {
+      "id": "ag_1_14_a",
+      "kind": "find",
+      "goal": {
+        "kind": "charge",
+        "id": "chg_spears"
+      },
+      "ask": "A real hunter has charged spears. Get me Spears from a Smith.",
+      "done": "Spears! Pointy end away from my cousin this time.",
+      "comic": "The NPC holding spears proudly, a cousin hiding behind a barrel."
+    },
+    {
+      "id": "ag_1_14_b",
+      "kind": "visit_place",
+      "goal": {
+        "place": "den",
+        "where": "map"
+      },
+      "ask": "Find a den with beasts worth hunting. Scout it for me.",
+      "done": "Tracks, droppings, smells. A real hunting ground.",
+      "comic": "The hero kneeling by huge paw prints, the NPC taking notes."
+    },
+    {
+      "id": "ag_1_14_c",
+      "kind": "kill",
+      "goal": {
+        "target": "den_guardian",
+        "count": 1
+      },
+      "ask": "Kill a den guardian with me. You hit it first. I hit it last. It counts.",
+      "done": "My first kill! Mostly yours. Still counts.",
+      "comic": "The NPC triumphantly posing on a fallen beast, the hero shrugging."
+    },
+    {
+      "id": "ag_1_14_d",
+      "kind": "kill",
+      "goal": {
+        "target": "monster",
+        "count": 2
+      },
+      "ask": "Two more and the hunters' circle must accept me.",
+      "done": "Three in all! The circle cannot refuse me now.",
+      "comic": "A circle of hunters reluctantly applauding."
+    },
+    {
+      "id": "ag_1_14_e",
+      "kind": "decide",
+      "goal": {
+        "question": "The circle asks me to hunt alone now. Do I go alone or keep a partner?"
+      },
+      "ask": "Hunters walk alone, they say. But you are good company.",
+      "done": "Whatever path, I owe you my first trophy.",
+      "comic": "A lone hunter silhouette next to two hunters side by side.",
+      "answers": [
+        {
+          "text": "Alone — earn your own name.",
+          "leans": "pride"
+        },
+        {
+          "text": "Together — the best hunters hunt in pairs.",
+          "leans": "loyal"
+        }
+      ]
+    }
+  ]
+}

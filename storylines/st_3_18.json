@@ -1,0 +1,74 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_3_18",
+  "name": "The Last War",
+  "version": "1.0.0",
+  "tier": 3,
+  "theme": "war",
+  "text": "Two great powers prepare for a war that will burn the land. {village} must choose a side, or stop it.",
+  "agendas": [
+    {
+      "id": "ag_3_18_a",
+      "kind": "visit_village",
+      "goal": {
+        "which": "at_war"
+      },
+      "ask": "Visit {target}, one of the powers.",
+      "done": "They have more soldiers than trees.",
+      "comic": "An army in formation, endless."
+    },
+    {
+      "id": "ag_3_18_b",
+      "kind": "diplomacy",
+      "goal": {
+        "act": "sabotage",
+        "with": "rival_village"
+      },
+      "ask": "Spy on the other power.",
+      "done": "Their plans are ours.",
+      "comic": "A stolen battle map."
+    },
+    {
+      "id": "ag_3_18_c",
+      "kind": "destroy",
+      "goal": {
+        "target": "siege",
+        "where": "map"
+      },
+      "ask": "Break a siege engine before it reaches the walls.",
+      "done": "One engine fewer. One village saved.",
+      "comic": "A catapult breaking apart."
+    },
+    {
+      "id": "ag_3_18_d",
+      "kind": "diplomacy",
+      "goal": {
+        "act": "peace",
+        "with": "at_war"
+      },
+      "ask": "Bring the powers to peace.",
+      "done": "Peace. The land will not burn.",
+      "comic": "Two great leaders signing a treaty."
+    },
+    {
+      "id": "ag_3_18_e",
+      "kind": "decide",
+      "goal": {
+        "question": "If peace fails, do we join a side?"
+      },
+      "ask": "If the war comes anyway — which side?",
+      "done": "So it is decided. Pray it never comes.",
+      "comic": "Two armies facing each other, the village between.",
+      "answers": [
+        {
+          "text": "The weaker — balance the scales.",
+          "leans": "balance"
+        },
+        {
+          "text": "The stronger — survive.",
+          "leans": "survive"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_2_12",
+  "name": "The Healer's Garden",
+  "version": "1.0.0",
+  "tier": 2,
+  "theme": "healing",
+  "text": "Our healer's garden died. Weeds and sadness grow there now.",
+  "agendas": [
+    {
+      "id": "ag_2_12_a",
+      "kind": "visit_place",
+      "goal": {
+        "place": "temple",
+        "where": "other_village"
+      },
+      "ask": "A temple abroad keeps the oldest seeds. Visit it.",
+      "done": "Seeds! Tiny, but full of hope.",
+      "comic": "A priest handing over a small pouch of seeds."
+    },
+    {
+      "id": "ag_2_12_b",
+      "kind": "kill",
+      "goal": {
+        "target": "monster",
+        "count": 1
+      },
+      "ask": "A beast tramples the garden at night. Stop it.",
+      "done": "No more trampling. The garden can grow.",
+      "comic": "A beast hoofprint in a flowerbed, then a fallen beast."
+    },
+    {
+      "id": "ag_2_12_c",
+      "kind": "find",
+      "goal": {
+        "kind": "effect",
+        "id": "effect_nature_embrace"
+      },
+      "ask": "Nature Embrace makes things grow. Find the card.",
+      "done": "Flowers everywhere! Even in my boots.",
+      "comic": "Flowers sprouting from the NPC's boots."
+    },
+    {
+      "id": "ag_2_12_d",
+      "kind": "escort",
+      "goal": {
+        "who": "healer",
+        "to": "other_village"
+      },
+      "ask": "Walk our healer to learn from a foreign healer.",
+      "done": "They swapped recipes. And one secret.",
+      "comic": "Two healers whispering over a cauldron."
+    },
+    {
+      "id": "ag_2_12_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Do we share the garden's cures with other villages, or keep them?"
+      },
+      "ask": "Cures are power. Share or keep?",
+      "done": "Then the garden grows for that purpose.",
+      "comic": "A basket of herbs between two villages.",
+      "answers": [
+        {
+          "text": "Share — health has no borders.",
+          "leans": "kind"
+        },
+        {
+          "text": "Keep — trade them for what we need.",
+          "leans": "shrewd"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_3_05",
+  "name": "The Ancient Evil",
+  "version": "1.0.0",
+  "tier": 3,
+  "theme": "evil",
+  "text": "Something old wakes beneath the land. The ground shakes and the wells run red.",
+  "agendas": [
+    {
+      "id": "ag_3_05_a",
+      "kind": "visit_place",
+      "goal": {
+        "place": "ruin",
+        "where": "map"
+      },
+      "ask": "The evil stirs under an old ruin. Find it.",
+      "done": "The ruin pulses. Something breathes below.",
+      "comic": "A ruin with glowing cracks, breathing."
+    },
+    {
+      "id": "ag_3_05_b",
+      "kind": "visit_place",
+      "goal": {
+        "place": "lore",
+        "where": "other_village"
+      },
+      "ask": "A foreign lore house knows how the evil was sealed before.",
+      "done": "A seal of three parts. Of course it is three.",
+      "comic": "A book showing a three-part seal."
+    },
+    {
+      "id": "ag_3_05_c",
+      "kind": "kill",
+      "goal": {
+        "target": "den_guardian",
+        "count": 3
+      },
+      "ask": "The evil's guardians gather. Three must fall.",
+      "done": "Three guardians down. The evil is weaker.",
+      "comic": "Three guardians falling, the ruin dimming."
+    },
+    {
+      "id": "ag_3_05_d",
+      "kind": "destroy",
+      "goal": {
+        "target": "den",
+        "where": "map"
+      },
+      "ask": "Break the den where the evil feeds.",
+      "done": "The den is broken. The evil starves.",
+      "comic": "A broken den, black smoke fleeing."
+    },
+    {
+      "id": "ag_3_05_e",
+      "kind": "decide",
+      "goal": {
+        "question": "We can seal the evil forever, or bind it to serve {village}. Which?"
+      },
+      "ask": "The last choice. Seal or bind?",
+      "done": "It is done. May we never regret it.",
+      "comic": "A dark shape in a glowing circle, the hero's hand raised.",
+      "answers": [
+        {
+          "text": "Seal it — some power is not ours.",
+          "leans": "wise"
+        },
+        {
+          "text": "Bind it — power is power.",
+          "leans": "ambition"
+        }
+      ]
+    }
+  ]
+}

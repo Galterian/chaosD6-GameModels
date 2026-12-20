@@ -1,0 +1,73 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_2_18",
+  "name": "The Festival",
+  "version": "1.0.0",
+  "tier": 2,
+  "theme": "festival",
+  "text": "The great festival of {village} comes, but we have no music, no food and no guests.",
+  "agendas": [
+    {
+      "id": "ag_2_18_a",
+      "kind": "visit_village",
+      "goal": {
+        "which": "other_race"
+      },
+      "ask": "Invite {target} to our festival. Bring them our invitation.",
+      "done": "They are coming! All of them. Oh no.",
+      "comic": "A huge crowd marching towards the village, smiling."
+    },
+    {
+      "id": "ag_2_18_b",
+      "kind": "kill",
+      "goal": {
+        "target": "monster",
+        "count": 2
+      },
+      "ask": "Two beasts for the roast.",
+      "done": "The roast smells divine.",
+      "comic": "A giant roast turning on a spit."
+    },
+    {
+      "id": "ag_2_18_c",
+      "kind": "escort",
+      "goal": {
+        "who": "trader",
+        "to": "other_village"
+      },
+      "ask": "Walk our trader to buy wine abroad.",
+      "done": "Wine! The festival is saved.",
+      "comic": "Barrels of wine rolling into the village."
+    },
+    {
+      "id": "ag_2_18_d",
+      "kind": "find",
+      "goal": {
+        "kind": "effect"
+      },
+      "ask": "A spell card for fireworks. Any colourful one.",
+      "done": "Fireworks! The sky sings.",
+      "comic": "Fireworks exploding over the village."
+    },
+    {
+      "id": "ag_2_18_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Who opens the festival dance?"
+      },
+      "ask": "The first dance is an honour. Who gets it?",
+      "done": "The dance begins!",
+      "comic": "The hero and the NPC dancing awkwardly.",
+      "answers": [
+        {
+          "text": "The elders, as always.",
+          "leans": "tradition"
+        },
+        {
+          "text": "The guests from {target}.",
+          "leans": "friendship"
+        }
+      ]
+    }
+  ]
+}

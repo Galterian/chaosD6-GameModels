@@ -1,0 +1,75 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_1_17",
+  "name": "The Apprentice",
+  "version": "1.0.0",
+  "tier": 1,
+  "theme": "craft",
+  "text": "My master in {village} says I will never be a master. I say they are old.",
+  "agendas": [
+    {
+      "id": "ag_1_17_a",
+      "kind": "find",
+      "goal": {
+        "kind": "charge",
+        "id": "chg_hammer"
+      },
+      "ask": "A master's tool! Get me a charged Hammer and I will show them.",
+      "done": "This hammer sings. My master's only hums.",
+      "comic": "The NPC swinging a hammer, sparks raining down."
+    },
+    {
+      "id": "ag_1_17_b",
+      "kind": "visit_place",
+      "goal": {
+        "place": "shop",
+        "where": "other_village"
+      },
+      "ask": "Masters in other villages sell their best work. Visit a shop and see what real work looks like.",
+      "done": "Their work is good. Mine will be better.",
+      "comic": "The NPC pressing their face against a shop window, drooling."
+    },
+    {
+      "id": "ag_1_17_c",
+      "kind": "visit_place",
+      "goal": {
+        "place": "lore",
+        "where": "other_village"
+      },
+      "ask": "Their lore house keeps the old crafting secrets. Read them for me.",
+      "done": "Secret number seven: hit harder. Obviously.",
+      "comic": "An old manuscript with 'HIT HARDER' underlined."
+    },
+    {
+      "id": "ag_1_17_d",
+      "kind": "find",
+      "goal": {
+        "kind": "skill",
+        "id": "skill_powerful_attack"
+      },
+      "ask": "And Powerful Attack — so my hammer arm never tires.",
+      "done": "My arm is stronger than my master's head now. Do not tell them.",
+      "comic": "The NPC flexing, a dent in an anvil."
+    },
+    {
+      "id": "ag_1_17_e",
+      "kind": "decide",
+      "goal": {
+        "question": "My master is ill and asks me to take over. Am I ready?"
+      },
+      "ask": "I always wanted this. Now I am scared. Say something wise.",
+      "done": "Then I will be the master — or try very hard.",
+      "comic": "The old master handing over an apron, the NPC trembling.",
+      "answers": [
+        {
+          "text": "Ready — your hands know it.",
+          "leans": "confidence"
+        },
+        {
+          "text": "Not yet — learn the last lessons first.",
+          "leans": "humble"
+        }
+      ]
+    }
+  ]
+}

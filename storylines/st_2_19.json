@@ -1,0 +1,74 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_2_19",
+  "name": "The Smuggler's Run",
+  "version": "1.0.0",
+  "tier": 2,
+  "theme": "smuggling",
+  "text": "Something is smuggled through {village} at night. The guards look the other way — for a price.",
+  "agendas": [
+    {
+      "id": "ag_2_19_a",
+      "kind": "visit_place",
+      "goal": {
+        "place": "dungeon",
+        "where": "map"
+      },
+      "ask": "The smugglers hide goods in a cave. Find it.",
+      "done": "Crates of forbidden goods. And cheese.",
+      "comic": "Crates in a cave, one labelled 'CHEESE (not really)'."
+    },
+    {
+      "id": "ag_2_19_b",
+      "kind": "kill",
+      "goal": {
+        "target": "npc",
+        "count": 2
+      },
+      "ask": "Two smugglers guard the cave. Remove them.",
+      "done": "The smugglers are gone. The cheese is ours.",
+      "comic": "Two smugglers fleeing with an empty crate."
+    },
+    {
+      "id": "ag_2_19_c",
+      "kind": "find",
+      "goal": {
+        "kind": "charge",
+        "id": "chg_hide"
+      },
+      "ask": "To catch smugglers, hide like one. Get a Hide charge.",
+      "done": "Hidden. Like a shadow. A smelly shadow.",
+      "comic": "The NPC hiding badly behind a thin tree."
+    },
+    {
+      "id": "ag_2_19_d",
+      "kind": "visit_village",
+      "goal": {
+        "which": "other_race"
+      },
+      "ask": "The goods go to {target}. Find who buys them.",
+      "done": "A merchant there buys everything. Shameless.",
+      "comic": "A fat merchant counting smuggled goods."
+    },
+    {
+      "id": "ag_2_19_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Do we stop the smuggling, or take a cut?"
+      },
+      "ask": "Law or profit? You decide.",
+      "done": "So it shall be.",
+      "comic": "Two piles: a judge's gavel and a pile of coins.",
+      "answers": [
+        {
+          "text": "Stop it — the law is the law.",
+          "leans": "law"
+        },
+        {
+          "text": "Take a cut — the village needs coin.",
+          "leans": "profit"
+        }
+      ]
+    }
+  ]
+}

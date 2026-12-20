@@ -1,0 +1,73 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_2_09",
+  "name": "Revenge Raid",
+  "version": "1.0.0",
+  "tier": 2,
+  "theme": "war",
+  "text": "{target} raided our fields last season. We have not forgotten.",
+  "agendas": [
+    {
+      "id": "ag_2_09_a",
+      "kind": "visit_village",
+      "goal": {
+        "which": "at_war"
+      },
+      "ask": "Scout {target}. Count their guards.",
+      "done": "Twelve guards, two of them asleep.",
+      "comic": "The hero counting guards on a wall, two snoring."
+    },
+    {
+      "id": "ag_2_09_b",
+      "kind": "destroy",
+      "goal": {
+        "target": "tower",
+        "where": "enemy_village"
+      },
+      "ask": "Their towers throw stones at us. Bring one down.",
+      "done": "One tower down. They throw fewer stones.",
+      "comic": "A tower crumbling, stones falling."
+    },
+    {
+      "id": "ag_2_09_c",
+      "kind": "kill",
+      "goal": {
+        "target": "npc",
+        "count": 2
+      },
+      "ask": "Their raiders still walk our roads. Two of them must fall.",
+      "done": "Two raiders down. Our fields breathe.",
+      "comic": "Two raiders fleeing over a fence."
+    },
+    {
+      "id": "ag_2_09_d",
+      "kind": "raid",
+      "goal": {
+        "target": "village"
+      },
+      "ask": "March in our raid on {target}. This time they pay.",
+      "done": "Their GateKeeper fell. They will think twice.",
+      "comic": "Our banner on their gate."
+    },
+    {
+      "id": "ag_2_09_e",
+      "kind": "decide",
+      "goal": {
+        "question": "They offer gold for peace. Do we take it?"
+      },
+      "ask": "Gold or more war? The elders listen to you now.",
+      "done": "It is decided. History will judge us.",
+      "comic": "A chest of gold between two angry leaders.",
+      "answers": [
+        {
+          "text": "Take the gold — peace pays.",
+          "leans": "peace"
+        },
+        {
+          "text": "Refuse — they must fear us.",
+          "leans": "war"
+        }
+      ]
+    }
+  ]
+}

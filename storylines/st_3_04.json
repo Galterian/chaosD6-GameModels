@@ -1,0 +1,75 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_3_04",
+  "name": "The Prophecy",
+  "version": "1.0.0",
+  "tier": 3,
+  "theme": "fate",
+  "text": "Our oldest seer says a hero will walk into {village} and change everything. You walked in. Sorry.",
+  "agendas": [
+    {
+      "id": "ag_3_04_a",
+      "kind": "visit_place",
+      "goal": {
+        "place": "temple",
+        "where": "other_village"
+      },
+      "ask": "The prophecy says: first, the hero kneels at a foreign temple.",
+      "done": "You knelt. The candles flared. That is a sign.",
+      "comic": "Candles flaring around a kneeling hero."
+    },
+    {
+      "id": "ag_3_04_b",
+      "kind": "find",
+      "goal": {
+        "kind": "effect",
+        "id": "effect_vision"
+      },
+      "ask": "Second, the hero sees the future. Find a Vision card.",
+      "done": "You saw it? What did you see? No — do not tell me.",
+      "comic": "Swirling visions above the hero's head."
+    },
+    {
+      "id": "ag_3_04_c",
+      "kind": "kill",
+      "goal": {
+        "target": "monster",
+        "count": 1
+      },
+      "ask": "Third, the hero slays the beast of the omen.",
+      "done": "The beast is slain. The seer is dancing.",
+      "comic": "The seer dancing, the beast fallen."
+    },
+    {
+      "id": "ag_3_04_d",
+      "kind": "visit_place",
+      "goal": {
+        "place": "shrine",
+        "where": "map"
+      },
+      "ask": "Fourth, the hero stands where the ancient shrine sings.",
+      "done": "The shrine sang. I heard it too.",
+      "comic": "A shrine glowing, musical notes floating."
+    },
+    {
+      "id": "ag_3_04_e",
+      "kind": "decide",
+      "goal": {
+        "question": "The prophecy's last line: the hero must choose to save {village} or the world. What do you choose?"
+      },
+      "ask": "The last line is the hardest. Choose.",
+      "done": "The prophecy is fulfilled. Whatever comes, you chose.",
+      "comic": "The hero at a crossroads: {village} on one side, the world on the other.",
+      "answers": [
+        {
+          "text": "{village} — a home is a world.",
+          "leans": "home"
+        },
+        {
+          "text": "The world — {village} will understand.",
+          "leans": "world"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_3_13",
+  "name": "The Exodus",
+  "version": "1.0.0",
+  "tier": 3,
+  "theme": "migration",
+  "text": "The land around {village} is dying. We must find a new home.",
+  "agendas": [
+    {
+      "id": "ag_3_13_a",
+      "kind": "visit_village",
+      "goal": {
+        "which": "unknown"
+      },
+      "ask": "Find a place where a village could rise — far, unknown, safe.",
+      "done": "Green land beyond {target}. Hope.",
+      "comic": "A green valley under a rainbow."
+    },
+    {
+      "id": "ag_3_13_b",
+      "kind": "escort",
+      "goal": {
+        "who": "wanderer",
+        "to": "home"
+      },
+      "ask": "Our wanderer knows the way. Bring them home to lead us.",
+      "done": "The wanderer will lead the exodus.",
+      "comic": "The wanderer at the head of a long column."
+    },
+    {
+      "id": "ag_3_13_c",
+      "kind": "kill",
+      "goal": {
+        "target": "monster",
+        "count": 3
+      },
+      "ask": "Beasts block the road. Three.",
+      "done": "The road is clear.",
+      "comic": "Three beasts fleeing the column."
+    },
+    {
+      "id": "ag_3_13_d",
+      "kind": "diplomacy",
+      "goal": {
+        "act": "envoy",
+        "with": "found_village"
+      },
+      "ask": "Lead our diplomat to the village near the new land. We need neighbours.",
+      "done": "They will be good neighbours.",
+      "comic": "Two villages waving across a valley."
+    },
+    {
+      "id": "ag_3_13_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Do we leave everyone, or leave the old ones who cannot walk?"
+      },
+      "ask": "The hardest choice. All or the strong?",
+      "done": "So be it. The exodus begins.",
+      "comic": "An old one sitting by an empty hearth.",
+      "answers": [
+        {
+          "text": "All — nobody stays behind.",
+          "leans": "together"
+        },
+        {
+          "text": "Leave them — the journey is too hard.",
+          "leans": "hard"
+        }
+      ]
+    }
+  ]
+}

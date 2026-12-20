@@ -1,0 +1,74 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_1_19",
+  "name": "The Last Letter",
+  "version": "1.0.0",
+  "tier": 1,
+  "theme": "loss",
+  "text": "My old friend died far away. They left a letter for someone I have never met.",
+  "agendas": [
+    {
+      "id": "ag_1_19_a",
+      "kind": "visit_village",
+      "goal": {
+        "which": "unknown"
+      },
+      "ask": "The letter is addressed to a village I do not know. Find it — {target}.",
+      "done": "{target}. The letter is almost home.",
+      "comic": "An old letter with a fading address."
+    },
+    {
+      "id": "ag_1_19_b",
+      "kind": "escort",
+      "goal": {
+        "who": "diplomat",
+        "to": "other_village"
+      },
+      "ask": "Our diplomat carries letters safely. Escort them there.",
+      "done": "Delivered. The reader cried and then laughed.",
+      "comic": "A stranger reading the letter, tears and a smile."
+    },
+    {
+      "id": "ag_1_19_c",
+      "kind": "visit_place",
+      "goal": {
+        "place": "temple",
+        "where": "other_village"
+      },
+      "ask": "My friend wished to be remembered at a foreign temple. Light a candle there.",
+      "done": "The candle burns. My friend would like that.",
+      "comic": "A single candle in a strange temple."
+    },
+    {
+      "id": "ag_1_19_d",
+      "kind": "kill",
+      "goal": {
+        "target": "monster",
+        "count": 1
+      },
+      "ask": "The monster that took my friend still roams. Let it roam no more.",
+      "done": "It is done. Rest well, old friend.",
+      "comic": "A fallen monster, a faded bandana tied to its horn."
+    },
+    {
+      "id": "ag_1_19_e",
+      "kind": "decide",
+      "goal": {
+        "question": "The letter's reader asks me to come live with them. Do I go?"
+      },
+      "ask": "My friend's last wish was for us to meet. Should we stay together?",
+      "done": "Thank you. My friend would be proud of us both.",
+      "comic": "Two strangers sharing a meal, an empty chair beside them.",
+      "answers": [
+        {
+          "text": "Go — the letter was a bridge.",
+          "leans": "heart"
+        },
+        {
+          "text": "Stay — keep your friend's memory where it began.",
+          "leans": "memory"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_2_13",
+  "name": "Trap Lines",
+  "version": "1.0.0",
+  "tier": 2,
+  "theme": "traps",
+  "text": "{village}'s trap seeker found new traps around our roads. Someone wants us stuck.",
+  "agendas": [
+    {
+      "id": "ag_2_13_a",
+      "kind": "destroy",
+      "goal": {
+        "target": "trap",
+        "where": "map"
+      },
+      "ask": "Clear a trap on our road. Carefully. Very carefully.",
+      "done": "One trap gone. My heart can beat again.",
+      "comic": "The hero gently lifting a trap with two fingers."
+    },
+    {
+      "id": "ag_2_13_b",
+      "kind": "escort",
+      "goal": {
+        "who": "wanderer",
+        "to": "home"
+      },
+      "ask": "Our lost wanderer knows every trap on the roads. Bring them home — they will be our trap seeker.",
+      "done": "The wanderer is home and sniffing for traps already.",
+      "comic": "The wanderer crouched, sniffing the ground like a hound."
+    },
+    {
+      "id": "ag_2_13_c",
+      "kind": "visit_place",
+      "goal": {
+        "place": "tower",
+        "where": "other_village"
+      },
+      "ask": "A foreign wizard lays these traps. Find their tower.",
+      "done": "A wizard's tower full of trap blueprints. Busy wizard.",
+      "comic": "Blueprints of traps pinned on a tower wall."
+    },
+    {
+      "id": "ag_2_13_d",
+      "kind": "kill",
+      "goal": {
+        "target": "npc",
+        "count": 1
+      },
+      "ask": "The wizard's apprentice lays them at night. Stop the apprentice.",
+      "done": "No more night traps. The apprentice retired. Permanently.",
+      "comic": "An apprentice dropping a bag of traps."
+    },
+    {
+      "id": "ag_2_13_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Do we lay traps of our own around {village}?"
+      },
+      "ask": "Traps for traps? Your choice.",
+      "done": "Then our roads have a new kind of guard.",
+      "comic": "The trap seeker holding a trap, looking at the hero.",
+      "answers": [
+        {
+          "text": "Yes — let them taste their own trick.",
+          "leans": "fierce"
+        },
+        {
+          "text": "No — traps catch friends too.",
+          "leans": "careful"
+        }
+      ]
+    }
+  ]
+}

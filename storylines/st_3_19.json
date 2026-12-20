@@ -1,0 +1,75 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_3_19",
+  "name": "The Broken Seal",
+  "version": "1.0.0",
+  "tier": 3,
+  "theme": "magic",
+  "text": "The great seal that holds back the wild magic is cracking.",
+  "agendas": [
+    {
+      "id": "ag_3_19_a",
+      "kind": "visit_place",
+      "goal": {
+        "place": "tower",
+        "where": "other_village"
+      },
+      "ask": "A foreign wizard knows the seal. Visit their tower.",
+      "done": "They know. They are terrified.",
+      "comic": "A wizard trembling in a tower."
+    },
+    {
+      "id": "ag_3_19_b",
+      "kind": "find",
+      "goal": {
+        "kind": "effect",
+        "id": "effect_shield"
+      },
+      "ask": "A Shield card to hold the crack.",
+      "done": "The crack holds. For now.",
+      "comic": "A shield glowing over a crack in the sky."
+    },
+    {
+      "id": "ag_3_19_c",
+      "kind": "destroy",
+      "goal": {
+        "target": "trap",
+        "where": "map"
+      },
+      "ask": "Wild magic traps spring up everywhere. Clear one.",
+      "done": "One trap fewer. The magic calms.",
+      "comic": "A magic trap fizzling out."
+    },
+    {
+      "id": "ag_3_19_d",
+      "kind": "kill",
+      "goal": {
+        "target": "monster",
+        "count": 2
+      },
+      "ask": "Creatures of wild magic escape. Two.",
+      "done": "They are gone. The seal is safer.",
+      "comic": "Two magical creatures dissolving."
+    },
+    {
+      "id": "ag_3_19_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Do we fix the seal, or let the wild magic free?"
+      },
+      "ask": "Order or chaos? The seal awaits.",
+      "done": "The seal's fate is sealed.",
+      "comic": "The hero's hand over a cracked seal.",
+      "answers": [
+        {
+          "text": "Fix it — order keeps us alive.",
+          "leans": "order"
+        },
+        {
+          "text": "Free it — magic belongs to all.",
+          "leans": "chaos"
+        }
+      ]
+    }
+  ]
+}

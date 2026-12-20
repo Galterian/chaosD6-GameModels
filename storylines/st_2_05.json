@@ -1,0 +1,75 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_2_05",
+  "name": "Forge of Legends",
+  "version": "1.0.0",
+  "tier": 2,
+  "theme": "smithing",
+  "text": "Our Smith wants to forge a weapon worthy of song. The village wants pots.",
+  "agendas": [
+    {
+      "id": "ag_2_05_a",
+      "kind": "find",
+      "goal": {
+        "kind": "charge",
+        "category": "weapon"
+      },
+      "ask": "First, study a charged weapon. Bring one.",
+      "done": "Look at that edge. Our Smith wept.",
+      "comic": "The Smith holding a weapon to the light, tears in eyes."
+    },
+    {
+      "id": "ag_2_05_b",
+      "kind": "kill",
+      "goal": {
+        "target": "den_guardian",
+        "count": 1
+      },
+      "ask": "The legend needs a guardian's bone for the hilt.",
+      "done": "A hilt of bone. It hums when held.",
+      "comic": "A bone hilt glowing faintly on an anvil."
+    },
+    {
+      "id": "ag_2_05_c",
+      "kind": "visit_place",
+      "goal": {
+        "place": "shrine",
+        "where": "map"
+      },
+      "ask": "The blade must be blessed at a shrine.",
+      "done": "The shrine glowed. The blade drank the light.",
+      "comic": "A blade on a shrine, light pouring into it."
+    },
+    {
+      "id": "ag_2_05_d",
+      "kind": "find",
+      "goal": {
+        "kind": "skill",
+        "id": "skill_powerful_attack"
+      },
+      "ask": "Powerful Attack: the Smith's arm must match the blade.",
+      "done": "The anvil cracked. Success!",
+      "comic": "A cracked anvil, the Smith grinning."
+    },
+    {
+      "id": "ag_2_05_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Who should wield the legendary blade?"
+      },
+      "ask": "The blade is done. Whose hand does it go to?",
+      "done": "The blade has a master. Songs will follow.",
+      "comic": "A legendary sword on a cushion, many hands reaching.",
+      "answers": [
+        {
+          "text": "The village champion.",
+          "leans": "village"
+        },
+        {
+          "text": "The hero who helped forge it.",
+          "leans": "hero"
+        }
+      ]
+    }
+  ]
+}

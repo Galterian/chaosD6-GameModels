@@ -1,0 +1,74 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_1_03",
+  "name": "Blood Feud",
+  "version": "1.0.0",
+  "tier": 1,
+  "theme": "revenge",
+  "text": "A family of {target} killed my father over a fence. Fences can be moved. Fathers cannot.",
+  "agendas": [
+    {
+      "id": "ag_1_03_a",
+      "kind": "visit_village",
+      "goal": {
+        "which": "other_race"
+      },
+      "ask": "Find the village of the feud — {target}. Look at their faces. Tell me if they look sorry.",
+      "done": "Not sorry. Not even a little. Good. That makes it easy.",
+      "comic": "The NPC glaring at a far-off wall from a hilltop, fists clenched."
+    },
+    {
+      "id": "ag_1_03_b",
+      "kind": "visit_place",
+      "goal": {
+        "place": "keep",
+        "where": "other_village"
+      },
+      "ask": "Their elders sit in their keep. Stand before it so they know we have not forgotten.",
+      "done": "They saw you. They know. Let them sleep badly.",
+      "comic": "A single figure standing in front of a looming keep at dusk."
+    },
+    {
+      "id": "ag_1_03_c",
+      "kind": "kill",
+      "goal": {
+        "target": "npc",
+        "count": 1
+      },
+      "ask": "One of their guards boasted about my father's death at the market. Silence the boaster.",
+      "done": "The boasting has stopped. The feud has not.",
+      "comic": "A loud braggart in a helmet, mid-boast, a shadow falling over him."
+    },
+    {
+      "id": "ag_1_03_d",
+      "kind": "destroy",
+      "goal": {
+        "target": "wall",
+        "where": "other_village"
+      },
+      "ask": "They built that fence into a wall. Break a piece of it. Let them see the sky through it.",
+      "done": "A hole in their wall. My father would laugh. He laughed at walls.",
+      "comic": "A crack running through a stone wall, sunlight bursting through."
+    },
+    {
+      "id": "ag_1_03_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Their elder sent a gift and an apology. Do I end the feud?"
+      },
+      "ask": "Now I hold their apology in one hand and my father's knife in the other. Choose for me.",
+      "done": "It is decided. My father would have chosen the same — eventually.",
+      "comic": "The NPC holding a gift box in one hand and a dagger in the other.",
+      "answers": [
+        {
+          "text": "End it — the knife stays sheathed.",
+          "leans": "peace"
+        },
+        {
+          "text": "Keep it — an apology costs them nothing.",
+          "leans": "vengeance"
+        }
+      ]
+    }
+  ]
+}

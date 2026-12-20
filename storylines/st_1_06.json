@@ -1,0 +1,75 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_1_06",
+  "name": "The Curse",
+  "version": "1.0.0",
+  "tier": 1,
+  "theme": "curse",
+  "text": "Since I opened that old chest I sneeze sparks and cows faint when I walk by. It is a curse. Help.",
+  "agendas": [
+    {
+      "id": "ag_1_06_a",
+      "kind": "visit_place",
+      "goal": {
+        "place": "lore",
+        "where": "other_village"
+      },
+      "ask": "Somewhere a lore house knows this curse. Find one in another village and read what it says.",
+      "done": "The book says 'consult a wizard'. Books are useless.",
+      "comic": "A thick book opened to a page that only says 'see a wizard'."
+    },
+    {
+      "id": "ag_1_06_b",
+      "kind": "visit_place",
+      "goal": {
+        "place": "tower",
+        "where": "other_village"
+      },
+      "ask": "Then a wizard's tower! Go to one and ask how to break a sneezing curse.",
+      "done": "The wizard said: 'Ha.' Then gave a recipe.",
+      "comic": "A wizard in a tower window laughing, the NPC sneezing sparks below."
+    },
+    {
+      "id": "ag_1_06_c",
+      "kind": "kill",
+      "goal": {
+        "target": "monster",
+        "count": 1
+      },
+      "ask": "The recipe needs a monster's heart. Fresh. Do not tell me which monster, I will be sick.",
+      "done": "Fresh, warm and terrible. Thank you. I think.",
+      "comic": "The NPC holding a glowing heart at arm's length, eyes squeezed shut."
+    },
+    {
+      "id": "ag_1_06_d",
+      "kind": "find",
+      "goal": {
+        "kind": "effect",
+        "id": "effect_turn_life"
+      },
+      "ask": "And a Turn Life card to turn the curse back on itself. The recipe insists.",
+      "done": "Turn Life! The cows will finally forgive me.",
+      "comic": "A cow peeking out from behind a barn, hopeful."
+    },
+    {
+      "id": "ag_1_06_e",
+      "kind": "decide",
+      "goal": {
+        "question": "The wizard says the curse can pass to someone else. Do I pass it to my rival?"
+      },
+      "ask": "It is a tempting thought. Too tempting. Help me be good.",
+      "done": "There. The decision is made, and my nose agrees.",
+      "comic": "The NPC holding a sparkling sneeze in a jar over a sleeping rival.",
+      "answers": [
+        {
+          "text": "Destroy it — nobody deserves sparks.",
+          "leans": "kind"
+        },
+        {
+          "text": "Pass it on — the rival had it coming.",
+          "leans": "petty"
+        }
+      ]
+    }
+  ]
+}

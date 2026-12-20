@@ -1,0 +1,74 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_2_11",
+  "name": "The Wizard's Wager",
+  "version": "1.0.0",
+  "tier": 2,
+  "theme": "magic",
+  "text": "Our wizard bet another wizard that {village}'s magic is stronger. Now we must prove it.",
+  "agendas": [
+    {
+      "id": "ag_2_11_a",
+      "kind": "find",
+      "goal": {
+        "kind": "effect"
+      },
+      "ask": "Bring our wizard a spell card they have never seen.",
+      "done": "Ooh. Ahh. This one sparkles.",
+      "comic": "The wizard examining a glowing card with a loupe."
+    },
+    {
+      "id": "ag_2_11_b",
+      "kind": "visit_place",
+      "goal": {
+        "place": "tower",
+        "where": "other_village"
+      },
+      "ask": "Visit the rival wizard's tower. Insult their hat.",
+      "done": "They were furious. The hat was very pointy.",
+      "comic": "A wizard with an extremely pointy hat, steaming."
+    },
+    {
+      "id": "ag_2_11_c",
+      "kind": "destroy",
+      "goal": {
+        "target": "trap",
+        "where": "map"
+      },
+      "ask": "The rival laid magic traps on our road. Break one.",
+      "done": "Their trap fizzled. Our magic is stronger.",
+      "comic": "A magical trap fizzling into sparks."
+    },
+    {
+      "id": "ag_2_11_d",
+      "kind": "find",
+      "goal": {
+        "kind": "skill",
+        "id": "skill_counter_spell"
+      },
+      "ask": "Counter Spell — the final trick. Find the card.",
+      "done": "Their spells will bounce right off.",
+      "comic": "A spell bouncing off a shield back at its caster."
+    },
+    {
+      "id": "ag_2_11_e",
+      "kind": "decide",
+      "goal": {
+        "question": "The rival wizard offers a truce and a shared library. Accept?"
+      },
+      "ask": "Win the wager or win a friend?",
+      "done": "Magic is settled — your way.",
+      "comic": "Two wizards shaking hands over a stack of books.",
+      "answers": [
+        {
+          "text": "Accept — two towers see further.",
+          "leans": "peace"
+        },
+        {
+          "text": "Refuse — win the wager.",
+          "leans": "pride"
+        }
+      ]
+    }
+  ]
+}

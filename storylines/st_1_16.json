@@ -1,0 +1,75 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_1_16",
+  "name": "The Broken Oath",
+  "version": "1.0.0",
+  "tier": 1,
+  "theme": "oath",
+  "text": "I swore to guard a bridge. I fell asleep. The bridge was stolen. Do not ask how.",
+  "agendas": [
+    {
+      "id": "ag_1_16_a",
+      "kind": "visit_place",
+      "goal": {
+        "place": "ruin",
+        "where": "map"
+      },
+      "ask": "The bridge stones were carried to some ruin. Find the ruin.",
+      "done": "Bridge stones in a ruin. Thieves with poor taste.",
+      "comic": "Neatly stacked bridge stones in a ruin, labelled 'Bridge'."
+    },
+    {
+      "id": "ag_1_16_b",
+      "kind": "destroy",
+      "goal": {
+        "target": "siege",
+        "where": "map"
+      },
+      "ask": "The thieves built a siege engine from my bridge. Break it.",
+      "done": "The bridge is free! Well, in pieces.",
+      "comic": "A catapult made of bridge planks collapsing."
+    },
+    {
+      "id": "ag_1_16_c",
+      "kind": "kill",
+      "goal": {
+        "target": "npc",
+        "count": 2
+      },
+      "ask": "The thieves will come back for it. Put two of them out of the stealing business.",
+      "done": "They will steal no more bridges. Or anything.",
+      "comic": "Two thieves fleeing, dropping a plank."
+    },
+    {
+      "id": "ag_1_16_d",
+      "kind": "visit_place",
+      "goal": {
+        "place": "temple",
+        "where": "own_village"
+      },
+      "ask": "I must renew my oath at the temple. Stand witness for me.",
+      "done": "Sworn again. I will not sleep. Much.",
+      "comic": "The NPC with an oath scroll, yawning mid-swear."
+    },
+    {
+      "id": "ag_1_16_e",
+      "kind": "decide",
+      "goal": {
+        "question": "The elders offer to release me from the oath. Do I accept?"
+      },
+      "ask": "An oath broken once can be broken again. Or kept forever. Help me choose.",
+      "done": "Then the oath stands, and so do I.",
+      "comic": "A glowing oath scroll and a pair of scissors, side by side.",
+      "answers": [
+        {
+          "text": "Keep it — an oath is who you are.",
+          "leans": "honour"
+        },
+        {
+          "text": "Accept — guard something that matters more.",
+          "leans": "freedom"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_1_04",
+  "name": "Rite of Passage",
+  "version": "1.0.0",
+  "tier": 1,
+  "theme": "coming_of_age",
+  "text": "In {village} no one is grown until the elders say so. They will not say so to me.",
+  "agendas": [
+    {
+      "id": "ag_1_04_a",
+      "kind": "kill",
+      "goal": {
+        "target": "den_guardian",
+        "count": 1
+      },
+      "ask": "The rite says: bring a trophy from a den's guardian. I am small. You are not.",
+      "done": "A trophy! The elders will have to look at me now.",
+      "comic": "A tiny NPC dragging a huge monster tooth twice their size."
+    },
+    {
+      "id": "ag_1_04_b",
+      "kind": "visit_place",
+      "goal": {
+        "place": "temple",
+        "where": "own_village"
+      },
+      "ask": "Then I must pray at our temple at night, with someone grown beside me. You count. Probably.",
+      "done": "The temple bell rang by itself. That is a good sign. I think.",
+      "comic": "Candlelit temple, the NPC kneeling, the hero yawning behind."
+    },
+    {
+      "id": "ag_1_04_c",
+      "kind": "find",
+      "goal": {
+        "kind": "skill"
+      },
+      "ask": "A grown one knows a skill. Bring me a skill card and teach me how it feels to hold one.",
+      "done": "My first skill. My hands are shaking. That is normal, yes?",
+      "comic": "The NPC holding a skill card like a sacred relic, light shining from it."
+    },
+    {
+      "id": "ag_1_04_d",
+      "kind": "raid",
+      "goal": {
+        "target": "den"
+      },
+      "ask": "The rite ends with a raid. If you march with our raid and we both live — I am grown.",
+      "done": "We marched, we lived. I am grown! Mostly.",
+      "comic": "A line of raiders marching, the NPC at the back trying to look tall."
+    },
+    {
+      "id": "ag_1_04_e",
+      "kind": "decide",
+      "goal": {
+        "question": "The elders offer me a seat at their fire — or a place on the roads. Which do I take?"
+      },
+      "ask": "I am grown now. Grown ones ask their friends. So I ask.",
+      "done": "Then that is my road. Thank you for walking the first steps with me.",
+      "comic": "Two invitations: a warm fire with old faces, and an open road under stars.",
+      "answers": [
+        {
+          "text": "The fire — learn from the elders first.",
+          "leans": "tradition"
+        },
+        {
+          "text": "The road — see the world first.",
+          "leans": "adventure"
+        }
+      ]
+    }
+  ]
+}

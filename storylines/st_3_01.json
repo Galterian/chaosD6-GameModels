@@ -1,0 +1,75 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_3_01",
+  "name": "The Grand Alliance",
+  "version": "1.0.0",
+  "tier": 3,
+  "theme": "alliance",
+  "text": "{village} cannot stand alone against what is coming. We need friends — real ones.",
+  "agendas": [
+    {
+      "id": "ag_3_01_a",
+      "kind": "visit_village",
+      "goal": {
+        "which": "unknown"
+      },
+      "ask": "Find a village we have never met — {target}. Every alliance starts with a stranger.",
+      "done": "{target}. Strangers today, friends tomorrow, if we are wise.",
+      "comic": "A hero shaking hands with a stranger at a foreign gate."
+    },
+    {
+      "id": "ag_3_01_b",
+      "kind": "escort",
+      "goal": {
+        "who": "diplomat",
+        "to": "other_village"
+      },
+      "ask": "Lead our diplomat to {target}. Let them speak for us.",
+      "done": "Our envoy sits at their table. They listen.",
+      "comic": "Our diplomat seated at a long foreign table, everyone listening."
+    },
+    {
+      "id": "ag_3_01_c",
+      "kind": "kill",
+      "goal": {
+        "target": "monster",
+        "count": 2
+      },
+      "ask": "Show {target} we are worth allying with. Kill two beasts that trouble them.",
+      "done": "They saw it. They nodded. That is respect.",
+      "comic": "Foreign villagers nodding at two fallen beasts."
+    },
+    {
+      "id": "ag_3_01_d",
+      "kind": "diplomacy",
+      "goal": {
+        "act": "ally",
+        "with": "found_village",
+        "min": 70
+      },
+      "ask": "Raise our relation with {target} above seventy. Then they are allies.",
+      "done": "Allies! Two banners, one heart.",
+      "comic": "Two banners intertwined over a gate."
+    },
+    {
+      "id": "ag_3_01_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Our new ally asks us to share our secrets of war. Do we?"
+      },
+      "ask": "An ally wants our war secrets. Trust or caution?",
+      "done": "So be it. An alliance is built on such choices.",
+      "comic": "Two leaders looking at a battle map together.",
+      "answers": [
+        {
+          "text": "Share — allies stand together.",
+          "leans": "trust"
+        },
+        {
+          "text": "Keep them — alliances can break.",
+          "leans": "caution"
+        }
+      ]
+    }
+  ]
+}

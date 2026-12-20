@@ -1,0 +1,74 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_3_06",
+  "name": "Unite the Kin",
+  "version": "1.0.0",
+  "tier": 3,
+  "theme": "kinship",
+  "text": "Our race is scattered across many villages. Divided, we are weak.",
+  "agendas": [
+    {
+      "id": "ag_3_06_a",
+      "kind": "visit_village",
+      "goal": {
+        "which": "same_race"
+      },
+      "ask": "Find another village of our own race — {target}.",
+      "done": "Kin! They speak our tongue, badly.",
+      "comic": "Two villagers of the same race hugging."
+    },
+    {
+      "id": "ag_3_06_b",
+      "kind": "escort",
+      "goal": {
+        "who": "diplomat",
+        "to": "other_village"
+      },
+      "ask": "Lead our diplomat to {target}.",
+      "done": "The envoy is welcomed like family.",
+      "comic": "Our diplomat welcomed with a feast."
+    },
+    {
+      "id": "ag_3_06_c",
+      "kind": "diplomacy",
+      "goal": {
+        "act": "ally",
+        "with": "found_village",
+        "min": 70
+      },
+      "ask": "Raise our kin's relation with us above seventy.",
+      "done": "Our kin are allies. The race stands united.",
+      "comic": "Many banners of one race flying together."
+    },
+    {
+      "id": "ag_3_06_d",
+      "kind": "raid",
+      "goal": {
+        "target": "den"
+      },
+      "ask": "A raid together seals kinship. March with us.",
+      "done": "We marched as one. Blood and sweat, shared.",
+      "comic": "Raiders of one race marching side by side."
+    },
+    {
+      "id": "ag_3_06_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Who leads the united kin?"
+      },
+      "ask": "The kin need one voice. Whose?",
+      "done": "So it is. The kin have a leader.",
+      "comic": "Leaders of many villages, one stepping forward.",
+      "answers": [
+        {
+          "text": "The eldest village.",
+          "leans": "tradition"
+        },
+        {
+          "text": "The bravest village.",
+          "leans": "valour"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_1_11",
+  "name": "The Nightmares",
+  "version": "1.0.0",
+  "tier": 1,
+  "theme": "dreams",
+  "text": "Every night I dream of the same tower burning. Then I wake up and the smell stays.",
+  "agendas": [
+    {
+      "id": "ag_1_11_a",
+      "kind": "visit_place",
+      "goal": {
+        "place": "tower",
+        "where": "map"
+      },
+      "ask": "Find a tower — any tower — and stand at its foot. Tell me if it smells of smoke.",
+      "done": "It does! Faintly. I am not mad. Or we both are.",
+      "comic": "A tall dark tower with a thin ribbon of smoke in a dream sky."
+    },
+    {
+      "id": "ag_1_11_b",
+      "kind": "visit_place",
+      "goal": {
+        "place": "temple",
+        "where": "other_village"
+      },
+      "ask": "A priest of another village reads dreams. Visit their temple for me.",
+      "done": "The priest says the dream is a memory. Not mine. Whose?",
+      "comic": "A priest staring into a bowl of water, the tower reflected."
+    },
+    {
+      "id": "ag_1_11_c",
+      "kind": "find",
+      "goal": {
+        "kind": "effect",
+        "id": "effect_vision"
+      },
+      "ask": "A Vision card will show me the dream awake. Find me one.",
+      "done": "I saw it. A face in the flames. It was smiling.",
+      "comic": "The NPC with wide eyes, a burning tower reflected in them."
+    },
+    {
+      "id": "ag_1_11_d",
+      "kind": "kill",
+      "goal": {
+        "target": "monster",
+        "count": 1
+      },
+      "ask": "The face belongs to a beast near the tower. Kill it and my nights will be quiet.",
+      "done": "Silence. I slept like a stone.",
+      "comic": "The NPC snoring, a peaceful smile on their face."
+    },
+    {
+      "id": "ag_1_11_e",
+      "kind": "decide",
+      "goal": {
+        "question": "The Vision says I could learn to dream true for the village. Do I keep the gift?"
+      },
+      "ask": "Keep the dreams or let them go? You saw them too, in a way.",
+      "done": "Then the dreams and I have an understanding now.",
+      "comic": "A crystal holding a tiny burning tower, in the NPC's palm.",
+      "answers": [
+        {
+          "text": "Keep it — the village needs a dreamer.",
+          "leans": "duty"
+        },
+        {
+          "text": "Let it go — sleep is a gift too.",
+          "leans": "peace"
+        }
+      ]
+    }
+  ]
+}

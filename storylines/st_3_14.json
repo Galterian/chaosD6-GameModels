@@ -1,0 +1,74 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_3_14",
+  "name": "The Hidden Heir",
+  "version": "1.0.0",
+  "tier": 3,
+  "theme": "royalty",
+  "text": "The true heir of our race's throne hides somewhere, unknowing.",
+  "agendas": [
+    {
+      "id": "ag_3_14_a",
+      "kind": "visit_place",
+      "goal": {
+        "place": "lore",
+        "where": "other_village"
+      },
+      "ask": "The royal records hide in a foreign lore house. Find the heir's name.",
+      "done": "A name! And a birthmark shaped like a goose.",
+      "comic": "A record with a goose-shaped birthmark drawn."
+    },
+    {
+      "id": "ag_3_14_b",
+      "kind": "visit_village",
+      "goal": {
+        "which": "same_race"
+      },
+      "ask": "The heir lives in {target}. Find them.",
+      "done": "Found! Peeling potatoes. Royalty.",
+      "comic": "A humble villager peeling potatoes, a goose birthmark."
+    },
+    {
+      "id": "ag_3_14_c",
+      "kind": "kill",
+      "goal": {
+        "target": "npc",
+        "count": 2
+      },
+      "ask": "Assassins hunt the heir. Two.",
+      "done": "The heir is safe.",
+      "comic": "Two assassins down, the heir cowering."
+    },
+    {
+      "id": "ag_3_14_d",
+      "kind": "escort",
+      "goal": {
+        "who": "diplomat",
+        "to": "other_village"
+      },
+      "ask": "Lead our diplomat to tell the heir the truth.",
+      "done": "The heir fainted. Then accepted.",
+      "comic": "The heir fainting into the diplomat's arms."
+    },
+    {
+      "id": "ag_3_14_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Should the heir rule, or stay a potato peeler?"
+      },
+      "ask": "Crown or peace? You decide.",
+      "done": "The heir's fate is sealed.",
+      "comic": "A crown and a potato peeler side by side.",
+      "answers": [
+        {
+          "text": "Rule — the race needs a crown.",
+          "leans": "crown"
+        },
+        {
+          "text": "Peel — a quiet life is a gift.",
+          "leans": "peace"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_2_04",
+  "name": "Famine",
+  "version": "1.0.0",
+  "tier": 2,
+  "theme": "hunger",
+  "text": "Our fields failed. {village} eats soup made of soup.",
+  "agendas": [
+    {
+      "id": "ag_2_04_a",
+      "kind": "kill",
+      "goal": {
+        "target": "monster",
+        "count": 3
+      },
+      "ask": "Hunt three beasts. Their meat feeds us for a week.",
+      "done": "Meat! The cooks are dancing.",
+      "comic": "The cook dancing with a giant ham."
+    },
+    {
+      "id": "ag_2_04_b",
+      "kind": "visit_village",
+      "goal": {
+        "which": "other_race"
+      },
+      "ask": "Find a village with full stores — {target}. Maybe they share.",
+      "done": "They share — for a price. Everyone has a price.",
+      "comic": "Full granaries behind a foreign wall."
+    },
+    {
+      "id": "ag_2_04_c",
+      "kind": "escort",
+      "goal": {
+        "who": "trader",
+        "to": "other_village"
+      },
+      "ask": "Walk our trader to {target} to buy grain.",
+      "done": "Grain! Bread is back.",
+      "comic": "Fresh bread steaming on a table."
+    },
+    {
+      "id": "ag_2_04_d",
+      "kind": "destroy",
+      "goal": {
+        "target": "den",
+        "where": "map"
+      },
+      "ask": "Beasts from a den eat our seeds every night. Break the den.",
+      "done": "The seeds sleep safe. Next harvest will be fat.",
+      "comic": "A field sprouting green, a broken den in the distance."
+    },
+    {
+      "id": "ag_2_04_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Do we feed the travellers at our gate, even though we have little?"
+      },
+      "ask": "Hungry travellers beg at our gate. What do we do?",
+      "done": "So it is. A village is judged by its gate.",
+      "comic": "Thin travellers at the gate, a basket of bread in the NPC's arms.",
+      "answers": [
+        {
+          "text": "Feed them — kindness returns.",
+          "leans": "kind"
+        },
+        {
+          "text": "Turn them away — our own come first.",
+          "leans": "hard"
+        }
+      ]
+    }
+  ]
+}

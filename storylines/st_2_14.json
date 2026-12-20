@@ -1,0 +1,75 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_2_14",
+  "name": "The Builders' Pride",
+  "version": "1.0.0",
+  "tier": 2,
+  "theme": "building",
+  "text": "Our builder wants {village} to have the tallest tower in the land.",
+  "agendas": [
+    {
+      "id": "ag_2_14_a",
+      "kind": "visit_place",
+      "goal": {
+        "place": "tower",
+        "where": "other_village"
+      },
+      "ask": "Measure the tallest tower you can find abroad.",
+      "done": "Tall. But ours will be taller.",
+      "comic": "The builder squinting up at a huge tower."
+    },
+    {
+      "id": "ag_2_14_b",
+      "kind": "find",
+      "goal": {
+        "kind": "charge",
+        "category": "equipment"
+      },
+      "ask": "Builders need good tools. Bring a charged piece of equipment.",
+      "done": "Good tools, good tower.",
+      "comic": "The builder admiring a gleaming tool."
+    },
+    {
+      "id": "ag_2_14_c",
+      "kind": "destroy",
+      "goal": {
+        "target": "tower",
+        "where": "enemy_village"
+      },
+      "ask": "A rival's tower is taller than ours. Make it shorter.",
+      "done": "Their tower lost its top. Now ours wins.",
+      "comic": "A tower missing its top, a builder smirking."
+    },
+    {
+      "id": "ag_2_14_d",
+      "kind": "escort",
+      "goal": {
+        "who": "mercenary",
+        "to": "home"
+      },
+      "ask": "Our builder needs muscle. Bring our mercenary home to carry stones.",
+      "done": "Stones carried. Mercenary grumbled. Tower grows.",
+      "comic": "A mercenary carrying a huge stone, sweating."
+    },
+    {
+      "id": "ag_2_14_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Name the tower: after the village, or after the hero who helped?"
+      },
+      "ask": "The tower needs a name. Choose.",
+      "done": "The name is carved. It will stand for ages.",
+      "comic": "Builders carving a name into a tower's cornerstone.",
+      "answers": [
+        {
+          "text": "After the village.",
+          "leans": "village"
+        },
+        {
+          "text": "After the hero.",
+          "leans": "hero"
+        }
+      ]
+    }
+  ]
+}

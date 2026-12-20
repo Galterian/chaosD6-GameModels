@@ -1,0 +1,73 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_3_03",
+  "name": "The Peacemaker",
+  "version": "1.0.0",
+  "tier": 3,
+  "theme": "peace",
+  "text": "Two villages near {village} are at war, and we are caught between them.",
+  "agendas": [
+    {
+      "id": "ag_3_03_a",
+      "kind": "visit_village",
+      "goal": {
+        "which": "at_war"
+      },
+      "ask": "Visit {target}, one side of the war. Hear their grievance.",
+      "done": "They want their stolen well back. Silly, but serious.",
+      "comic": "A leader angrily pointing at a well."
+    },
+    {
+      "id": "ag_3_03_b",
+      "kind": "visit_village",
+      "goal": {
+        "which": "other_race"
+      },
+      "ask": "Now visit the other side. Hear theirs.",
+      "done": "They say the well was always theirs. Of course they do.",
+      "comic": "Another leader pointing at the same well."
+    },
+    {
+      "id": "ag_3_03_c",
+      "kind": "kill",
+      "goal": {
+        "target": "npc",
+        "count": 1
+      },
+      "ask": "A warmonger profits from the war. Remove them.",
+      "done": "The warmonger is gone. Tempers cool.",
+      "comic": "A warmonger falling, coins spilling."
+    },
+    {
+      "id": "ag_3_03_d",
+      "kind": "diplomacy",
+      "goal": {
+        "act": "peace",
+        "with": "at_war"
+      },
+      "ask": "Bring the two villages to peace.",
+      "done": "Peace! They share the well now.",
+      "comic": "Two villages drinking from the same well."
+    },
+    {
+      "id": "ag_3_03_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Both villages offer us a gift for the peace. Which do we take?"
+      },
+      "ask": "Gifts from both sides. Choose wisely.",
+      "done": "A fine choice.",
+      "comic": "Two gifts on a table: a sword and a sack of grain.",
+      "answers": [
+        {
+          "text": "The grain — peace feeds.",
+          "leans": "peace"
+        },
+        {
+          "text": "The sword — peace needs guarding.",
+          "leans": "guard"
+        }
+      ]
+    }
+  ]
+}

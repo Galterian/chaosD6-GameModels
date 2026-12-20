@@ -1,0 +1,73 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_1_02",
+  "name": "The Old Debt",
+  "version": "1.0.0",
+  "tier": 1,
+  "theme": "debt",
+  "text": "I owe a debt to someone in {target}, and the interest is my knees.",
+  "agendas": [
+    {
+      "id": "ag_1_02_a",
+      "kind": "find",
+      "goal": {
+        "kind": "charge",
+        "category": "equipment"
+      },
+      "ask": "My creditor takes goods, not excuses. Bring me any piece of equipment a Smith has charged.",
+      "done": "Polished, sturdy, almost worth the debt. Almost.",
+      "comic": "The NPC hides behind a shield, peeking at an unseen creditor."
+    },
+    {
+      "id": "ag_1_02_b",
+      "kind": "visit_village",
+      "goal": {
+        "which": "other_race"
+      },
+      "ask": "Carry word to {target}: I am paying. Slowly. They must not send their collectors.",
+      "done": "They laughed, but they agreed. Slowly is a word they know.",
+      "comic": "A messenger bowing low in front of a gate with a giant ledger above it."
+    },
+    {
+      "id": "ag_1_02_c",
+      "kind": "kill",
+      "goal": {
+        "target": "monster",
+        "count": 2
+      },
+      "ask": "Monster hides fetch a price. Two of them and my debt shrinks by half.",
+      "done": "Two hides. I can almost hear my creditor sigh.",
+      "comic": "Two monster pelts stacked on scales; a coin purse barely lifting the other side."
+    },
+    {
+      "id": "ag_1_02_d",
+      "kind": "find",
+      "goal": {
+        "kind": "effect"
+      },
+      "ask": "A spell card — any spell — sells well in {target}. Find one for me and I will owe you instead. Better you than them.",
+      "done": "A card that hums. My creditor will love it. I hate that.",
+      "comic": "The NPC lovingly wraps a glowing card in cloth, eyes wet."
+    },
+    {
+      "id": "ag_1_02_e",
+      "kind": "decide",
+      "goal": {
+        "question": "My creditor offers to forgive everything if I spy on {village} for them. Do I?"
+      },
+      "ask": "I need a second head on this. Mine is full of numbers.",
+      "done": "Your answer weighs more than coin. I will live with it.",
+      "comic": "A shadowy figure offering a scroll with the {village} seal on it.",
+      "answers": [
+        {
+          "text": "Never — pay in coin, not in your people.",
+          "leans": "loyal"
+        },
+        {
+          "text": "Take the deal — then tell your elders everything.",
+          "leans": "cunning"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_3_15",
+  "name": "The Dark Pact",
+  "version": "1.0.0",
+  "tier": 3,
+  "theme": "temptation",
+  "text": "A voice whispers to {village}'s elders: power, for a price.",
+  "agendas": [
+    {
+      "id": "ag_3_15_a",
+      "kind": "visit_place",
+      "goal": {
+        "place": "shrine",
+        "where": "map"
+      },
+      "ask": "The voice comes from a dark shrine. Find it.",
+      "done": "The shrine whispered your name. Creepy.",
+      "comic": "A dark shrine, whispering mist."
+    },
+    {
+      "id": "ag_3_15_b",
+      "kind": "find",
+      "goal": {
+        "kind": "effect"
+      },
+      "ask": "The voice wants a spell card as a token of interest.",
+      "done": "The shrine hummed. It liked the gift.",
+      "comic": "A spell card dissolving into the shrine."
+    },
+    {
+      "id": "ag_3_15_c",
+      "kind": "kill",
+      "goal": {
+        "target": "monster",
+        "count": 1
+      },
+      "ask": "The voice wants a sacrifice. A beast. Only a beast, it promises.",
+      "done": "The voice is pleased. That is the problem.",
+      "comic": "A beast falling, dark mist rising."
+    },
+    {
+      "id": "ag_3_15_d",
+      "kind": "visit_place",
+      "goal": {
+        "place": "temple",
+        "where": "own_village"
+      },
+      "ask": "Ask our temple what the voice really is.",
+      "done": "The priest went pale. A demon. Of course.",
+      "comic": "The priest pale, clutching a holy symbol."
+    },
+    {
+      "id": "ag_3_15_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Do we take the dark power?"
+      },
+      "ask": "Power to save {village} — from a demon. Yes or no?",
+      "done": "It is chosen. May the gods forgive us — or thank you.",
+      "comic": "A shadowy hand offering a glowing orb.",
+      "answers": [
+        {
+          "text": "Refuse — some prices are too high.",
+          "leans": "pure"
+        },
+        {
+          "text": "Accept — and trick the demon later.",
+          "leans": "bold"
+        }
+      ]
+    }
+  ]
+}

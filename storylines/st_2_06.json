@@ -1,0 +1,75 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_2_06",
+  "name": "The Lost Lore",
+  "version": "1.0.0",
+  "tier": 2,
+  "theme": "knowledge",
+  "text": "{village}'s oldest book burned. Our history is now three pages and a doodle.",
+  "agendas": [
+    {
+      "id": "ag_2_06_a",
+      "kind": "visit_place",
+      "goal": {
+        "place": "lore",
+        "where": "other_village"
+      },
+      "ask": "Other lore houses copied our book once. Find the copy.",
+      "done": "A copy! With extra doodles. Better doodles.",
+      "comic": "A thick book, its margins full of doodles."
+    },
+    {
+      "id": "ag_2_06_b",
+      "kind": "visit_place",
+      "goal": {
+        "place": "ruin",
+        "where": "map"
+      },
+      "ask": "Our first village stood in a ruin. Visit it and read the stones.",
+      "done": "The stones remember. I wrote it all down.",
+      "comic": "The hero reading carvings on ruined stones."
+    },
+    {
+      "id": "ag_2_06_c",
+      "kind": "find",
+      "goal": {
+        "kind": "effect",
+        "id": "effect_vision"
+      },
+      "ask": "A Vision card can show the past. Find one.",
+      "done": "I saw our founders. They were shorter than I thought.",
+      "comic": "Ghostly founders, all very short."
+    },
+    {
+      "id": "ag_2_06_d",
+      "kind": "escort",
+      "goal": {
+        "who": "wanderer",
+        "to": "home"
+      },
+      "ask": "Our wanderer sings the old songs. Bring them home to sing for the scribes.",
+      "done": "The songs are written. History lives.",
+      "comic": "The wanderer singing, scribes writing furiously."
+    },
+    {
+      "id": "ag_2_06_e",
+      "kind": "decide",
+      "goal": {
+        "question": "The lore has an ugly truth about our founders. Do we write it?"
+      },
+      "ask": "Truth or pride? The scribes await.",
+      "done": "It is written as you said.",
+      "comic": "A scribe's quill hovering over a dark passage.",
+      "answers": [
+        {
+          "text": "Write it — truth teaches.",
+          "leans": "truth"
+        },
+        {
+          "text": "Leave it out — pride holds us together.",
+          "leans": "pride"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_3_17",
+  "name": "The Lost Kingdom",
+  "version": "1.0.0",
+  "tier": 3,
+  "theme": "history",
+  "text": "Before {village}, there was a kingdom. Its ruins call to us.",
+  "agendas": [
+    {
+      "id": "ag_3_17_a",
+      "kind": "visit_place",
+      "goal": {
+        "place": "ruin",
+        "where": "map"
+      },
+      "ask": "Find the ruins of the lost kingdom.",
+      "done": "Columns and crowns, buried in dust.",
+      "comic": "A broken crown half-buried in a ruin."
+    },
+    {
+      "id": "ag_3_17_b",
+      "kind": "visit_place",
+      "goal": {
+        "place": "keep",
+        "where": "other_village"
+      },
+      "ask": "A foreign keep was built from the kingdom's stones. See it.",
+      "done": "Our stones in their walls. Cheeky.",
+      "comic": "A keep with oddly coloured stones."
+    },
+    {
+      "id": "ag_3_17_c",
+      "kind": "find",
+      "goal": {
+        "kind": "creature"
+      },
+      "ask": "The kingdom's beasts still roam. Bring a creature card of one.",
+      "done": "The beast of the old banner. Alive!",
+      "comic": "An old banner with the same beast."
+    },
+    {
+      "id": "ag_3_17_d",
+      "kind": "kill",
+      "goal": {
+        "target": "den_guardian",
+        "count": 2
+      },
+      "ask": "The kingdom's treasure is guarded. Two guardians.",
+      "done": "The treasure is ours. Some of it.",
+      "comic": "A small treasure pile, the hero grinning."
+    },
+    {
+      "id": "ag_3_17_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Do we restore the kingdom's name, or let it lie?"
+      },
+      "ask": "A kingdom reborn, or a memory kept?",
+      "done": "The kingdom's name rests as you choose.",
+      "comic": "A stone tablet with an ancient name.",
+      "answers": [
+        {
+          "text": "Restore it — {village} is its heir.",
+          "leans": "glory"
+        },
+        {
+          "text": "Let it lie — its time is over.",
+          "leans": "humble"
+        }
+      ]
+    }
+  ]
+}

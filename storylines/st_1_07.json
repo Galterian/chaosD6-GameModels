@@ -1,0 +1,74 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_1_07",
+  "name": "The Stolen Heirloom",
+  "version": "1.0.0",
+  "tier": 1,
+  "theme": "theft",
+  "text": "My grandmother's ring was stolen from {village}. I know who has it — someone in {target}.",
+  "agendas": [
+    {
+      "id": "ag_1_07_a",
+      "kind": "visit_village",
+      "goal": {
+        "which": "other_race"
+      },
+      "ask": "Go to {target} and look for a ring on the wrong finger. Do not start a war. Yet.",
+      "done": "You saw it. My grandmother's ring, on THAT hand. Unbelievable.",
+      "comic": "A gaudy hand wearing a familiar ring, framed by a magnifying glass."
+    },
+    {
+      "id": "ag_1_07_b",
+      "kind": "find",
+      "goal": {
+        "kind": "charge",
+        "id": "chg_steal"
+      },
+      "ask": "We take it back the way it was taken. Get a Steal charge from a Smith.",
+      "done": "Light fingers, sharp eyes. Now we are equal to the thief.",
+      "comic": "A Smith handing over a pair of silent gloves with a wink."
+    },
+    {
+      "id": "ag_1_07_c",
+      "kind": "destroy",
+      "goal": {
+        "target": "trap",
+        "where": "map"
+      },
+      "ask": "The thief guards the road with traps. Clear one so we can walk in and out quietly.",
+      "done": "The trap is gone. The road is ours tonight.",
+      "comic": "A sprung trap with a single feather drifting down."
+    },
+    {
+      "id": "ag_1_07_d",
+      "kind": "kill",
+      "goal": {
+        "target": "npc",
+        "count": 1
+      },
+      "ask": "The thief's bodyguard will not let us near. Put the bodyguard down.",
+      "done": "The bodyguard sleeps forever. The ring is within reach.",
+      "comic": "A hulking bodyguard falling like a tree, the ring glinting behind."
+    },
+    {
+      "id": "ag_1_07_e",
+      "kind": "decide",
+      "goal": {
+        "question": "The thief is a child who sold the ring for bread. Do we punish them?"
+      },
+      "ask": "I have the ring back. Now what do I do with the little thief?",
+      "done": "My grandmother would have done the same. She was strict, but fair.",
+      "comic": "A hungry child holding a crust of bread, the ring between them.",
+      "answers": [
+        {
+          "text": "Forgive — and give them bread.",
+          "leans": "mercy"
+        },
+        {
+          "text": "Punish — a thief is a thief.",
+          "leans": "justice"
+        }
+      ]
+    }
+  ]
+}

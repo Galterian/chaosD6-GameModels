@@ -1,0 +1,74 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_2_17",
+  "name": "The Haunted Ruin",
+  "version": "1.0.0",
+  "tier": 2,
+  "theme": "ghosts",
+  "text": "The ruin near {village} moans at night. The children dare each other to go. Nobody comes back brave.",
+  "agendas": [
+    {
+      "id": "ag_2_17_a",
+      "kind": "visit_place",
+      "goal": {
+        "place": "ruin",
+        "where": "map"
+      },
+      "ask": "Go into the ruin. Listen to the moaning.",
+      "done": "It is a ghost. A sad one. It wants something.",
+      "comic": "A ghost sitting on a broken column, sighing."
+    },
+    {
+      "id": "ag_2_17_b",
+      "kind": "visit_place",
+      "goal": {
+        "place": "temple",
+        "where": "own_village"
+      },
+      "ask": "Ask our temple how to calm a ghost.",
+      "done": "The priest says: give it what it lost.",
+      "comic": "The priest holding a candle, solemn."
+    },
+    {
+      "id": "ag_2_17_c",
+      "kind": "find",
+      "goal": {
+        "kind": "creature"
+      },
+      "ask": "The ghost lost its pet beast. Find a creature card for it.",
+      "done": "The ghost smiled. Ghosts can smile!",
+      "comic": "A ghost hugging a ghostly beast."
+    },
+    {
+      "id": "ag_2_17_d",
+      "kind": "kill",
+      "goal": {
+        "target": "monster",
+        "count": 1
+      },
+      "ask": "The beast that killed the ghost still lives. Avenge it.",
+      "done": "The ghost bowed and faded. The ruin is quiet.",
+      "comic": "A fading ghost bowing."
+    },
+    {
+      "id": "ag_2_17_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Do we rebuild the ruin, or leave it to rest?"
+      },
+      "ask": "The ruin is quiet now. What should we do with it?",
+      "done": "As you say. The ghost would agree.",
+      "comic": "Builders at the ruin's edge, waiting.",
+      "answers": [
+        {
+          "text": "Rebuild — new life on old stones.",
+          "leans": "build"
+        },
+        {
+          "text": "Leave it — let the dead rest.",
+          "leans": "respect"
+        }
+      ]
+    }
+  ]
+}

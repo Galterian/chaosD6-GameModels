@@ -1,0 +1,74 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_1_09",
+  "name": "The Disgraced Name",
+  "version": "1.0.0",
+  "tier": 1,
+  "theme": "honour",
+  "text": "My family name was shamed in {village} for a crime my uncle did not commit.",
+  "agendas": [
+    {
+      "id": "ag_1_09_a",
+      "kind": "visit_place",
+      "goal": {
+        "place": "lore",
+        "where": "own_village"
+      },
+      "ask": "Read the old judgement in our lore house. Find the mistake. There must be one.",
+      "done": "The witness was blind. Blind! And they called it proof.",
+      "comic": "A judgement scroll, the word 'witnessed' crossed out."
+    },
+    {
+      "id": "ag_1_09_b",
+      "kind": "visit_village",
+      "goal": {
+        "which": "other_race"
+      },
+      "ask": "The real culprit fled to {target}. Find that village.",
+      "done": "{target}. The rat hides behind someone else's walls.",
+      "comic": "A shadowy figure slinking through a foreign gate."
+    },
+    {
+      "id": "ag_1_09_c",
+      "kind": "kill",
+      "goal": {
+        "target": "npc",
+        "count": 1
+      },
+      "ask": "The culprit's hired blade still lurks near our roads. Remove it.",
+      "done": "The blade is broken. The culprit has no shield now.",
+      "comic": "A broken sword stuck in the dirt."
+    },
+    {
+      "id": "ag_1_09_d",
+      "kind": "diplomacy",
+      "goal": {
+        "act": "envoy",
+        "with": "found_village"
+      },
+      "ask": "Bring our diplomat to {target}. They must hand the culprit's name over in writing.",
+      "done": "A written confession! My uncle's name is clean.",
+      "comic": "An official scroll with a wax seal, the NPC kissing it."
+    },
+    {
+      "id": "ag_1_09_e",
+      "kind": "decide",
+      "goal": {
+        "question": "The elders ask how the culprit should be judged. What do I tell them?"
+      },
+      "ask": "You know this story better than anyone now. What is fair?",
+      "done": "Fair it is. The village will remember who spoke for us.",
+      "comic": "The elder council, all eyes on the hero.",
+      "answers": [
+        {
+          "text": "Exile — let them carry the shame they gave.",
+          "leans": "justice"
+        },
+        {
+          "text": "Work — let them rebuild what they broke.",
+          "leans": "mercy"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_3_20",
+  "name": "The Legacy",
+  "version": "1.0.0",
+  "tier": 3,
+  "theme": "legacy",
+  "text": "When I am gone, what will {village} remember of me?",
+  "agendas": [
+    {
+      "id": "ag_3_20_a",
+      "kind": "raid",
+      "goal": {
+        "target": "den"
+      },
+      "ask": "Let me march in one great raid with you.",
+      "done": "A raid for the songs.",
+      "comic": "The NPC marching proudly in a raid."
+    },
+    {
+      "id": "ag_3_20_b",
+      "kind": "diplomacy",
+      "goal": {
+        "act": "ally",
+        "with": "found_village",
+        "min": 70
+      },
+      "ask": "Help me make one great friendship for {village} — an ally above seventy.",
+      "done": "An ally! My name on a treaty.",
+      "comic": "The NPC signing a treaty."
+    },
+    {
+      "id": "ag_3_20_c",
+      "kind": "find",
+      "goal": {
+        "kind": "charge",
+        "category": "perk"
+      },
+      "ask": "A perk from a Smith for the young ones to learn.",
+      "done": "The young ones will learn from it.",
+      "comic": "The NPC teaching children a move."
+    },
+    {
+      "id": "ag_3_20_d",
+      "kind": "visit_place",
+      "goal": {
+        "place": "temple",
+        "where": "own_village"
+      },
+      "ask": "Stand with me at our temple when I give my last blessing.",
+      "done": "My blessing is given.",
+      "comic": "The NPC blessing the village, the hero beside."
+    },
+    {
+      "id": "ag_3_20_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Who carries my name after me?"
+      },
+      "ask": "My name must go on. Who carries it?",
+      "done": "Then my legacy is safe.",
+      "comic": "The NPC handing a token to a child.",
+      "answers": [
+        {
+          "text": "A child of {village}.",
+          "leans": "village"
+        },
+        {
+          "text": "The hero.",
+          "leans": "hero"
+        }
+      ]
+    }
+  ]
+}

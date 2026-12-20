@@ -1,0 +1,74 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_1_12",
+  "name": "The Gambler's Ruin",
+  "version": "1.0.0",
+  "tier": 1,
+  "theme": "gambling",
+  "text": "I bet my house on a beetle race. The beetle lost. The beetle is now my house.",
+  "agendas": [
+    {
+      "id": "ag_1_12_a",
+      "kind": "find",
+      "goal": {
+        "kind": "creature"
+      },
+      "ask": "The winner wants a creature card in trade. Find any creature card and I get my house back.",
+      "done": "A creature for a house. Fair trade. The beetle is relieved.",
+      "comic": "A tiny beetle holding a 'For Sale' sign."
+    },
+    {
+      "id": "ag_1_12_b",
+      "kind": "visit_place",
+      "goal": {
+        "place": "shop",
+        "where": "other_village"
+      },
+      "ask": "The bookmaker lives over a shop in another village. Go there and buy back my marker.",
+      "done": "The marker is torn. I am free. And poor.",
+      "comic": "A torn betting slip floating in the wind."
+    },
+    {
+      "id": "ag_1_12_c",
+      "kind": "kill",
+      "goal": {
+        "target": "monster",
+        "count": 1
+      },
+      "ask": "Monsters guard old treasure. Kill one and its hoard pays my next — I mean, my last — bet.",
+      "done": "Treasure! For safekeeping. Not betting. Probably.",
+      "comic": "A small pile of coins, the NPC's hand twitching towards dice."
+    },
+    {
+      "id": "ag_1_12_d",
+      "kind": "escort",
+      "goal": {
+        "who": "trader",
+        "to": "other_village"
+      },
+      "ask": "Walk with our trader so I can sell my lucky dice abroad. They are clearly unlucky.",
+      "done": "The dice are gone. I feel lighter. And slightly sad.",
+      "comic": "A pair of dice in a trader's palm, the NPC waving goodbye."
+    },
+    {
+      "id": "ag_1_12_e",
+      "kind": "decide",
+      "goal": {
+        "question": "One last bet: double everything or nothing. Do I take it?"
+      },
+      "ask": "Just one. A tiny one. What do you say?",
+      "done": "Your advice was wiser than my beetle. Thank you.",
+      "comic": "The NPC holding dice above a table, sweat dripping.",
+      "answers": [
+        {
+          "text": "Walk away — keep the house.",
+          "leans": "wise"
+        },
+        {
+          "text": "Take it — fortune favours the bold.",
+          "leans": "reckless"
+        }
+      ]
+    }
+  ]
+}

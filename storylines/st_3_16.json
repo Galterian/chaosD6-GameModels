@@ -1,0 +1,73 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_3_16",
+  "name": "Guardians of the Realm",
+  "version": "1.0.0",
+  "tier": 3,
+  "theme": "guardianship",
+  "text": "{village} swore an old oath to guard the land from monsters. It is time to honour it.",
+  "agendas": [
+    {
+      "id": "ag_3_16_a",
+      "kind": "destroy",
+      "goal": {
+        "target": "den",
+        "where": "map"
+      },
+      "ask": "Break a den that threatens the land.",
+      "done": "One den fewer. The land breathes.",
+      "comic": "A broken den, sunlight returning."
+    },
+    {
+      "id": "ag_3_16_b",
+      "kind": "kill",
+      "goal": {
+        "target": "monster",
+        "count": 3
+      },
+      "ask": "Three roaming beasts.",
+      "done": "Three fewer beasts. The oath is kept.",
+      "comic": "Three beasts' trophies on a guard post."
+    },
+    {
+      "id": "ag_3_16_c",
+      "kind": "visit_village",
+      "goal": {
+        "which": "other_race"
+      },
+      "ask": "Warn {target} of the beasts.",
+      "done": "They thank us. They owe us.",
+      "comic": "A foreign leader bowing in gratitude."
+    },
+    {
+      "id": "ag_3_16_d",
+      "kind": "raid",
+      "goal": {
+        "target": "den"
+      },
+      "ask": "March with our raid on the worst den.",
+      "done": "The worst den is gone.",
+      "comic": "The raid party standing over a broken den."
+    },
+    {
+      "id": "ag_3_16_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Do we ask other villages to pay for our protection?"
+      },
+      "ask": "Guarding costs. Do they pay?",
+      "done": "So the guardians will serve.",
+      "comic": "A guard holding out a hand to a merchant.",
+      "answers": [
+        {
+          "text": "No — the oath is free.",
+          "leans": "honour"
+        },
+        {
+          "text": "Yes — guards must eat.",
+          "leans": "practical"
+        }
+      ]
+    }
+  ]
+}

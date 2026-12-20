@@ -1,0 +1,74 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_1_08",
+  "name": "Wanderlust",
+  "version": "1.0.0",
+  "tier": 1,
+  "theme": "travel",
+  "text": "I have never left {village}. I have counted every stone. I need new stones.",
+  "agendas": [
+    {
+      "id": "ag_1_08_a",
+      "kind": "visit_village",
+      "goal": {
+        "which": "unknown"
+      },
+      "ask": "Find a village I have never heard of. Tell me everything. The smells especially.",
+      "done": "{target}! It smells of smoke and cinnamon, you say? I must go.",
+      "comic": "The NPC with eyes closed, sniffing an imaginary breeze."
+    },
+    {
+      "id": "ag_1_08_b",
+      "kind": "visit_place",
+      "goal": {
+        "place": "dungeon",
+        "where": "map"
+      },
+      "ask": "I want to see a dungeon. From far away. You go in. I will wave.",
+      "done": "You came out alive! I waved the whole time. My arm hurts.",
+      "comic": "The NPC waving a hanky from a hilltop at a dark dungeon entrance."
+    },
+    {
+      "id": "ag_1_08_c",
+      "kind": "visit_place",
+      "goal": {
+        "place": "ruin",
+        "where": "map"
+      },
+      "ask": "Old ruins hide old stories. Visit one and bring me a story.",
+      "done": "A story of a fallen king. I will tell it badly, but often.",
+      "comic": "Crumbling columns, the hero sitting among them, sketching."
+    },
+    {
+      "id": "ag_1_08_d",
+      "kind": "escort",
+      "goal": {
+        "who": "wanderer",
+        "to": "home"
+      },
+      "ask": "Our wanderer knows the roads. Bring them home and I will ask them to take me along.",
+      "done": "The wanderer said yes! I am packing three spoons.",
+      "comic": "A backpack overflowing with spoons."
+    },
+    {
+      "id": "ag_1_08_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Do I leave {village} forever, or come back after one season?"
+      },
+      "ask": "The road calls, but so does my bed. Decide for me.",
+      "done": "So be it. Thank you for the push.",
+      "comic": "A signpost with arrows pointing everywhere, the NPC spinning under it.",
+      "answers": [
+        {
+          "text": "Forever — the world is big.",
+          "leans": "adventure"
+        },
+        {
+          "text": "One season — then come home with tales.",
+          "leans": "home"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_1_05",
+  "name": "Forbidden Love",
+  "version": "1.0.0",
+  "tier": 1,
+  "theme": "love",
+  "text": "I love someone from {target}. Our villages would rather we loved swords.",
+  "agendas": [
+    {
+      "id": "ag_1_05_a",
+      "kind": "visit_village",
+      "goal": {
+        "which": "other_race"
+      },
+      "ask": "Carry a token to {target} for me. Do not let anyone see. Especially not my mother.",
+      "done": "They kept it. They kept it! They said nothing but they kept it.",
+      "comic": "A small carved token passing between two hands at a gate, in secret."
+    },
+    {
+      "id": "ag_1_05_b",
+      "kind": "escort",
+      "goal": {
+        "who": "trader",
+        "to": "other_village"
+      },
+      "ask": "Our trader goes there with goods. Walk with them and slip my letter into the wares.",
+      "done": "The letter arrived under the dried fish. Romance smells odd sometimes.",
+      "comic": "A trader's cart full of goods with a pink letter peeking out between fish."
+    },
+    {
+      "id": "ag_1_05_c",
+      "kind": "find",
+      "goal": {
+        "kind": "effect",
+        "id": "effect_potion_brew"
+      },
+      "ask": "Lovers drink a potion together in the old songs. Find me a Potion Brew card.",
+      "done": "A potion for two. I will not tell you what I plan. You can guess.",
+      "comic": "Two goblets clinking under a crescent moon."
+    },
+    {
+      "id": "ag_1_05_d",
+      "kind": "diplomacy",
+      "goal": {
+        "act": "envoy",
+        "with": "found_village"
+      },
+      "ask": "If our villages spoke, nobody would need to hide. Lead our diplomat there as envoy.",
+      "done": "The envoy stays. The villages talk. And we can stop hiding.",
+      "comic": "Two village banners hanging side by side for the first time."
+    },
+    {
+      "id": "ag_1_05_e",
+      "kind": "decide",
+      "goal": {
+        "question": "If both villages say no — do we run away together?"
+      },
+      "ask": "Tell me honestly. Love or home?",
+      "done": "Whatever happens, I will remember who helped.",
+      "comic": "A cloaked pair at the edge of a forest, looking back at two villages.",
+      "answers": [
+        {
+          "text": "Run — love makes its own home.",
+          "leans": "heart"
+        },
+        {
+          "text": "Stay — and change their minds.",
+          "leans": "patience"
+        }
+      ]
+    }
+  ]
+}

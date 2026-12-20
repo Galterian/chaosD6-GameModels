@@ -1,0 +1,74 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_1_13",
+  "name": "Fear Itself",
+  "version": "1.0.0",
+  "tier": 1,
+  "theme": "courage",
+  "text": "I am the most afraid person in {village}. I am afraid of chickens. Of walls. Of you, a little.",
+  "agendas": [
+    {
+      "id": "ag_1_13_a",
+      "kind": "visit_place",
+      "goal": {
+        "place": "den",
+        "where": "map"
+      },
+      "ask": "Show me a den. From very far. I need to see fear and survive it.",
+      "done": "I looked at it. It looked back. I did not faint. Progress.",
+      "comic": "The NPC peeking from behind the hero at a dark den mouth."
+    },
+    {
+      "id": "ag_1_13_b",
+      "kind": "kill",
+      "goal": {
+        "target": "monster",
+        "count": 1
+      },
+      "ask": "Now kill something scary while I watch. Through my fingers.",
+      "done": "It fell! I watched three seconds of it. A record.",
+      "comic": "The NPC with hands over eyes, peeking through a gap."
+    },
+    {
+      "id": "ag_1_13_c",
+      "kind": "find",
+      "goal": {
+        "kind": "skill",
+        "id": "skill_intimidation"
+      },
+      "ask": "If I had Intimidation, others would fear ME. Find me that skill card.",
+      "done": "Boo! Did that work? No? I will practise.",
+      "comic": "The NPC making a scary face at a chicken that is not impressed."
+    },
+    {
+      "id": "ag_1_13_d",
+      "kind": "raid",
+      "goal": {
+        "target": "den"
+      },
+      "ask": "I will march in a raid. At the back. With you in front. Please.",
+      "done": "I was in a raid! I screamed only twice.",
+      "comic": "The raid party marching, the NPC clutching the hero's cape."
+    },
+    {
+      "id": "ag_1_13_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Am I brave now, or just lucky?"
+      },
+      "ask": "Tell me the truth. I can take it. Maybe.",
+      "done": "Then I will believe it, because you said it.",
+      "comic": "The NPC standing tall for the first time, a chicken bowing.",
+      "answers": [
+        {
+          "text": "Brave — luck does not march in raids.",
+          "leans": "courage"
+        },
+        {
+          "text": "Lucky — so keep practising.",
+          "leans": "humble"
+        }
+      ]
+    }
+  ]
+}

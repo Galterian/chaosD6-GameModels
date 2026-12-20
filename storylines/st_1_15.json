@@ -1,0 +1,74 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_1_15",
+  "name": "The Secret Past",
+  "version": "1.0.0",
+  "tier": 1,
+  "theme": "secret",
+  "text": "I was not born in {village}. Nobody knows. Someone in {target} does, and is writing letters.",
+  "agendas": [
+    {
+      "id": "ag_1_15_a",
+      "kind": "visit_village",
+      "goal": {
+        "which": "other_race"
+      },
+      "ask": "Find the village the letters come from — {target}. Quietly.",
+      "done": "So that is where they come from. I remember that gate.",
+      "comic": "A pile of letters, all sealed with a foreign crest."
+    },
+    {
+      "id": "ag_1_15_b",
+      "kind": "visit_place",
+      "goal": {
+        "place": "lore",
+        "where": "other_village"
+      },
+      "ask": "Their lore house has my birth record. Read it. Burn it if you must.",
+      "done": "It says I was born a noble. I was a terrible noble, I bet.",
+      "comic": "A record with a crown drawn next to a baby's name."
+    },
+    {
+      "id": "ag_1_15_c",
+      "kind": "kill",
+      "goal": {
+        "target": "npc",
+        "count": 1
+      },
+      "ask": "The letter writer sends a spy after me. Deal with the spy.",
+      "done": "The spy sends no more reports. My secret breathes again.",
+      "comic": "A spy falling out of a tree, papers scattering."
+    },
+    {
+      "id": "ag_1_15_d",
+      "kind": "find",
+      "goal": {
+        "kind": "effect",
+        "id": "effect_invisibility"
+      },
+      "ask": "Better to vanish than to run. Find me an Invisibility card.",
+      "done": "Now you see me... now you do not. A good feeling.",
+      "comic": "Only the NPC's grin visible, floating in the air."
+    },
+    {
+      "id": "ag_1_15_e",
+      "kind": "decide",
+      "goal": {
+        "question": "Do I tell {village} who I really am?"
+      },
+      "ask": "I am tired of hiding. Or am I?",
+      "done": "Then that is who I will be. Thank you.",
+      "comic": "The NPC standing before the village, mouth open, everyone waiting.",
+      "answers": [
+        {
+          "text": "Tell them — truth is lighter than secrets.",
+          "leans": "truth"
+        },
+        {
+          "text": "Keep it — you chose this life.",
+          "leans": "secret"
+        }
+      ]
+    }
+  ]
+}

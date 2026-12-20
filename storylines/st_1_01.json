@@ -1,0 +1,74 @@
+{
+  "schema": "chaosd6.storyline/1",
+  "id": "st_1_01",
+  "name": "The Lost Sibling",
+  "version": "1.0.0",
+  "tier": 1,
+  "theme": "family",
+  "text": "My sibling walked out of {village} one winter and never came back. Someone out there knows where.",
+  "agendas": [
+    {
+      "id": "ag_1_01_a",
+      "kind": "visit_village",
+      "goal": {
+        "which": "unknown"
+      },
+      "ask": "My sibling left for a village we never found. Walk the roads until you find one we do not know — {target}.",
+      "done": "So {target} is real. Then the trail is real too.",
+      "comic": "The NPC unrolls a torn map with a blank corner and jabs it: 'There. Somebody lives there.'"
+    },
+    {
+      "id": "ag_1_01_b",
+      "kind": "escort",
+      "goal": {
+        "who": "wanderer",
+        "to": "home"
+      },
+      "ask": "Wanderers see everything on the roads. Bring one of ours home and let me ask what they saw.",
+      "done": "The wanderer remembers a face like mine. Heading east.",
+      "comic": "A ragged wanderer, asleep on the NPC's shoulder, mumbles about a face in the snow."
+    },
+    {
+      "id": "ag_1_01_c",
+      "kind": "visit_place",
+      "goal": {
+        "place": "lore",
+        "where": "other_village"
+      },
+      "ask": "Every village keeps a book of strangers. Read the one in {target}'s lore house for my family name.",
+      "done": "The name is written there. In someone else's hand.",
+      "comic": "A dusty ledger, one name circled three times in red ink."
+    },
+    {
+      "id": "ag_1_01_d",
+      "kind": "kill",
+      "goal": {
+        "target": "monster",
+        "count": 1
+      },
+      "ask": "The last place they were seen is a monster's ground now. Clear it so I can look without dying.",
+      "done": "The beast is gone. Only bones and one familiar buckle left.",
+      "comic": "The NPC holds up a small buckle from a monster's nest, trembling."
+    },
+    {
+      "id": "ag_1_01_e",
+      "kind": "decide",
+      "goal": {
+        "question": "If my sibling chose a new home and a new people — do I drag them back, or let them go?"
+      },
+      "ask": "One last thing, friend. Tell me honestly what you would do.",
+      "done": "You answered like family would. Thank you.",
+      "comic": "Two paths at a crossroads: one toward {village}, one toward the far smoke of a strange village.",
+      "answers": [
+        {
+          "text": "Bring them home — blood comes first.",
+          "leans": "duty"
+        },
+        {
+          "text": "Let them go — a chosen home is a home.",
+          "leans": "freedom"
+        }
+      ]
+    }
+  ]
+}
