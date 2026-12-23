@@ -2,7 +2,7 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_wood_elves_ambusher",
   "name": "Wandering Druid",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_wood_elves",
   "role": "ambusher",
   "home": null,
@@ -42,10 +42,10 @@
   ],
   "unit": {
     "stats": {
-      "vitality": 18,
+      "vitality": 8,
       "world": 10,
       "matter": 16,
-      "will": 8
+      "will": 18
     },
     "life": 5,
     "actions_per_round": 2,

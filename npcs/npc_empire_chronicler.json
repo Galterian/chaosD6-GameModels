@@ -2,7 +2,7 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_empire_chronicler",
   "name": "Chronicler",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "race": "race_empire",
   "role": "storyteller",
   "home": "bld_empire_library",
@@ -48,7 +48,7 @@
       "effect_vision",
       "effect_mind_blast",
       "effect_super_sense",
-      "effect_delay_time"
+      "effect_nature_embrace"
     ],
     "innate_effect": null
   },

@@ -2,7 +2,7 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_high_elves_ambusher",
   "name": "Dragon Knight",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_high_elves",
   "role": "ambusher",
   "home": null,
@@ -42,10 +42,10 @@
   ],
   "unit": {
     "stats": {
-      "vitality": 18,
+      "vitality": 12,
       "world": 14,
       "matter": 18,
-      "will": 12
+      "will": 18
     },
     "life": 6,
     "actions_per_round": 3,

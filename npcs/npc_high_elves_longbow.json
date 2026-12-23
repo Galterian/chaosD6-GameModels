@@ -2,7 +2,7 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_high_elves_longbow",
   "name": "Longbow",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "race": "race_high_elves",
   "role": "fighter",
   "home": "bld_high_elves_shooting_range",
@@ -24,9 +24,9 @@
   "quests": [],
   "unit": {
     "stats": {
-      "vitality": 12,
+      "vitality": 16,
       "world": 10,
-      "matter": 16,
+      "matter": 12,
       "will": 10
     },
     "life": 5,

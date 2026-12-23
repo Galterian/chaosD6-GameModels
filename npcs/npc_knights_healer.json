@@ -2,7 +2,7 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_knights_healer",
   "name": "Confessor",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_knights",
   "role": "healer",
   "home": "bld_knights_temple",
@@ -20,8 +20,8 @@
   "quests": [],
   "unit": {
     "stats": {
-      "vitality": 16,
-      "world": 10,
+      "vitality": 10,
+      "world": 16,
       "matter": 8,
       "will": 14
     },

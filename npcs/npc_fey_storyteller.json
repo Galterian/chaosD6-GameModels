@@ -2,7 +2,7 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_fey_storyteller",
   "name": "Forestmaster",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "race": "race_fey",
   "role": "storyteller",
   "home": "bld_fey_lore",
@@ -47,7 +47,7 @@
       "effect_vision",
       "effect_mind_blast",
       "effect_super_sense",
-      "effect_delay_time"
+      "effect_nature_embrace"
     ],
     "innate_effect": null
   },

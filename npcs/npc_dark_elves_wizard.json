@@ -2,7 +2,7 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_dark_elves_wizard",
   "name": "Sorceror",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "race": "race_dark_elves",
   "role": "wizard",
   "home": "bld_dark_elves_wizard",
@@ -78,15 +78,15 @@
     "stats": {
       "vitality": 10,
       "world": 14,
-      "matter": 8,
-      "will": 18
+      "matter": 18,
+      "will": 8
     },
     "life": 5,
     "actions_per_round": 2,
     "deck_effects": [
       "effect_poison",
       "effect_mind_blast",
-      "effect_shield"
+      "effect_petrify"
     ],
     "innate_effect": null
   },

@@ -2,7 +2,7 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_ssrathi_wizard",
   "name": "Snakepriest",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "race": "race_ssrathi",
   "role": "wizard",
   "home": "bld_ssrathi_wizard",
@@ -78,15 +78,15 @@
     "stats": {
       "vitality": 10,
       "world": 14,
-      "matter": 8,
-      "will": 18
+      "matter": 18,
+      "will": 8
     },
     "life": 5,
     "actions_per_round": 2,
     "deck_effects": [
       "effect_poison",
       "effect_sleep",
-      "effect_shield"
+      "effect_blizzard"
     ],
     "innate_effect": null
   },

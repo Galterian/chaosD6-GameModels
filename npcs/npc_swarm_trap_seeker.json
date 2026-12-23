@@ -2,7 +2,7 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_swarm_trap_seeker",
   "name": "Wandering Scarab",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_swarm",
   "role": "trap_seeker",
   "home": null,
@@ -41,9 +41,9 @@
   "unit": {
     "stats": {
       "vitality": 10,
-      "world": 16,
+      "world": 12,
       "matter": 14,
-      "will": 12
+      "will": 16
     },
     "life": 5,
     "actions_per_round": 2,

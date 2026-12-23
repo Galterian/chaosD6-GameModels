@@ -2,7 +2,7 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_fey_fighter",
   "name": "Spriggan",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_fey",
   "role": "fighter",
   "home": "bld_fey_barracks",
@@ -23,9 +23,9 @@
   "quests": [],
   "unit": {
     "stats": {
-      "vitality": 14,
+      "vitality": 16,
       "world": 8,
-      "matter": 16,
+      "matter": 14,
       "will": 8
     },
     "life": 5,

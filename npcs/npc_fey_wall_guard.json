@@ -2,7 +2,7 @@
   "schema": "chaosd6.npc/1",
   "id": "npc_fey_wall_guard",
   "name": "Thorn Sentry",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "race": "race_fey",
   "role": "guard",
   "home": "bld_fey_tower",
@@ -25,8 +25,8 @@
     "stats": {
       "vitality": 14,
       "world": 8,
-      "matter": 16,
-      "will": 8
+      "matter": 8,
+      "will": 16
     },
     "life": 5,
     "actions_per_round": 3,
