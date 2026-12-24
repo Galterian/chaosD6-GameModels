@@ -1,7 +1,7 @@
 {
   "schema": "chaosd6.village/1",
   "id": "vil_empire",
-  "version": "1.11.0",
+  "version": "1.12.0",
   "race": "race_empire",
   "team": "{name} Village",
   "radius": 6,
@@ -224,7 +224,8 @@
       "smith",
       "wizard",
       "engineer",
-      "wanderer"
+      "wanderer",
+      "builder"
     ]
   }
 }

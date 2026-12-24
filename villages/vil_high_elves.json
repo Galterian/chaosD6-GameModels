@@ -1,7 +1,7 @@
 {
   "schema": "chaosd6.village/1",
   "id": "vil_high_elves",
-  "version": "1.10.0",
+  "version": "1.11.0",
   "race": "race_high_elves",
   "team": "{name} Village",
   "radius": 6,
@@ -224,7 +224,8 @@
       "smith",
       "wizard",
       "engineer",
-      "wanderer"
+      "wanderer",
+      "builder"
     ]
   }
 }
