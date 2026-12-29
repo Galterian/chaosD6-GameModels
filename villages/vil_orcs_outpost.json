@@ -1,7 +1,7 @@
 {
   "schema": "chaosd6.village/1",
   "id": "vil_orcs_outpost",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "race": "race_orcs",
   "size": "outpost",
   "team": "{name} Outpost",
@@ -90,5 +90,23 @@
   "quests": [
     "quest_orcs_teach",
     "quest_orcs_elders"
-  ]
+  ],
+  "raid": {
+    "den_radius": 50,
+    "cooldown_turns": 50,
+    "wait_turns": 25,
+    "max_turns": 150,
+    "respawn_turns": 50,
+    "max_party": 4,
+    "reward": 10,
+    "ally_price": 10,
+    "ally_units": 3,
+    "ally_radius": 150,
+    "party_roles": [
+      "fighter",
+      "quest_giver",
+      "storyteller",
+      "builder"
+    ]
+  }
 }
